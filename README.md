@@ -1,4 +1,4 @@
-![EARS-bench: every answer requires sound](docs/ears-bench-header.png)
+![EARS-bench: every answer requires sound](site/header.png)
 
 # EARS-bench
 
