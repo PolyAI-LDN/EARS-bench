@@ -220,7 +220,7 @@ table.pin-first tbody tr:not(.group) > :first-child { box-shadow: 1px 0 0 var(--
 .stats dt { font: 500 11px/1.5 var(--font-mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-helper); }
 
 /* Examples */
-.examples { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; align-items: start; }
+.examples { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
 .example { border: 1px solid var(--border-subtle); border-radius: var(--radius); padding: 20px; }
 .example > * + * { margin-top: 12px; }
 .example h3 { font-size: 18px; line-height: 1.35; margin-top: 6px; }

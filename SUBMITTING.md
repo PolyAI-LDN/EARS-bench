@@ -83,6 +83,6 @@ The leaderboard ranks models by `ears_bench_accuracy` in `scores.json`, the accu
 Open a pull request against `main` that adds only your submission directory. Don't commit `results/` or
 `RESULTS.md`, because CI writes those. The CI check validates your files, scores them and shows the new
 leaderboard in the job summary. A PolyAI maintainer reviews the pull request and merges it. CI then rebuilds the
-results and the leaderboard page.
+results and the [leaderboard page](https://polyai-ldn.github.io/EARS-bench/).
 
 To update a submission, open a new pull request that changes the files in its directory.
