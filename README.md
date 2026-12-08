@@ -16,9 +16,7 @@ better. A model that picks an option at random scores 0.359. Streaming accuracy 
 stops within 0.32 s of a change in the correct answer. The other columns are the accuracy on each track. The best
 score in each column is bold.
 
-At launch, PolyAI ran every model in the table, and [`RESULTS.md`](RESULTS.md) says how under Notes. EARS-bench is our
-own set, and we trained Dialog-DCN-1, PolyAI's open-weights audio decision model, on the kinds of task it tests. The
-other models answer it without that training.
+At launch, PolyAI ran every model in the table, and [`RESULTS.md`](RESULTS.md) says how under Notes.
 
 Type says what kind of model each row is. In a "Speech recognition then LLM" row, the LLM reads a transcript of each
 clip and never hears the audio.
@@ -61,11 +59,11 @@ Those benchmarks also don't necessarily test whether a model listens, or only fo
 many of the decisions an agent makes on a call, such as whether the caller has finished their turn, who they are
 talking to, which key a phone menu wants, or whether a spelled code was read back correctly.
 
-The questions are in 38 sets, grouped into five tracks: conversation (10 sets), content (11), sound (8), speakers (6)
-and delivery (3). Some sets test practical voice-agent tasks. Others are listening tests that a model can't pass from
-the words alone, such as comparing how two takes of the same sentence were said. For 911 of the questions, the clip
-stops partway through and the right answer is the one that holds at that moment. We report accuracy on those as a
-separate streaming score.
+The questions are in 38 sets, grouped into five tracks: conversation dynamics (10 sets), spoken content (11), sound and
+signal (8), speakers (6) and delivery (3). Some sets test practical voice-agent tasks. Others are listening tests that
+a model can't pass from the words alone, such as comparing how two takes of the same sentence were said. For 911 of
+the questions, the clip stops partway through and the right answer is the one that holds at that moment. We report
+accuracy on those as a separate streaming score.
 
 ## Example questions
 
