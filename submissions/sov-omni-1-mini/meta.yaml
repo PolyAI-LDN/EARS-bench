@@ -1,0 +1,9 @@
+name: "SOV-Omni-1-Mini"
+organisation: "Salesforce"
+type: "Chat model, reasoning off"
+url: "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini"
+open_weights: true
+parameters: "31B"
+audio_limit_s: null
+multi_clip: true
+notes: "Scored by PolyAI in bf16 with Hugging Face transformers. Every clip of a row is in context, interleaved with the conversation's text turns in order, and the agent's instructions are the system message. The options are lettered, and the probabilities are a softmax over the option letters' next-token logits. Thinking off. Its processor splits long clips into chunks itself."

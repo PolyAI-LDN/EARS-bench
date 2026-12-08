@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EARS-bench · Multiple-choice questions about audio</title>
+<meta name="description" content="EARS-bench asks audio models 15,218 multiple-choice questions about phone calls, meetings, music and other sounds.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PolyAI">
+<meta property="og:title" content="EARS-bench · Multiple-choice questions about audio">
+<meta property="og:description" content="15,218 multiple-choice questions about phone calls, meetings, music and other sounds, with a leaderboard and examples you can listen to.">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+<!--build:banner-->
+
+<header class="topbar">
+  <a class="brand" href="#top"><span class="brand-org">PolyAI</span><span class="brand-sep">/</span><span class="brand-model">EARS-bench</span></a>
+  <div class="links">
+    <a class="btn btn-small" href="https://github.com/PolyAI-LDN/EARS-bench">GitHub</a>
+    <a class="btn btn-primary btn-small" href="https://huggingface.co/datasets/PolyAI/EARS-bench"><span class="logo logo-hf" aria-hidden="true">🤗</span>Dataset</a>
+  </div>
+</header>
+
+<nav class="toc" id="toc" aria-label="Contents"><ol></ol></nav>
+
+<main id="top">
+
+<!-- Hero -->
+<section class="hero">
+  <p class="eyebrow">PolyAI <span class="sep">·</span> Benchmark for audio models</p>
+  <h1>EARS-bench</h1>
+  <p class="lede">EARS-bench (Every Answer Requires Sound) asks audio models 15,218 multiple-choice questions about phone calls, meetings, music and other sounds. For each question the model hears one or more clips and gives a probability for every option.</p>
+  <p>We built it because audio decision models are proving useful in voice agents, where a model answers questions about a call while the call is still going on. The public audio benchmarks don't test that. They mostly play one short clip and ask one question about it once the clip has ended. None we could find asks a question partway through, which is how a voice agent uses a model, deciding before the caller has finished.</p>
+  <p>Those benchmarks also don't necessarily test whether a model listens, or only follows the words. And they leave out many of the decisions an agent makes on a call, such as whether the caller has finished their turn, who they are talking to, which key a phone menu wants, or whether a spelled code was read back correctly.</p>
+  <p>The questions are in 38 sets, grouped into five tracks: conversation (10 sets), content (11), sound (8), speakers (6) and delivery (3). Some sets test practical voice-agent tasks. Others are listening tests that a model can't pass from the words alone, such as comparing how two takes of the same sentence were said. For 911 of the questions, the clip stops partway through and the right answer is the one that holds at that moment. We report accuracy on those as a separate streaming score.</p>
+  <ul class="artifacts" aria-label="Links">
+    <li><a class="btn btn-primary" href="https://huggingface.co/datasets/PolyAI/EARS-bench"><span class="logo logo-hf" aria-hidden="true">🤗</span>Dataset on Hugging Face</a></li>
+    <li><a class="btn" href="https://github.com/PolyAI-LDN/EARS-bench"><svg class="logo" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>Code on GitHub</a></li>
+    <li><a class="btn" href="#examples">Listen to examples</a></li>
+    <li><a class="btn" href="#submit">Submit a model</a></li>
+  </ul>
+  <!--build:stats-->
+</section>
+
+<!-- Leaderboard -->
+<section class="section" id="leaderboard">
+  <div class="prose">
+    <p class="kicker"><span class="num">01</span> Leaderboard</p>
+    <h2>Models ranked by EARS-bench accuracy</h2>
+    <p>EARS-bench accuracy is the share of all 15,218 questions a model answers correctly, from 0 to 1. A model that picks an option at random scores 0.359. Streaming accuracy covers the 911 questions whose audio stops just before or just after the answer changes. <a href="#scoring">Scoring</a> describes every column, and you can sort the table by any of them.</p>
+    <p>At launch, PolyAI ran every model in the table, and the notes under it say how. EARS-bench is our own set, and we trained Dialog-DCN-1, PolyAI's open-weights audio decision model, on the kinds of task it tests. The other models answer it without that training.</p>
+    <p>Type says what kind of model each row is. In a "Speech recognition then LLM" row, the LLM reads a transcript of each clip and never hears the audio.</p>
+  </div>
+  <div class="wide">
+    <!--build:leaderboard-->
+    <!--build:per-set-->
+  </div>
+</section>
+
+<!-- Examples -->
+<section class="section" id="examples">
+  <div class="prose">
+    <p class="kicker"><span class="num">02</span> Examples</p>
+    <h2>Listen to six questions</h2>
+    <p>Each card is one row of the dataset, with its clips, its question and its options. Play the audio and pick an option, and the card marks the correct one. The speakers are text-to-speech voices.</p>
+  </div>
+  <div class="wide">
+    <!--build:examples-->
+  </div>
+  <div class="prose">
+    <p>The <a href="https://huggingface.co/datasets/PolyAI/EARS-bench">dataset viewer on Hugging Face</a> plays the clips of every row.</p>
+  </div>
+</section>
+
+<!-- Tracks and sets -->
+<section class="section" id="sets">
+  <div class="prose">
+    <p class="kicker"><span class="num">03</span> Tracks and sets</p>
+    <h2>38 sets in five tracks</h2>
+    <p>We group the sets into five tracks by what the model has to hear. Open a track to see its sets. A set's id is its config name on Hugging Face and the start of each of its row ids.</p>
+  </div>
+  <div class="wide">
+    <!--build:tracks-->
+  </div>
+</section>
+
+<!-- How we built it -->
+<section class="section" id="built">
+  <div class="prose">
+    <p class="kicker"><span class="num">04</span> How we built it</p>
+    <h2>Where the audio and the answers come from</h2>
+    <p>The speech is synthetic or comes from public recordings. The synthetic speech comes from the Gemini and Cartesia text-to-speech services and from Qwen3-TTS. Every business and caller in its scripts is invented. The recorded speech comes from public corpora such as the AMI meetings, LibriSpeech, VCTK, VoxPopuli and FLEURS.</p>
+    <p>The other sounds come from datasets such as FSD50K, Clotho and the Free Music Archive. We generated the tones, keypad presses, Morse code and some of the music in code. That music has exact labels for its chords, key, metre and tempo. The <a href="https://huggingface.co/datasets/PolyAI/EARS-bench#sources-and-licences">dataset card</a> lists every source and its licence.</p>
+    <p>Many rows are cut from a longer call or recording at a moment when the correct answer is known. In 16 sets the answer changes as the audio goes on, for example when a caller finishes a turn. The 911 streaming rows stop within 0.32 s of such a change, 216 just before it and 695 just after it.</p>
+    <p>We reviewed the rows before the release. The review moved the answer of 55 rows, dropped 191 rows and edited the text of 832. It dropped 160 rows of avatar_shape, for example, because their text decided the answer without the audio.</p>
+  </div>
+</section>
+
+<!-- Scoring -->
+<section class="section" id="scoring">
+  <div class="prose">
+    <p class="kicker"><span class="num">05</span> Scoring</p>
+    <h2>How we score a model</h2>
+    <p>Each row of the dataset is one question. A row is correct when the model gives the correct option a higher probability than every other option. A tie for the highest probability counts as wrong, so a model that gives every option the same probability scores 0. EARS-bench accuracy is the share of all rows that are correct, and the score on each track or set is the share of its rows that are correct.</p>
+    <p>Accuracy does not adjust for unbalanced answers. In turn_taking_numbers, 290 of 499 rows have the answer "The caller is still speaking or will continue", so a model that always gave it would score 0.581 on that set.</p>
+    <p>We also report two calibration measures over the rows a model answered. The expected calibration error (ECE) measures how far the model's confidence is from its accuracy. The Brier score is the mean squared error of the probabilities against the correct answer. For both, 0 is perfect and lower is better. Neither changes the ranking.</p>
+    <p>Streaming accuracy asks whether a model answers at the right moment. It is the accuracy over the 911 streaming rows, from the same predictions file. The rows just before a change test that a model does not switch too early, and the rows just after test that it has switched. The rows are listed in streaming.jsonl. Streaming accuracy does not change the ranking.</p>
+    <p>A row that is missing from the predictions file scores zero, and the leaderboard shows how many rows each model answered. A model that takes one clip per question, for example, skips the rows with several clips.</p>
+    <p>Every row counts the same, so a set with 500 rows weighs more than a set with 218. <a href="docs/format.html">The format page</a> defines each metric and the prediction file.</p>
+  </div>
+</section>
+
+<!-- Run it -->
+<section class="section" id="run">
+  <div class="prose">
+    <p class="kicker"><span class="num">06</span> Run it</p>
+    <h2>Score your own model</h2>
+    <p>The dataset includes the correct answer for every row, so you can score a model yourself. Clone the repository, then run the example script. It loads every set from Hugging Face, writes predictions for a baseline that always picks the first option, and saves the correct answers:</p>
+  </div>
+  <div class="prose">
+    <div class="code-panel">
+      <div class="panel-head">Run the baseline and score it</div>
+      <pre><code>git clone https://github.com/PolyAI-LDN/EARS-bench
+cd EARS-bench
+pip install -r scripts/requirements.txt datasets
+python examples/baseline.py --baseline first --out predictions.jsonl --gold-out gold.jsonl
+python scripts/score.py --predictions predictions.jsonl --gold gold.jsonl --out scores.json</code></pre>
+    </div>
+  </div>
+  <div class="prose">
+    <p>The baseline scores 0.382. To run your own model, replace the predict() function in examples/baseline.py so that it returns a probability for every option. The scorer then writes your model's EARS-bench accuracy, its score on each track and set, and its streaming accuracy to scores.json.</p>
+    <ul class="artifacts" aria-label="Guides">
+      <li><a class="btn btn-primary" href="https://github.com/PolyAI-LDN/EARS-bench#load-the-data">Load the data in Python</a></li>
+      <li><a class="btn" href="docs/format.html">Data and prediction format</a></li>
+    </ul>
+  </div>
+</section>
+
+<!-- Submit -->
+<section class="section" id="submit">
+  <div class="prose">
+    <p class="kicker"><span class="num">07</span> Submit</p>
+    <h2>Add your model to the leaderboard</h2>
+    <p>Run your model on every set and write one line for each row it answers to a predictions file. Each line gives the row id and a probability for every option:</p>
+  </div>
+  <div class="prose">
+    <div class="code-panel">
+      <div class="panel-head">predictions.jsonl</div>
+      <pre><code>{<span class="c-str">"id"</span>: <span class="c-str">"addressee/12"</span>, <span class="c-str">"probs"</span>: [0.05, 0.02, 0.9, 0.03]}</code></pre>
+    </div>
+  </div>
+  <div class="prose">
+    <p>Then open a pull request that adds the file to submissions/&lt;model-slug&gt;/ on GitHub, with a meta.yaml file that describes the model. A CI check validates the file and scores it. A PolyAI maintainer reviews the pull request and merges it, and CI then updates the leaderboard.</p>
+    <p>We don't rerun the models that other people submit, so those scores are self-reported.</p>
+    <ul class="artifacts" aria-label="Submission guide">
+      <li><a class="btn btn-primary" href="docs/submitting.html">How to submit</a></li>
+      <li><a class="btn" href="docs/format.html">Data and prediction format</a></li>
+    </ul>
+  </div>
+</section>
+
+<!-- Licence and citation -->
+<section class="section" id="cite">
+  <div class="prose">
+    <p class="kicker"><span class="num">08</span> Licence and citation</p>
+    <h2>Licence and citation</h2>
+    <p>The code is under the <a href="https://github.com/PolyAI-LDN/EARS-bench/blob/main/LICENSE">Apache License 2.0</a>. The data is under <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>, which allows non-commercial use with credit. Each clip also keeps the licence of the corpus it came from, and the <a href="https://huggingface.co/datasets/PolyAI/EARS-bench#sources-and-licences">dataset card</a> lists them.</p>
+    <p>If you use EARS-bench, please cite the repository.</p>
+    <div class="code-panel">
+      <div class="panel-head">BibTeX</div>
+      <pre><code>@misc{earsbench2026,
+  title        = {{EARS-bench}: Every Answer Requires Sound},
+  author       = {{PolyAI}},
+  year         = {2026},
+  howpublished = {\url{https://github.com/PolyAI-LDN/EARS-bench}},
+  note         = {Version 1.0}
+}</code></pre>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer-in">
+    <p><b>EARS-bench</b> is released by PolyAI.</p>
+    <ul>
+      <li><a href="https://huggingface.co/datasets/PolyAI/EARS-bench">Dataset</a></li>
+      <li><a href="https://github.com/PolyAI-LDN/EARS-bench">GitHub</a></li>
+      <li><a href="docs/submitting.html">Submit a model</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script src="landing.js" defer></script>
+</body>
+</html>

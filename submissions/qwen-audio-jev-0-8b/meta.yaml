@@ -1,0 +1,9 @@
+name: Qwen-Audio-Jev 0.8B
+organisation: FunAudioLLM
+type: Decision model
+url: https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny
+open_weights: true
+parameters: 0.8B
+audio_limit_s: null
+multi_clip: true
+notes: Qwen-Audio-3.1-Jev-Tiny (revision 63057b78), scored by PolyAI with its own re-implementation of the model's inference SDK, reading the Choice head. Every clip of a row is in context. The model needs audio, so the 16 rows with no clip are unanswered.

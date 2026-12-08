@@ -1,0 +1,9 @@
+name: "DuplexJev v2.0 (27B)"
+organisation: "Adventists.ai"
+type: "Decision model"
+url: "https://huggingface.co/adventists-ai/DuplexJev-27B"
+open_weights: true
+parameters: "27B"
+audio_limit_s: null
+multi_clip: true
+notes: "Scored by PolyAI in bf16 with the duplexjev package and its single-token readout, in its Question/Options format with thinking off. Every clip of a row is in context, in conversation order with the text turns. Clips are given whole."

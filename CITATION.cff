@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: If you use EARS-bench, please cite it as below.
+title: "EARS-bench: Every Answer Requires Sound"
+type: dataset
+authors:
+  - name: PolyAI
+version: "1.0"
+date-released: "2026-12-08"
+url: https://github.com/PolyAI-LDN/EARS-bench
+repository-code: https://github.com/PolyAI-LDN/EARS-bench

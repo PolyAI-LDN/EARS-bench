@@ -1,0 +1,9 @@
+name: "gpt-4o-transcribe and gpt-6-sol"
+organisation: "OpenAI"
+type: "Speech recognition then LLM"
+url: "https://developers.openai.com/api/docs/models"
+open_weights: false
+parameters: "unknown"
+audio_limit_s: null
+multi_clip: true
+notes: "A cascade scored by PolyAI through the OpenAI API, December 2026. gpt-4o-transcribe transcribed every clip once. gpt-6-sol then read each row as text at default settings: the agent's instructions, the conversation with each clip replaced by its transcript, the question and the lettered options. It never heard the audio. It replied with one letter, so the probabilities are one-hot. The API returned no transcript for one 0.06 s clip, so four audio_grounding rows were asked without one."

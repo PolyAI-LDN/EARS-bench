@@ -1,0 +1,92 @@
+# EARS-bench sets. One entry per set: the public id, the track it is grouped under, the headline metric, and a
+# one-line description written for someone who has never seen our data.
+# metric: accuracy for every set.
+version: v1.0
+tracks:
+  - id: conversation
+    name: Conversation dynamics
+  - id: speakers
+    name: Speakers
+  - id: delivery
+    name: Delivery
+  - id: sound
+    name: Sound and signal
+  - id: content
+    name: Spoken content
+sets:
+  - {id: turn_taking_answers, track: conversation, metric: accuracy,
+     description: "Turn-taking: the audio stops partway into a caller's answer. Decide whether they have finished, will keep speaking, or have said nothing to respond to."}
+  - {id: turn_taking_numbers, track: conversation, metric: accuracy,
+     description: "Turn-taking while a caller reads out a number, including pauses between digit groups."}
+  - {id: turn_taking_asides, track: conversation, metric: accuracy,
+     description: "Turn-taking when the caller may have turned away to talk to someone in the room."}
+  - {id: gaps_and_overlaps, track: conversation, metric: accuracy,
+     description: "How long since a speaker last spoke, how long the gap was at the last handover, and whether a speaker is talking over another."}
+  - {id: addressee, track: conversation, metric: accuracy,
+     description: "Who the caller is talking to: the agent, someone in the room, another device, or themselves."}
+  - {id: dialogue_turns, track: conversation, metric: accuracy,
+     description: "Turn order, which line came first, and whether two turns come from the same speaker, in recorded meetings."}
+  - {id: telephony_tones, track: conversation, metric: accuracy,
+     description: "Voicemail beeps, call-progress tones, rings and keypad presses, and how long ago each happened."}
+  - {id: ivr_navigation, track: conversation, metric: accuracy,
+     description: "An agent calls a company's automated phone menu. Decide which key to press next, which keypad tone was heard, and how the call ended."}
+  - {id: agent_echo, track: conversation, metric: accuracy,
+     description: "While a voice assistant talks, decide whether the sound on the caller's line is the caller interrupting, the assistant's own voice echoing back, both, or neither."}
+  - {id: early_intent, track: conversation, metric: accuracy,
+     description: "Partway through a caller's turn, decide which listed topic, task or reason to escalate already applies to what they have said, if any."}
+  - {id: diarization, track: speakers, metric: accuracy,
+     description: "Who is speaking now, and who spoke before, given a short voice sample for each person."}
+  - {id: diarization_meetings, track: speakers, metric: accuracy,
+     description: "The same diarization questions plus next speaker, resumed turns and dialogue acts, with more meeting audio."}
+  - {id: speaker_id, track: speakers, metric: accuracy,
+     description: "Whether two clips share a speaker, and which enrolled person, if any, is speaking."}
+  - {id: which_voice_said_it, track: speakers, metric: accuracy,
+     description: "Which voice said which wording, including read-backs where only the voice tells the speakers apart."}
+  - {id: who_said_what, track: speakers, metric: accuracy,
+     description: "Which line a given voice said, and who said a quoted line, in recorded meetings with overlapping speech."}
+  - {id: real_or_synthetic_voice, track: speakers, metric: accuracy,
+     description: "Whether a voice belongs to a real person or was made by TTS, a vocoder or voice conversion, in public meeting and read-speech recordings."}
+  - {id: compare_delivery, track: delivery, metric: accuracy,
+     description: "Two clips of the same words: which stresses a named word more, or sounds more whispered, happy, sad or confused."}
+  - {id: vocal_affect, track: delivery, metric: accuracy,
+     description: "The emotion in a speaker's voice, how much effort they put in, whether they whisper or sound hesitant or sarcastic, and how fast they speak."}
+  - {id: prosody, track: delivery, metric: accuracy,
+     description: "Which word a speaker stresses and what that stress implies, whether a rising line asks or confirms, and whether the speaker has finished a list."}
+  - {id: event_order, track: sound, metric: accuracy,
+     description: "Which of two sound events came first, and whether a named sound is present."}
+  - {id: sound_timing, track: sound, metric: accuracy,
+     description: "Counts, gaps, loudness, timestamps, keypad tones, Morse, melodies and tone sequences."}
+  - {id: compare_pitch_speed_loudness, track: sound, metric: accuracy,
+     description: "Which of two speech clips is faster, higher or louder, or whether they are about the same."}
+  - {id: clotho_aqa, track: sound, metric: accuracy,
+     description: "Crowd-written questions about real Freesound recordings, from the Clotho-AQA dataset."}
+  - {id: sound_change, track: sound, metric: accuracy,
+     description: "How a recording changes over time: loudness, distance, speed, muffling, room, hiss, gaps and pace."}
+  - {id: counting, track: sound, metric: accuracy,
+     description: "How many turns, how many times one person starts speaking, and how many times a named sound plays."}
+  - {id: music, track: sound, metric: accuracy,
+     description: "Genre, instruments, guitar chords and playing style, tempo, key and metre in real music clips, plus which clips share a track and whether music is playing at all."}
+  - {id: music_synthetic, track: sound, metric: accuracy,
+     description: "Chords, keys, intervals, melody notes, metre, tempo, drums and instruments in music rendered from code with exact labels, and what changed between two takes."}
+  - {id: keyword_said, track: content, metric: accuracy,
+     description: "Whether the caller said a given word."}
+  - {id: call_basics, track: content, metric: accuracy,
+     description: "How many speakers there are, who picked up an outbound call, and whether a transcript matches what was said."}
+  - {id: spoken_reasoning, track: content, metric: accuracy,
+     description: "Inference over 30 to 120 s of a meeting or phone call: why, what was implied or agreed, and what comes next."}
+  - {id: spelled_codes, track: content, metric: accuracy,
+     description: "Which letters and digits a caller read out in codes, postcodes, spelled surnames and account numbers."}
+  - {id: audio_grounding, track: content, metric: accuracy,
+     description: "Answering from what is in the audio when it is missing, silent, unrelated, or contradicted by a claim in the text."}
+  - {id: avatar_shape, track: content, metric: accuracy,
+     description: "Which expression an on-screen agent avatar should show right now, given the call audio."}
+  - {id: dialogue_state, track: content, metric: accuracy,
+     description: "Tracking a detail-collection call: read-backs, corrections, whether the form can be submitted, and flow rules."}
+  - {id: reply_judgement, track: content, metric: accuracy,
+     description: "A call between a caller and a voice agent, then one question about the agent's final reply: whether a named detail is right, whether the reply was appropriate, or what, if anything, is wrong with it."}
+  - {id: language_id, track: content, metric: accuracy,
+     description: "Which of 63 languages a speech clip is in, and whether two clips are in the same language."}
+  - {id: multilingual_transcripts, track: content, metric: accuracy,
+     description: "What was said in speech in 40 languages, most of them not English. Questions ask for the exact transcript, whether a given word was said, and which English translation matches."}
+  - {id: tts_errors, track: content, metric: accuracy,
+     description: "An agent's synthesised speech stops partway through a line. Decide whether it has read the line correctly so far and, if not, what the first mistake was."}

@@ -1,0 +1,9 @@
+name: "Gemini Decision 1"
+organisation: "Google"
+type: "Decision API"
+url: "https://ai.google.dev/"
+open_weights: false
+parameters: "unknown"
+audio_limit_s: null
+multi_clip: true
+notes: "Scored by PolyAI through the Gemini Decisions API (gemini-decision-1), December 2026. One request per row: the agent's instructions, then each turn's words and clip in conversation order as the input, and the question as a choice question with lettered options. The API returns the probabilities. Seven rows with an empty question were sent with the placeholder \"(The question is empty.)\", since the API refuses empty instructions."

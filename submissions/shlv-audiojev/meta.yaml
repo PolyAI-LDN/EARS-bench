@@ -1,0 +1,9 @@
+name: "shlv/AudioJev"
+organisation: "shlv"
+type: "Decision model"
+url: "https://huggingface.co/shlv/AudioJev"
+open_weights: true
+parameters: "3B"
+audio_limit_s: null
+multi_clip: true
+notes: "Scored by PolyAI in bf16 with the model's own prompt and option labels (0-9, then A-Z). Every clip of a row is in context in conversation order, given whole."

@@ -1,0 +1,20 @@
+# The rows the landing page plays, in order.
+# title: what the row shows, as a heading. shows: one or two sentences for the card.
+- id: turn_taking_numbers/38
+  title: The clip stops while a caller is reading out a number
+  shows: The agent has asked for a ten-digit reference number. The clip is the first 2.9 s of the caller's audio, and the model has to say whether the caller has finished.
+- id: turn_taking_numbers/39
+  title: The same call, 1.9 seconds later
+  shows: This row is the same audio cut 1.9 s later, and now the answer is different. It is one of the 911 rows that count towards streaming accuracy.
+- id: which_voice_said_it/68
+  title: Two people say almost the same sentence
+  shows: The model hears a sample of each voice, then a third clip. The two sentences differ by one word, so it has to recognise the voice and the words.
+- id: compare_delivery/154
+  title: The same words, stressed differently
+  shows: Both clips have the same words, so a transcript of them can't answer the question.
+- id: music_synthetic/371
+  title: Music with a known metre
+  shows: We rendered this clip from a score written in code, so its metre is known exactly.
+- id: spelled_codes/345
+  title: A caller reads out an account number
+  shows: Each wrong number differs from the right one by one or two digits.

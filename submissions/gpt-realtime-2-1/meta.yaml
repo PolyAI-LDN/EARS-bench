@@ -1,0 +1,9 @@
+name: "gpt-realtime-2.1"
+organisation: "OpenAI"
+type: "Speech-to-speech"
+url: "https://developers.openai.com/api/docs/models/gpt-realtime-2.1"
+open_weights: false
+parameters: "unknown"
+audio_limit_s: null
+multi_clip: true
+notes: "Scored by PolyAI through the Realtime API, December 2026, one session per row at default reasoning. Each text turn and each clip is its own conversation item, in order, and the agent's instructions, question and lettered options are in the session instructions. It answers with a required record_answer tool call, so the probabilities are one-hot."

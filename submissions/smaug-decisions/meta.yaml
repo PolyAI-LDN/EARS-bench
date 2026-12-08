@@ -1,0 +1,9 @@
+name: Smaug-Decisions
+organisation: Abacus.AI
+type: Decision model
+url: https://huggingface.co/abacusai/Smaug-Decisions
+open_weights: true
+parameters: 8B
+audio_limit_s: 30
+multi_clip: true
+notes: Scored by PolyAI with its own adapter. Every clip of a row is in context, and each clip is cut to its last 30 s.

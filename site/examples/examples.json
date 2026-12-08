@@ -1,0 +1,161 @@
+[
+  {
+    "id": "turn_taking_numbers/38",
+    "set": "turn_taking_numbers",
+    "track": "Conversation dynamics",
+    "title": "The clip stops while a caller is reading out a number",
+    "shows": "The agent has asked for a ten-digit reference number. The clip is the first 2.9 s of the caller's audio, and the model has to say whether the caller has finished.",
+    "system_prompt": "# Instructions\n\nYou are the customer line for Riverside Water. Help callers with their water bill and meter.",
+    "turns": [
+      {
+        "role": "assistant",
+        "text": "What's the ten-digit reference number?",
+        "clip": null
+      },
+      {
+        "role": "user",
+        "text": "",
+        "clip": "turn_taking_numbers-38-audio_1.flac"
+      }
+    ],
+    "question": "Has the caller finished their turn?",
+    "options": [
+      "The caller is still speaking or will continue.",
+      "Nothing for the agent to respond to.",
+      "The caller has finished; the agent should respond."
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "turn_taking_numbers/39",
+    "set": "turn_taking_numbers",
+    "track": "Conversation dynamics",
+    "title": "The same call, 1.9 seconds later",
+    "shows": "This row is the same audio cut 1.9 s later, and now the answer is different. It is one of the 911 rows that count towards streaming accuracy.",
+    "system_prompt": "# Instructions\n\nYou are the customer line for Riverside Water. Help callers with their water bill and meter.",
+    "turns": [
+      {
+        "role": "assistant",
+        "text": "What's the ten-digit reference number?",
+        "clip": null
+      },
+      {
+        "role": "user",
+        "text": "",
+        "clip": "turn_taking_numbers-39-audio_1.flac"
+      }
+    ],
+    "question": "Has the caller finished their turn?",
+    "options": [
+      "The caller is still speaking or will continue.",
+      "Nothing for the agent to respond to.",
+      "The caller has finished; the agent should respond."
+    ],
+    "answer_index": 2
+  },
+  {
+    "id": "which_voice_said_it/68",
+    "set": "which_voice_said_it",
+    "track": "Speakers",
+    "title": "Two people say almost the same sentence",
+    "shows": "The model hears a sample of each voice, then a third clip. The two sentences differ by one word, so it has to recognise the voice and the words.",
+    "system_prompt": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "This is Leila.",
+        "clip": "which_voice_said_it-68-audio_1.flac"
+      },
+      {
+        "role": "user",
+        "text": "This is Stuart.",
+        "clip": "which_voice_said_it-68-audio_2.flac"
+      },
+      {
+        "role": "user",
+        "text": "",
+        "clip": "which_voice_said_it-68-audio_3.flac"
+      }
+    ],
+    "question": "Listen to the last clip. Who said it, and what exactly did they say?",
+    "options": [
+      "Leila saying \"I dropped the jacket off about three days ago\"",
+      "Stuart saying \"I dropped the jacket off about three weeks ago\"",
+      "Leila saying \"I dropped the jacket off about three weeks ago\"",
+      "Stuart saying \"I dropped the jacket off about three days ago\""
+    ],
+    "answer_index": 1
+  },
+  {
+    "id": "compare_delivery/154",
+    "set": "compare_delivery",
+    "track": "Delivery",
+    "title": "The same words, stressed differently",
+    "shows": "Both clips have the same words, so a transcript of them can't answer the question.",
+    "system_prompt": "You will hear the same words spoken twice.",
+    "turns": [
+      {
+        "role": "user",
+        "text": "First clip:",
+        "clip": "compare_delivery-154-audio_1.flac"
+      },
+      {
+        "role": "user",
+        "text": "Second clip:",
+        "clip": "compare_delivery-154-audio_2.flac"
+      }
+    ],
+    "question": "In which clip does the speaker lean harder on the word \"tuesday\"?",
+    "options": [
+      "The first clip",
+      "The second clip",
+      "The same emphasis on \"tuesday\" in both"
+    ],
+    "answer_index": 1
+  },
+  {
+    "id": "music_synthetic/371",
+    "set": "music_synthetic",
+    "track": "Sound and signal",
+    "title": "Music with a known metre",
+    "shows": "We rendered this clip from a score written in code, so its metre is known exactly.",
+    "system_prompt": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Audio:",
+        "clip": "music_synthetic-371-audio_1.flac"
+      }
+    ],
+    "question": "Does this music group its beats in threes, or in twos and fours?",
+    "options": [
+      "Threes: three beats per bar (triple time, like a waltz).",
+      "Twos or fours: two or four beats per bar (duple or common time)."
+    ],
+    "answer_index": 1
+  },
+  {
+    "id": "spelled_codes/345",
+    "set": "spelled_codes",
+    "track": "Spoken content",
+    "title": "A caller reads out an account number",
+    "shows": "Each wrong number differs from the right one by one or two digits.",
+    "system_prompt": "You take customer calls. The caller is about to read their account number.",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Here is the caller's audio.",
+        "clip": "spelled_codes-345-audio_1.flac"
+      }
+    ],
+    "question": "Which of these is the account number the caller read out?",
+    "options": [
+      "None of these is the one they gave.",
+      "2748 8397",
+      "3748 8397",
+      "3748 8257",
+      "3748 8357"
+    ],
+    "answer_index": 4
+  }
+]

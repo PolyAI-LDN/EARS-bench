@@ -1,0 +1,9 @@
+name: Dialog-DCN-1-7B
+organisation: PolyAI
+type: Decision model
+url: https://huggingface.co/PolyAI/Dialog-DCN-1-7B-W4A16
+open_weights: true
+parameters: "7B"
+audio_limit_s: 300
+multi_clip: true
+notes: Dialog-DCN-1 fine-tuned by PolyAI from Qwen2.5-Omni 7B. PolyAI ran its W4A16 weights (4-bit GPTQ) on every row, including rows with more than one clip.

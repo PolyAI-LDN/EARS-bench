@@ -1,0 +1,9 @@
+name: "Clef-Omni"
+organisation: "Cloudflare"
+type: "Decision model"
+url: "https://huggingface.co/Cloudflare/clef-omni"
+open_weights: true
+parameters: "30B-A3B"
+audio_limit_s: null
+multi_clip: true
+notes: "Scored by PolyAI in bf16 at revision 189097bd, with the model's own decision head and record format. Its format puts every clip before the text, so the conversation text carries [audio N] markers where each clip falls. Probabilities are the head's softmax over the options."

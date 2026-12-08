@@ -1,0 +1,9 @@
+name: Decibel-30B-A3B
+organisation: Decagon
+type: Decision model
+url: https://huggingface.co/decagon-ai/Decibel-30B-A3B-v0
+open_weights: true
+parameters: "30B, 3B active"
+audio_limit_s: null
+multi_clip: true
+notes: Scored by PolyAI with its own adapter (revision 8ffed078). A row with one clip uses the model's reference layout; a row with several clips has every clip in context as turns. Clips are not cut.

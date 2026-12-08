@@ -1,0 +1,9 @@
+name: "Qwen2.5-Omni-7B"
+organisation: "Qwen"
+type: "Chat model, reasoning off"
+url: "https://huggingface.co/Qwen/Qwen2.5-Omni-7B"
+open_weights: true
+parameters: "7B"
+audio_limit_s: null
+multi_clip: true
+notes: "Scored by PolyAI in bf16 with Hugging Face transformers. Every clip of a row is in context, interleaved with the conversation's text turns in order, and the agent's instructions are the system message. The options are lettered, and the probabilities are a softmax over the option letters' next-token logits. Clips are given whole."

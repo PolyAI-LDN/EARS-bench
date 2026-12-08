@@ -1,0 +1,4 @@
+numpy>=1.24
+pyyaml>=6.0
+# Optional: only needed to read the gold from Hugging Face (--gold hf:PolyAI/EARS-bench).
+# datasets>=2.18

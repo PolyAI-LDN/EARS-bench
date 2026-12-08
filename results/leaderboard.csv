@@ -1,0 +1,723 @@
+slug,name,organisation,set,track,metric,rows,answered,score,accuracy_answered,ece,brier
+dialog-dcn-1-30b-a3b,Dialog-DCN-1-30B-A3B,PolyAI,turn_taking_answers,conversation,accuracy,500,500,0.952,0.952,0.019807,0.072116
+dialog-dcn-1-30b-a3b,Dialog-DCN-1-30B-A3B,PolyAI,turn_taking_numbers,conversation,accuracy,499,499,0.931864,0.931864,0.031946,0.097374
+dialog-dcn-1-30b-a3b,Dialog-DCN-1-30B-A3B,PolyAI,turn_taking_asides,conversation,accuracy,470,470,0.919149,0.919149,0.028273,0.113935
+dialog-dcn-1-30b-a3b,Dialog-DCN-1-30B-A3B,PolyAI,gaps_and_overlaps,conversation,accuracy,400,400,0.945,0.945,0.041836,0.075039
+dialog-dcn-1-30b-a3b,Dialog-DCN-1-30B-A3B,PolyAI,addressee,conversation,accuracy,400,400,0.9875,0.9875,0.029719,0.017277
+dialog-dcn-1-30b-a3b,Dialog-DCN-1-30B-A3B,PolyAI,dialogue_turns,conversation,accuracy,400,400,0.76,0.76,0.092805,0.362142
+dialog-dcn-1-30b-a3b,Dialog-DCN-1-30B-A3B,PolyAI,telephony_tones,conversation,accuracy,400,400,0.905,0.905,0.062692,0.116457
+dialog-dcn-1-30b-a3b,Dialog-DCN-1-30B-A3B,PolyAI,ivr_navigation,conversation,accuracy,400,400,0.995,0.995,0.044089,0.01129
+dialog-dcn-1-30b-a3b,Dialog-DCN-1-30B-A3B,PolyAI,agent_echo,conversation,accuracy,400,400,0.995,0.995,0.033404,0.00794
+dialog-dcn-1-30b-a3b,Dialog-DCN-1-30B-A3B,PolyAI,early_intent,conversation,accuracy,400,400,0.9375,0.9375,0.063186,0.089012
+dialog-dcn-1-30b-a3b,Dialog-DCN-1-30B-A3B,PolyAI,diarization,speakers,accuracy,400,400,0.905,0.905,0.047931,0.149207
+dialog-dcn-1-30b-a3b,Dialog-DCN-1-30B-A3B,PolyAI,diarization_meetings,speakers,accuracy,400,400,0.8575,0.8575,0.041981,0.213247
+dialog-dcn-1-30b-a3b,Dialog-DCN-1-30B-A3B,PolyAI,speaker_id,speakers,accuracy,400,400,0.9375,0.9375,0.056398,0.100445
+dialog-dcn-1-30b-a3b,Dialog-DCN-1-30B-A3B,PolyAI,which_voice_said_it,speakers,accuracy,400,400,0.9775,0.9775,0.027863,0.044063
+dialog-dcn-1-30b-a3b,Dialog-DCN-1-30B-A3B,PolyAI,who_said_what,speakers,accuracy,400,400,0.865,0.865,0.066344,0.198517
+dialog-dcn-1-30b-a3b,Dialog-DCN-1-30B-A3B,PolyAI,real_or_synthetic_voice,speakers,accuracy,400,400,0.925,0.925,0.012202,0.117776
+dialog-dcn-1-30b-a3b,Dialog-DCN-1-30B-A3B,PolyAI,compare_delivery,delivery,accuracy,400,400,0.9475,0.9475,0.034965,0.07114
+dialog-dcn-1-30b-a3b,Dialog-DCN-1-30B-A3B,PolyAI,vocal_affect,delivery,accuracy,400,400,0.9625,0.9625,0.051303,0.072537
+dialog-dcn-1-30b-a3b,Dialog-DCN-1-30B-A3B,PolyAI,prosody,delivery,accuracy,400,400,0.98,0.98,0.030891,0.030793
+dialog-dcn-1-30b-a3b,Dialog-DCN-1-30B-A3B,PolyAI,event_order,sound,accuracy,400,400,0.965,0.965,0.042798,0.044407
+dialog-dcn-1-30b-a3b,Dialog-DCN-1-30B-A3B,PolyAI,sound_timing,sound,accuracy,400,400,0.895,0.895,0.025555,0.151572
+dialog-dcn-1-30b-a3b,Dialog-DCN-1-30B-A3B,PolyAI,compare_pitch_speed_loudness,sound,accuracy,400,400,0.84,0.84,0.038204,0.237723
+dialog-dcn-1-30b-a3b,Dialog-DCN-1-30B-A3B,PolyAI,clotho_aqa,sound,accuracy,400,400,0.8525,0.8525,0.048833,0.182859
+dialog-dcn-1-30b-a3b,Dialog-DCN-1-30B-A3B,PolyAI,sound_change,sound,accuracy,400,400,0.965,0.965,0.041538,0.05176
+dialog-dcn-1-30b-a3b,Dialog-DCN-1-30B-A3B,PolyAI,counting,sound,accuracy,391,391,0.570332,0.570332,0.064128,0.492698
+dialog-dcn-1-30b-a3b,Dialog-DCN-1-30B-A3B,PolyAI,music,sound,accuracy,400,400,0.735,0.735,0.071515,0.31358
+dialog-dcn-1-30b-a3b,Dialog-DCN-1-30B-A3B,PolyAI,music_synthetic,sound,accuracy,400,400,0.8025,0.8025,0.060982,0.241494
+dialog-dcn-1-30b-a3b,Dialog-DCN-1-30B-A3B,PolyAI,keyword_said,content,accuracy,400,400,0.99,0.99,0.019864,0.019485
+dialog-dcn-1-30b-a3b,Dialog-DCN-1-30B-A3B,PolyAI,call_basics,content,accuracy,400,400,0.965,0.965,0.034918,0.060003
+dialog-dcn-1-30b-a3b,Dialog-DCN-1-30B-A3B,PolyAI,spoken_reasoning,content,accuracy,218,218,0.995413,0.995413,0.042841,0.006742
+dialog-dcn-1-30b-a3b,Dialog-DCN-1-30B-A3B,PolyAI,spelled_codes,content,accuracy,400,400,0.995,0.995,0.027939,0.010564
+dialog-dcn-1-30b-a3b,Dialog-DCN-1-30B-A3B,PolyAI,audio_grounding,content,accuracy,400,400,0.9475,0.9475,0.036779,0.084708
+dialog-dcn-1-30b-a3b,Dialog-DCN-1-30B-A3B,PolyAI,avatar_shape,content,accuracy,240,240,0.85,0.85,0.048257,0.226575
+dialog-dcn-1-30b-a3b,Dialog-DCN-1-30B-A3B,PolyAI,dialogue_state,content,accuracy,400,400,0.96,0.96,0.024988,0.065894
+dialog-dcn-1-30b-a3b,Dialog-DCN-1-30B-A3B,PolyAI,reply_judgement,content,accuracy,500,500,0.808,0.808,0.05444,0.262135
+dialog-dcn-1-30b-a3b,Dialog-DCN-1-30B-A3B,PolyAI,language_id,content,accuracy,400,400,0.9675,0.9675,0.035777,0.045178
+dialog-dcn-1-30b-a3b,Dialog-DCN-1-30B-A3B,PolyAI,multilingual_transcripts,content,accuracy,400,400,0.905,0.905,0.040612,0.132317
+dialog-dcn-1-30b-a3b,Dialog-DCN-1-30B-A3B,PolyAI,tts_errors,content,accuracy,400,400,0.9475,0.9475,0.03599,0.081987
+dialog-dcn-1-7b,Dialog-DCN-1-7B,PolyAI,turn_taking_answers,conversation,accuracy,500,500,0.952,0.952,0.025347,0.072941
+dialog-dcn-1-7b,Dialog-DCN-1-7B,PolyAI,turn_taking_numbers,conversation,accuracy,499,499,0.955912,0.955912,0.01455,0.076099
+dialog-dcn-1-7b,Dialog-DCN-1-7B,PolyAI,turn_taking_asides,conversation,accuracy,470,470,0.914894,0.914894,0.022771,0.130921
+dialog-dcn-1-7b,Dialog-DCN-1-7B,PolyAI,gaps_and_overlaps,conversation,accuracy,400,400,0.93,0.93,0.035361,0.101878
+dialog-dcn-1-7b,Dialog-DCN-1-7B,PolyAI,addressee,conversation,accuracy,400,400,0.9875,0.9875,0.031392,0.017489
+dialog-dcn-1-7b,Dialog-DCN-1-7B,PolyAI,dialogue_turns,conversation,accuracy,400,400,0.7075,0.7075,0.097047,0.399064
+dialog-dcn-1-7b,Dialog-DCN-1-7B,PolyAI,telephony_tones,conversation,accuracy,400,400,0.875,0.875,0.071138,0.139501
+dialog-dcn-1-7b,Dialog-DCN-1-7B,PolyAI,ivr_navigation,conversation,accuracy,400,400,0.9875,0.9875,0.036932,0.021187
+dialog-dcn-1-7b,Dialog-DCN-1-7B,PolyAI,agent_echo,conversation,accuracy,400,400,0.99,0.99,0.037298,0.01389
+dialog-dcn-1-7b,Dialog-DCN-1-7B,PolyAI,early_intent,conversation,accuracy,400,400,0.94,0.94,0.060198,0.09021
+dialog-dcn-1-7b,Dialog-DCN-1-7B,PolyAI,diarization,speakers,accuracy,400,400,0.855,0.855,0.045435,0.205696
+dialog-dcn-1-7b,Dialog-DCN-1-7B,PolyAI,diarization_meetings,speakers,accuracy,400,400,0.835,0.835,0.030768,0.239192
+dialog-dcn-1-7b,Dialog-DCN-1-7B,PolyAI,speaker_id,speakers,accuracy,400,400,0.925,0.925,0.059351,0.112285
+dialog-dcn-1-7b,Dialog-DCN-1-7B,PolyAI,which_voice_said_it,speakers,accuracy,400,400,0.97,0.97,0.032019,0.047736
+dialog-dcn-1-7b,Dialog-DCN-1-7B,PolyAI,who_said_what,speakers,accuracy,400,400,0.74,0.74,0.064571,0.343271
+dialog-dcn-1-7b,Dialog-DCN-1-7B,PolyAI,real_or_synthetic_voice,speakers,accuracy,400,400,0.905,0.905,0.017993,0.139444
+dialog-dcn-1-7b,Dialog-DCN-1-7B,PolyAI,compare_delivery,delivery,accuracy,400,400,0.95,0.95,0.042466,0.070152
+dialog-dcn-1-7b,Dialog-DCN-1-7B,PolyAI,vocal_affect,delivery,accuracy,400,400,0.945,0.945,0.034265,0.096948
+dialog-dcn-1-7b,Dialog-DCN-1-7B,PolyAI,prosody,delivery,accuracy,400,400,0.9725,0.9725,0.036515,0.041267
+dialog-dcn-1-7b,Dialog-DCN-1-7B,PolyAI,event_order,sound,accuracy,400,400,0.975,0.975,0.032533,0.03644
+dialog-dcn-1-7b,Dialog-DCN-1-7B,PolyAI,sound_timing,sound,accuracy,400,400,0.8425,0.8425,0.032675,0.20648
+dialog-dcn-1-7b,Dialog-DCN-1-7B,PolyAI,compare_pitch_speed_loudness,sound,accuracy,400,400,0.755,0.755,0.051636,0.309467
+dialog-dcn-1-7b,Dialog-DCN-1-7B,PolyAI,clotho_aqa,sound,accuracy,400,400,0.85,0.85,0.053493,0.203706
+dialog-dcn-1-7b,Dialog-DCN-1-7B,PolyAI,sound_change,sound,accuracy,400,400,0.94,0.94,0.051177,0.090845
+dialog-dcn-1-7b,Dialog-DCN-1-7B,PolyAI,counting,sound,accuracy,391,391,0.55243,0.55243,0.096098,0.519487
+dialog-dcn-1-7b,Dialog-DCN-1-7B,PolyAI,music,sound,accuracy,400,400,0.735,0.735,0.05888,0.322118
+dialog-dcn-1-7b,Dialog-DCN-1-7B,PolyAI,music_synthetic,sound,accuracy,400,400,0.8325,0.8325,0.057208,0.220682
+dialog-dcn-1-7b,Dialog-DCN-1-7B,PolyAI,keyword_said,content,accuracy,400,400,1.0,1.0,0.027367,0.00164
+dialog-dcn-1-7b,Dialog-DCN-1-7B,PolyAI,call_basics,content,accuracy,400,400,0.9475,0.9475,0.021611,0.080761
+dialog-dcn-1-7b,Dialog-DCN-1-7B,PolyAI,spoken_reasoning,content,accuracy,218,218,0.981651,0.981651,0.05116,0.029158
+dialog-dcn-1-7b,Dialog-DCN-1-7B,PolyAI,spelled_codes,content,accuracy,400,400,0.995,0.995,0.027276,0.011233
+dialog-dcn-1-7b,Dialog-DCN-1-7B,PolyAI,audio_grounding,content,accuracy,400,400,0.9275,0.9275,0.04068,0.102875
+dialog-dcn-1-7b,Dialog-DCN-1-7B,PolyAI,avatar_shape,content,accuracy,240,240,0.833333,0.833333,0.065435,0.241911
+dialog-dcn-1-7b,Dialog-DCN-1-7B,PolyAI,dialogue_state,content,accuracy,400,400,0.93,0.93,0.04576,0.08894
+dialog-dcn-1-7b,Dialog-DCN-1-7B,PolyAI,reply_judgement,content,accuracy,500,500,0.696,0.696,0.137329,0.422384
+dialog-dcn-1-7b,Dialog-DCN-1-7B,PolyAI,language_id,content,accuracy,400,400,0.9425,0.9425,0.030884,0.087216
+dialog-dcn-1-7b,Dialog-DCN-1-7B,PolyAI,multilingual_transcripts,content,accuracy,400,400,0.835,0.835,0.027393,0.215464
+dialog-dcn-1-7b,Dialog-DCN-1-7B,PolyAI,tts_errors,content,accuracy,400,400,0.925,0.925,0.03549,0.098588
+dialog-dcn-1-e4b,Dialog-DCN-1-E4B,PolyAI,turn_taking_answers,conversation,accuracy,500,500,0.954,0.954,0.018114,0.083632
+dialog-dcn-1-e4b,Dialog-DCN-1-E4B,PolyAI,turn_taking_numbers,conversation,accuracy,499,499,0.933868,0.933868,0.022746,0.111932
+dialog-dcn-1-e4b,Dialog-DCN-1-E4B,PolyAI,turn_taking_asides,conversation,accuracy,470,470,0.880851,0.880851,0.046824,0.189303
+dialog-dcn-1-e4b,Dialog-DCN-1-E4B,PolyAI,gaps_and_overlaps,conversation,accuracy,400,400,0.935,0.935,0.033708,0.092377
+dialog-dcn-1-e4b,Dialog-DCN-1-E4B,PolyAI,addressee,conversation,accuracy,400,400,0.9875,0.9875,0.021767,0.023986
+dialog-dcn-1-e4b,Dialog-DCN-1-E4B,PolyAI,dialogue_turns,conversation,accuracy,400,400,0.6075,0.6075,0.220207,0.585081
+dialog-dcn-1-e4b,Dialog-DCN-1-E4B,PolyAI,telephony_tones,conversation,accuracy,400,400,0.9275,0.9275,0.067555,0.113389
+dialog-dcn-1-e4b,Dialog-DCN-1-E4B,PolyAI,ivr_navigation,conversation,accuracy,400,400,0.9875,0.9875,0.042639,0.017859
+dialog-dcn-1-e4b,Dialog-DCN-1-E4B,PolyAI,agent_echo,conversation,accuracy,400,400,0.9675,0.9675,0.031923,0.045344
+dialog-dcn-1-e4b,Dialog-DCN-1-E4B,PolyAI,early_intent,conversation,accuracy,400,400,0.9375,0.9375,0.058917,0.101154
+dialog-dcn-1-e4b,Dialog-DCN-1-E4B,PolyAI,diarization,speakers,accuracy,400,400,0.8425,0.8425,0.0609,0.193816
+dialog-dcn-1-e4b,Dialog-DCN-1-E4B,PolyAI,diarization_meetings,speakers,accuracy,400,400,0.8075,0.8075,0.052646,0.258683
+dialog-dcn-1-e4b,Dialog-DCN-1-E4B,PolyAI,speaker_id,speakers,accuracy,400,400,0.89,0.89,0.047821,0.171808
+dialog-dcn-1-e4b,Dialog-DCN-1-E4B,PolyAI,which_voice_said_it,speakers,accuracy,400,400,0.935,0.935,0.008751,0.103199
+dialog-dcn-1-e4b,Dialog-DCN-1-E4B,PolyAI,who_said_what,speakers,accuracy,400,400,0.6775,0.6775,0.198561,0.513822
+dialog-dcn-1-e4b,Dialog-DCN-1-E4B,PolyAI,real_or_synthetic_voice,speakers,accuracy,400,400,0.9175,0.9175,0.030972,0.123335
+dialog-dcn-1-e4b,Dialog-DCN-1-E4B,PolyAI,compare_delivery,delivery,accuracy,400,400,0.9475,0.9475,0.03426,0.074209
+dialog-dcn-1-e4b,Dialog-DCN-1-E4B,PolyAI,vocal_affect,delivery,accuracy,400,400,0.9525,0.9525,0.043442,0.088516
+dialog-dcn-1-e4b,Dialog-DCN-1-E4B,PolyAI,prosody,delivery,accuracy,400,400,0.975,0.975,0.015543,0.043398
+dialog-dcn-1-e4b,Dialog-DCN-1-E4B,PolyAI,event_order,sound,accuracy,400,400,0.96,0.96,0.031804,0.055216
+dialog-dcn-1-e4b,Dialog-DCN-1-E4B,PolyAI,sound_timing,sound,accuracy,400,400,0.88,0.88,0.039531,0.14938
+dialog-dcn-1-e4b,Dialog-DCN-1-E4B,PolyAI,compare_pitch_speed_loudness,sound,accuracy,400,400,0.785,0.785,0.032782,0.303217
+dialog-dcn-1-e4b,Dialog-DCN-1-E4B,PolyAI,clotho_aqa,sound,accuracy,400,400,0.82,0.82,0.021495,0.259558
+dialog-dcn-1-e4b,Dialog-DCN-1-E4B,PolyAI,sound_change,sound,accuracy,400,400,0.9475,0.9475,0.043898,0.074107
+dialog-dcn-1-e4b,Dialog-DCN-1-E4B,PolyAI,counting,sound,accuracy,391,391,0.55243,0.55243,0.048659,0.51581
+dialog-dcn-1-e4b,Dialog-DCN-1-E4B,PolyAI,music,sound,accuracy,400,400,0.605,0.605,0.107511,0.423494
+dialog-dcn-1-e4b,Dialog-DCN-1-E4B,PolyAI,music_synthetic,sound,accuracy,400,400,0.645,0.645,0.074547,0.390726
+dialog-dcn-1-e4b,Dialog-DCN-1-E4B,PolyAI,keyword_said,content,accuracy,400,400,0.995,0.995,0.028347,0.006025
+dialog-dcn-1-e4b,Dialog-DCN-1-E4B,PolyAI,call_basics,content,accuracy,400,400,0.955,0.955,0.035098,0.083784
+dialog-dcn-1-e4b,Dialog-DCN-1-E4B,PolyAI,spoken_reasoning,content,accuracy,218,218,0.963303,0.963303,0.038827,0.052152
+dialog-dcn-1-e4b,Dialog-DCN-1-E4B,PolyAI,spelled_codes,content,accuracy,400,400,0.99,0.99,0.023343,0.017743
+dialog-dcn-1-e4b,Dialog-DCN-1-E4B,PolyAI,audio_grounding,content,accuracy,400,400,0.9225,0.9225,0.032845,0.119046
+dialog-dcn-1-e4b,Dialog-DCN-1-E4B,PolyAI,avatar_shape,content,accuracy,240,240,0.870833,0.870833,0.040036,0.183713
+dialog-dcn-1-e4b,Dialog-DCN-1-E4B,PolyAI,dialogue_state,content,accuracy,400,400,0.93,0.93,0.04967,0.094929
+dialog-dcn-1-e4b,Dialog-DCN-1-E4B,PolyAI,reply_judgement,content,accuracy,500,500,0.698,0.698,0.130561,0.423179
+dialog-dcn-1-e4b,Dialog-DCN-1-E4B,PolyAI,language_id,content,accuracy,400,400,0.98,0.98,0.036334,0.035016
+dialog-dcn-1-e4b,Dialog-DCN-1-E4B,PolyAI,multilingual_transcripts,content,accuracy,400,400,0.8575,0.8575,0.049234,0.211974
+dialog-dcn-1-e4b,Dialog-DCN-1-E4B,PolyAI,tts_errors,content,accuracy,400,400,0.9275,0.9275,0.014664,0.120459
+gpt-realtime-2-1,gpt-realtime-2.1,OpenAI,turn_taking_answers,conversation,accuracy,500,500,0.59,0.59,0.41,0.82
+gpt-realtime-2-1,gpt-realtime-2.1,OpenAI,turn_taking_numbers,conversation,accuracy,499,499,0.509018,0.509018,0.490982,0.981964
+gpt-realtime-2-1,gpt-realtime-2.1,OpenAI,turn_taking_asides,conversation,accuracy,470,470,0.334043,0.334043,0.665957,1.331915
+gpt-realtime-2-1,gpt-realtime-2.1,OpenAI,gaps_and_overlaps,conversation,accuracy,400,400,0.4375,0.4375,0.5625,1.125
+gpt-realtime-2-1,gpt-realtime-2.1,OpenAI,addressee,conversation,accuracy,400,400,0.7775,0.7775,0.2225,0.445
+gpt-realtime-2-1,gpt-realtime-2.1,OpenAI,dialogue_turns,conversation,accuracy,400,400,0.62,0.62,0.38,0.76
+gpt-realtime-2-1,gpt-realtime-2.1,OpenAI,telephony_tones,conversation,accuracy,400,400,0.4125,0.4125,0.5875,1.175
+gpt-realtime-2-1,gpt-realtime-2.1,OpenAI,ivr_navigation,conversation,accuracy,400,400,0.7875,0.7875,0.2125,0.425
+gpt-realtime-2-1,gpt-realtime-2.1,OpenAI,agent_echo,conversation,accuracy,400,400,0.525,0.525,0.475,0.95
+gpt-realtime-2-1,gpt-realtime-2.1,OpenAI,early_intent,conversation,accuracy,400,400,0.945,0.945,0.055,0.11
+gpt-realtime-2-1,gpt-realtime-2.1,OpenAI,diarization,speakers,accuracy,400,400,0.485,0.485,0.515,1.03
+gpt-realtime-2-1,gpt-realtime-2.1,OpenAI,diarization_meetings,speakers,accuracy,400,400,0.475,0.475,0.525,1.05
+gpt-realtime-2-1,gpt-realtime-2.1,OpenAI,speaker_id,speakers,accuracy,400,400,0.5125,0.5125,0.4875,0.975
+gpt-realtime-2-1,gpt-realtime-2.1,OpenAI,which_voice_said_it,speakers,accuracy,400,400,0.5475,0.5475,0.4525,0.905
+gpt-realtime-2-1,gpt-realtime-2.1,OpenAI,who_said_what,speakers,accuracy,400,400,0.4525,0.4525,0.5475,1.095
+gpt-realtime-2-1,gpt-realtime-2.1,OpenAI,real_or_synthetic_voice,speakers,accuracy,400,400,0.7325,0.7325,0.2675,0.535
+gpt-realtime-2-1,gpt-realtime-2.1,OpenAI,compare_delivery,delivery,accuracy,400,400,0.4825,0.4825,0.5175,1.035
+gpt-realtime-2-1,gpt-realtime-2.1,OpenAI,vocal_affect,delivery,accuracy,400,400,0.48,0.48,0.52,1.04
+gpt-realtime-2-1,gpt-realtime-2.1,OpenAI,prosody,delivery,accuracy,400,400,0.6,0.6,0.4,0.8
+gpt-realtime-2-1,gpt-realtime-2.1,OpenAI,event_order,sound,accuracy,400,400,0.8275,0.8275,0.1725,0.345
+gpt-realtime-2-1,gpt-realtime-2.1,OpenAI,sound_timing,sound,accuracy,400,400,0.4025,0.4025,0.5975,1.195
+gpt-realtime-2-1,gpt-realtime-2.1,OpenAI,compare_pitch_speed_loudness,sound,accuracy,400,400,0.3825,0.3825,0.6175,1.235
+gpt-realtime-2-1,gpt-realtime-2.1,OpenAI,clotho_aqa,sound,accuracy,400,400,0.7975,0.7975,0.2025,0.405
+gpt-realtime-2-1,gpt-realtime-2.1,OpenAI,sound_change,sound,accuracy,400,400,0.3275,0.3275,0.6725,1.345
+gpt-realtime-2-1,gpt-realtime-2.1,OpenAI,counting,sound,accuracy,391,391,0.396419,0.396419,0.603581,1.207161
+gpt-realtime-2-1,gpt-realtime-2.1,OpenAI,music,sound,accuracy,400,400,0.51,0.51,0.49,0.98
+gpt-realtime-2-1,gpt-realtime-2.1,OpenAI,music_synthetic,sound,accuracy,400,400,0.3625,0.3625,0.6375,1.275
+gpt-realtime-2-1,gpt-realtime-2.1,OpenAI,keyword_said,content,accuracy,400,400,0.9875,0.9875,0.0125,0.025
+gpt-realtime-2-1,gpt-realtime-2.1,OpenAI,call_basics,content,accuracy,400,400,0.6775,0.6775,0.3225,0.645
+gpt-realtime-2-1,gpt-realtime-2.1,OpenAI,spoken_reasoning,content,accuracy,218,218,0.972477,0.972477,0.027523,0.055046
+gpt-realtime-2-1,gpt-realtime-2.1,OpenAI,spelled_codes,content,accuracy,400,400,0.965,0.965,0.035,0.07
+gpt-realtime-2-1,gpt-realtime-2.1,OpenAI,audio_grounding,content,accuracy,400,400,0.8375,0.8375,0.1625,0.325
+gpt-realtime-2-1,gpt-realtime-2.1,OpenAI,avatar_shape,content,accuracy,240,240,0.675,0.675,0.325,0.65
+gpt-realtime-2-1,gpt-realtime-2.1,OpenAI,dialogue_state,content,accuracy,400,400,0.8875,0.8875,0.1125,0.225
+gpt-realtime-2-1,gpt-realtime-2.1,OpenAI,reply_judgement,content,accuracy,500,500,0.892,0.892,0.108,0.216
+gpt-realtime-2-1,gpt-realtime-2.1,OpenAI,language_id,content,accuracy,400,400,0.935,0.935,0.065,0.13
+gpt-realtime-2-1,gpt-realtime-2.1,OpenAI,multilingual_transcripts,content,accuracy,400,400,0.9,0.9,0.1,0.2
+gpt-realtime-2-1,gpt-realtime-2.1,OpenAI,tts_errors,content,accuracy,400,400,0.66,0.66,0.34,0.68
+decibel-30b-a3b,Decibel-30B-A3B,Decagon,turn_taking_answers,conversation,accuracy,500,500,0.48,0.48,0.216154,0.63488
+decibel-30b-a3b,Decibel-30B-A3B,Decagon,turn_taking_numbers,conversation,accuracy,499,499,0.392786,0.392786,0.397988,0.773182
+decibel-30b-a3b,Decibel-30B-A3B,Decagon,turn_taking_asides,conversation,accuracy,470,470,0.374468,0.374468,0.345336,0.863128
+decibel-30b-a3b,Decibel-30B-A3B,Decagon,gaps_and_overlaps,conversation,accuracy,400,400,0.5025,0.5025,0.068143,0.57233
+decibel-30b-a3b,Decibel-30B-A3B,Decagon,addressee,conversation,accuracy,400,400,0.7325,0.7325,0.049638,0.383922
+decibel-30b-a3b,Decibel-30B-A3B,Decagon,dialogue_turns,conversation,accuracy,400,400,0.5775,0.5775,0.173532,0.620798
+decibel-30b-a3b,Decibel-30B-A3B,Decagon,telephony_tones,conversation,accuracy,400,400,0.3725,0.3725,0.22539,0.81343
+decibel-30b-a3b,Decibel-30B-A3B,Decagon,ivr_navigation,conversation,accuracy,400,400,0.77,0.77,0.056392,0.33588
+decibel-30b-a3b,Decibel-30B-A3B,Decagon,agent_echo,conversation,accuracy,400,400,0.4525,0.4525,0.196073,0.653534
+decibel-30b-a3b,Decibel-30B-A3B,Decagon,early_intent,conversation,accuracy,400,400,0.9125,0.9125,0.017217,0.138812
+decibel-30b-a3b,Decibel-30B-A3B,Decagon,diarization,speakers,accuracy,400,400,0.51,0.51,0.182754,0.648428
+decibel-30b-a3b,Decibel-30B-A3B,Decagon,diarization_meetings,speakers,accuracy,400,400,0.49,0.49,0.203471,0.661026
+decibel-30b-a3b,Decibel-30B-A3B,Decagon,speaker_id,speakers,accuracy,400,400,0.655,0.655,0.122577,0.472578
+decibel-30b-a3b,Decibel-30B-A3B,Decagon,which_voice_said_it,speakers,accuracy,400,400,0.6125,0.6125,0.156961,0.55258
+decibel-30b-a3b,Decibel-30B-A3B,Decagon,who_said_what,speakers,accuracy,400,400,0.485,0.485,0.209252,0.682166
+decibel-30b-a3b,Decibel-30B-A3B,Decagon,real_or_synthetic_voice,speakers,accuracy,400,400,0.5775,0.5775,0.349999,0.737171
+decibel-30b-a3b,Decibel-30B-A3B,Decagon,compare_delivery,delivery,accuracy,400,400,0.5325,0.5325,0.1897,0.671422
+decibel-30b-a3b,Decibel-30B-A3B,Decagon,vocal_affect,delivery,accuracy,400,400,0.6725,0.6725,0.078685,0.449293
+decibel-30b-a3b,Decibel-30B-A3B,Decagon,prosody,delivery,accuracy,400,400,0.7175,0.7175,0.05464,0.360861
+decibel-30b-a3b,Decibel-30B-A3B,Decagon,event_order,sound,accuracy,400,400,0.8825,0.8825,0.025357,0.158496
+decibel-30b-a3b,Decibel-30B-A3B,Decagon,sound_timing,sound,accuracy,400,400,0.5125,0.5125,0.104675,0.585948
+decibel-30b-a3b,Decibel-30B-A3B,Decagon,compare_pitch_speed_loudness,sound,accuracy,400,400,0.43,0.43,0.303766,0.8555
+decibel-30b-a3b,Decibel-30B-A3B,Decagon,clotho_aqa,sound,accuracy,400,400,0.8375,0.8375,0.04446,0.244488
+decibel-30b-a3b,Decibel-30B-A3B,Decagon,sound_change,sound,accuracy,400,400,0.5825,0.5825,0.074098,0.530247
+decibel-30b-a3b,Decibel-30B-A3B,Decagon,counting,sound,accuracy,391,391,0.337596,0.337596,0.107741,0.74431
+decibel-30b-a3b,Decibel-30B-A3B,Decagon,music,sound,accuracy,400,400,0.575,0.575,0.06651,0.529131
+decibel-30b-a3b,Decibel-30B-A3B,Decagon,music_synthetic,sound,accuracy,400,400,0.465,0.465,0.112114,0.668604
+decibel-30b-a3b,Decibel-30B-A3B,Decagon,keyword_said,content,accuracy,400,400,1.0,1.0,0.012868,0.002676
+decibel-30b-a3b,Decibel-30B-A3B,Decagon,call_basics,content,accuracy,400,400,0.785,0.785,0.068814,0.319886
+decibel-30b-a3b,Decibel-30B-A3B,Decagon,spoken_reasoning,content,accuracy,218,218,0.995413,0.995413,0.023843,0.014716
+decibel-30b-a3b,Decibel-30B-A3B,Decagon,spelled_codes,content,accuracy,400,400,0.88,0.88,0.028427,0.181845
+decibel-30b-a3b,Decibel-30B-A3B,Decagon,audio_grounding,content,accuracy,400,400,0.8175,0.8175,0.062293,0.247817
+decibel-30b-a3b,Decibel-30B-A3B,Decagon,avatar_shape,content,accuracy,240,240,0.65,0.65,0.063485,0.429643
+decibel-30b-a3b,Decibel-30B-A3B,Decagon,dialogue_state,content,accuracy,400,400,0.6725,0.6725,0.10366,0.451958
+decibel-30b-a3b,Decibel-30B-A3B,Decagon,reply_judgement,content,accuracy,500,500,0.7,0.7,0.118552,0.431171
+decibel-30b-a3b,Decibel-30B-A3B,Decagon,language_id,content,accuracy,400,400,0.845,0.845,0.026741,0.206535
+decibel-30b-a3b,Decibel-30B-A3B,Decagon,multilingual_transcripts,content,accuracy,400,400,0.73,0.73,0.166408,0.430665
+decibel-30b-a3b,Decibel-30B-A3B,Decagon,tts_errors,content,accuracy,400,400,0.4725,0.4725,0.217044,0.729156
+qwen3-omni-30b-a3b-instruct,Qwen3-Omni-30B-A3B-Instruct,Qwen,turn_taking_answers,conversation,accuracy,500,500,0.592,0.592,0.272673,0.638897
+qwen3-omni-30b-a3b-instruct,Qwen3-Omni-30B-A3B-Instruct,Qwen,turn_taking_numbers,conversation,accuracy,499,499,0.677355,0.677355,0.173434,0.480329
+qwen3-omni-30b-a3b-instruct,Qwen3-Omni-30B-A3B-Instruct,Qwen,turn_taking_asides,conversation,accuracy,470,470,0.376596,0.376596,0.473378,0.993218
+qwen3-omni-30b-a3b-instruct,Qwen3-Omni-30B-A3B-Instruct,Qwen,gaps_and_overlaps,conversation,accuracy,400,400,0.4425,0.4425,0.232242,0.714339
+qwen3-omni-30b-a3b-instruct,Qwen3-Omni-30B-A3B-Instruct,Qwen,addressee,conversation,accuracy,400,400,0.725,0.725,0.161414,0.409101
+qwen3-omni-30b-a3b-instruct,Qwen3-Omni-30B-A3B-Instruct,Qwen,dialogue_turns,conversation,accuracy,400,400,0.5425,0.5425,0.268026,0.691185
+qwen3-omni-30b-a3b-instruct,Qwen3-Omni-30B-A3B-Instruct,Qwen,telephony_tones,conversation,accuracy,400,400,0.32,0.32,0.365035,0.920454
+qwen3-omni-30b-a3b-instruct,Qwen3-Omni-30B-A3B-Instruct,Qwen,ivr_navigation,conversation,accuracy,400,400,0.745,0.745,0.153882,0.412975
+qwen3-omni-30b-a3b-instruct,Qwen3-Omni-30B-A3B-Instruct,Qwen,agent_echo,conversation,accuracy,400,400,0.4,0.4,0.438971,0.951751
+qwen3-omni-30b-a3b-instruct,Qwen3-Omni-30B-A3B-Instruct,Qwen,early_intent,conversation,accuracy,400,400,0.89,0.89,0.072316,0.183351
+qwen3-omni-30b-a3b-instruct,Qwen3-Omni-30B-A3B-Instruct,Qwen,diarization,speakers,accuracy,400,400,0.48,0.48,0.310447,0.763828
+qwen3-omni-30b-a3b-instruct,Qwen3-Omni-30B-A3B-Instruct,Qwen,diarization_meetings,speakers,accuracy,400,400,0.465,0.465,0.333893,0.807621
+qwen3-omni-30b-a3b-instruct,Qwen3-Omni-30B-A3B-Instruct,Qwen,speaker_id,speakers,accuracy,400,400,0.5825,0.5825,0.293419,0.673378
+qwen3-omni-30b-a3b-instruct,Qwen3-Omni-30B-A3B-Instruct,Qwen,which_voice_said_it,speakers,accuracy,400,400,0.6025,0.6025,0.278689,0.659879
+qwen3-omni-30b-a3b-instruct,Qwen3-Omni-30B-A3B-Instruct,Qwen,who_said_what,speakers,accuracy,400,400,0.4625,0.4625,0.324092,0.814893
+qwen3-omni-30b-a3b-instruct,Qwen3-Omni-30B-A3B-Instruct,Qwen,real_or_synthetic_voice,speakers,accuracy,400,400,0.66,0.66,0.275972,0.581193
+qwen3-omni-30b-a3b-instruct,Qwen3-Omni-30B-A3B-Instruct,Qwen,compare_delivery,delivery,accuracy,400,400,0.5175,0.5175,0.289816,0.702037
+qwen3-omni-30b-a3b-instruct,Qwen3-Omni-30B-A3B-Instruct,Qwen,vocal_affect,delivery,accuracy,400,400,0.605,0.605,0.280603,0.660207
+qwen3-omni-30b-a3b-instruct,Qwen3-Omni-30B-A3B-Instruct,Qwen,prosody,delivery,accuracy,400,400,0.665,0.665,0.215677,0.545243
+qwen3-omni-30b-a3b-instruct,Qwen3-Omni-30B-A3B-Instruct,Qwen,event_order,sound,accuracy,400,400,0.85,0.85,0.086083,0.215395
+qwen3-omni-30b-a3b-instruct,Qwen3-Omni-30B-A3B-Instruct,Qwen,sound_timing,sound,accuracy,400,400,0.465,0.465,0.243627,0.72738
+qwen3-omni-30b-a3b-instruct,Qwen3-Omni-30B-A3B-Instruct,Qwen,compare_pitch_speed_loudness,sound,accuracy,400,400,0.3875,0.3875,0.355029,0.892651
+qwen3-omni-30b-a3b-instruct,Qwen3-Omni-30B-A3B-Instruct,Qwen,clotho_aqa,sound,accuracy,400,400,0.8,0.8,0.117869,0.316336
+qwen3-omni-30b-a3b-instruct,Qwen3-Omni-30B-A3B-Instruct,Qwen,sound_change,sound,accuracy,400,400,0.46,0.46,0.332128,0.803337
+qwen3-omni-30b-a3b-instruct,Qwen3-Omni-30B-A3B-Instruct,Qwen,counting,sound,accuracy,391,391,0.289003,0.289003,0.320886,0.925247
+qwen3-omni-30b-a3b-instruct,Qwen3-Omni-30B-A3B-Instruct,Qwen,music,sound,accuracy,400,400,0.5275,0.5275,0.250957,0.652223
+qwen3-omni-30b-a3b-instruct,Qwen3-Omni-30B-A3B-Instruct,Qwen,music_synthetic,sound,accuracy,400,400,0.4275,0.4275,0.283633,0.789584
+qwen3-omni-30b-a3b-instruct,Qwen3-Omni-30B-A3B-Instruct,Qwen,keyword_said,content,accuracy,400,400,0.9975,0.9975,0.008785,0.003922
+qwen3-omni-30b-a3b-instruct,Qwen3-Omni-30B-A3B-Instruct,Qwen,call_basics,content,accuracy,400,400,0.705,0.705,0.176322,0.459197
+qwen3-omni-30b-a3b-instruct,Qwen3-Omni-30B-A3B-Instruct,Qwen,spoken_reasoning,content,accuracy,218,218,0.986239,0.986239,0.015701,0.020874
+qwen3-omni-30b-a3b-instruct,Qwen3-Omni-30B-A3B-Instruct,Qwen,spelled_codes,content,accuracy,400,400,0.865,0.865,0.066311,0.217499
+qwen3-omni-30b-a3b-instruct,Qwen3-Omni-30B-A3B-Instruct,Qwen,audio_grounding,content,accuracy,400,400,0.8275,0.8275,0.092084,0.260208
+qwen3-omni-30b-a3b-instruct,Qwen3-Omni-30B-A3B-Instruct,Qwen,avatar_shape,content,accuracy,240,240,0.6875,0.6875,0.194288,0.505622
+qwen3-omni-30b-a3b-instruct,Qwen3-Omni-30B-A3B-Instruct,Qwen,dialogue_state,content,accuracy,400,400,0.7475,0.7475,0.141482,0.38326
+qwen3-omni-30b-a3b-instruct,Qwen3-Omni-30B-A3B-Instruct,Qwen,reply_judgement,content,accuracy,500,500,0.706,0.706,0.221618,0.487905
+qwen3-omni-30b-a3b-instruct,Qwen3-Omni-30B-A3B-Instruct,Qwen,language_id,content,accuracy,400,400,0.7775,0.7775,0.116982,0.330233
+qwen3-omni-30b-a3b-instruct,Qwen3-Omni-30B-A3B-Instruct,Qwen,multilingual_transcripts,content,accuracy,400,400,0.7675,0.7675,0.130636,0.358624
+qwen3-omni-30b-a3b-instruct,Qwen3-Omni-30B-A3B-Instruct,Qwen,tts_errors,content,accuracy,400,400,0.535,0.535,0.226161,0.676095
+dialog-rsn-1,Dialog-RSN-1,PolyAI,turn_taking_answers,conversation,accuracy,500,500,0.886,0.886,0.082359,0.19713
+dialog-rsn-1,Dialog-RSN-1,PolyAI,turn_taking_numbers,conversation,accuracy,499,499,0.925852,0.925852,0.04767,0.120131
+dialog-rsn-1,Dialog-RSN-1,PolyAI,turn_taking_asides,conversation,accuracy,470,470,0.706383,0.706383,0.238322,0.533377
+dialog-rsn-1,Dialog-RSN-1,PolyAI,gaps_and_overlaps,conversation,accuracy,400,400,0.525,0.525,0.137204,0.560566
+dialog-rsn-1,Dialog-RSN-1,PolyAI,addressee,conversation,accuracy,400,400,0.67,0.67,0.107142,0.425694
+dialog-rsn-1,Dialog-RSN-1,PolyAI,dialogue_turns,conversation,accuracy,400,400,0.4475,0.4475,0.221835,0.72982
+dialog-rsn-1,Dialog-RSN-1,PolyAI,telephony_tones,conversation,accuracy,400,400,0.42,0.42,0.322408,0.853938
+dialog-rsn-1,Dialog-RSN-1,PolyAI,ivr_navigation,conversation,accuracy,400,384,0.56,0.583333,0.182242,0.585209
+dialog-rsn-1,Dialog-RSN-1,PolyAI,agent_echo,conversation,accuracy,400,400,0.505,0.505,0.183328,0.586188
+dialog-rsn-1,Dialog-RSN-1,PolyAI,early_intent,conversation,accuracy,400,390,0.79,0.810256,0.088846,0.279901
+dialog-rsn-1,Dialog-RSN-1,PolyAI,diarization,speakers,accuracy,400,400,0.5725,0.5725,0.127591,0.524153
+dialog-rsn-1,Dialog-RSN-1,PolyAI,diarization_meetings,speakers,accuracy,400,396,0.52,0.525253,0.147828,0.577983
+dialog-rsn-1,Dialog-RSN-1,PolyAI,speaker_id,speakers,accuracy,400,400,0.57,0.57,0.090093,0.493913
+dialog-rsn-1,Dialog-RSN-1,PolyAI,which_voice_said_it,speakers,accuracy,400,400,0.57,0.57,0.228286,0.611546
+dialog-rsn-1,Dialog-RSN-1,PolyAI,who_said_what,speakers,accuracy,400,388,0.3375,0.347938,0.239239,0.775347
+dialog-rsn-1,Dialog-RSN-1,PolyAI,real_or_synthetic_voice,speakers,accuracy,400,400,0.83,0.83,0.035479,0.235907
+dialog-rsn-1,Dialog-RSN-1,PolyAI,compare_delivery,delivery,accuracy,400,400,0.595,0.595,0.101364,0.554942
+dialog-rsn-1,Dialog-RSN-1,PolyAI,vocal_affect,delivery,accuracy,400,400,0.5875,0.5875,0.26946,0.649616
+dialog-rsn-1,Dialog-RSN-1,PolyAI,prosody,delivery,accuracy,400,399,0.6675,0.669173,0.115238,0.456086
+dialog-rsn-1,Dialog-RSN-1,PolyAI,event_order,sound,accuracy,400,400,0.9225,0.9225,0.046971,0.121944
+dialog-rsn-1,Dialog-RSN-1,PolyAI,sound_timing,sound,accuracy,400,398,0.5625,0.565327,0.162414,0.562024
+dialog-rsn-1,Dialog-RSN-1,PolyAI,compare_pitch_speed_loudness,sound,accuracy,400,399,0.3375,0.338346,0.251695,0.787197
+dialog-rsn-1,Dialog-RSN-1,PolyAI,clotho_aqa,sound,accuracy,400,400,0.705,0.705,0.14577,0.415088
+dialog-rsn-1,Dialog-RSN-1,PolyAI,sound_change,sound,accuracy,400,400,0.45,0.45,0.265261,0.711559
+dialog-rsn-1,Dialog-RSN-1,PolyAI,counting,sound,accuracy,391,389,0.30179,0.303342,0.21631,0.843922
+dialog-rsn-1,Dialog-RSN-1,PolyAI,music,sound,accuracy,400,400,0.4825,0.4825,0.203275,0.62784
+dialog-rsn-1,Dialog-RSN-1,PolyAI,music_synthetic,sound,accuracy,400,400,0.4025,0.4025,0.26027,0.761966
+dialog-rsn-1,Dialog-RSN-1,PolyAI,keyword_said,content,accuracy,400,400,0.99,0.99,0.007302,0.012538
+dialog-rsn-1,Dialog-RSN-1,PolyAI,call_basics,content,accuracy,400,400,0.9075,0.9075,0.018461,0.131777
+dialog-rsn-1,Dialog-RSN-1,PolyAI,spoken_reasoning,content,accuracy,218,217,0.899083,0.903226,0.03448,0.147206
+dialog-rsn-1,Dialog-RSN-1,PolyAI,spelled_codes,content,accuracy,400,400,0.91,0.91,0.03745,0.147895
+dialog-rsn-1,Dialog-RSN-1,PolyAI,audio_grounding,content,accuracy,400,400,0.8325,0.8325,0.084237,0.239768
+dialog-rsn-1,Dialog-RSN-1,PolyAI,avatar_shape,content,accuracy,240,221,0.433333,0.470588,0.34004,0.806558
+dialog-rsn-1,Dialog-RSN-1,PolyAI,dialogue_state,content,accuracy,400,226,0.3825,0.676991,0.160211,0.497523
+dialog-rsn-1,Dialog-RSN-1,PolyAI,reply_judgement,content,accuracy,500,66,0.058,0.439394,0.392149,0.85078
+dialog-rsn-1,Dialog-RSN-1,PolyAI,language_id,content,accuracy,400,400,0.76,0.76,0.089436,0.335557
+dialog-rsn-1,Dialog-RSN-1,PolyAI,multilingual_transcripts,content,accuracy,400,400,0.6725,0.6725,0.221688,0.524403
+dialog-rsn-1,Dialog-RSN-1,PolyAI,tts_errors,content,accuracy,400,399,0.41,0.411028,0.336764,0.836076
+duplexjev-27b,DuplexJev v2.0 (27B),Adventists.ai,turn_taking_answers,conversation,accuracy,500,500,0.782,0.782,0.124789,0.365087
+duplexjev-27b,DuplexJev v2.0 (27B),Adventists.ai,turn_taking_numbers,conversation,accuracy,499,499,0.761523,0.761523,0.09416,0.362805
+duplexjev-27b,DuplexJev v2.0 (27B),Adventists.ai,turn_taking_asides,conversation,accuracy,470,470,0.43617,0.43617,0.423795,0.907791
+duplexjev-27b,DuplexJev v2.0 (27B),Adventists.ai,gaps_and_overlaps,conversation,accuracy,400,400,0.4,0.4,0.296276,0.801766
+duplexjev-27b,DuplexJev v2.0 (27B),Adventists.ai,addressee,conversation,accuracy,400,400,0.6025,0.6025,0.174141,0.554886
+duplexjev-27b,DuplexJev v2.0 (27B),Adventists.ai,dialogue_turns,conversation,accuracy,400,400,0.46,0.46,0.336575,0.814019
+duplexjev-27b,DuplexJev v2.0 (27B),Adventists.ai,telephony_tones,conversation,accuracy,400,400,0.2875,0.2875,0.270948,0.881733
+duplexjev-27b,DuplexJev v2.0 (27B),Adventists.ai,ivr_navigation,conversation,accuracy,400,400,0.73,0.73,0.158175,0.426498
+duplexjev-27b,DuplexJev v2.0 (27B),Adventists.ai,agent_echo,conversation,accuracy,400,400,0.465,0.465,0.268091,0.704339
+duplexjev-27b,DuplexJev v2.0 (27B),Adventists.ai,early_intent,conversation,accuracy,400,400,0.9175,0.9175,0.029375,0.130339
+duplexjev-27b,DuplexJev v2.0 (27B),Adventists.ai,diarization,speakers,accuracy,400,400,0.565,0.565,0.235336,0.65004
+duplexjev-27b,DuplexJev v2.0 (27B),Adventists.ai,diarization_meetings,speakers,accuracy,400,400,0.57,0.57,0.197904,0.616361
+duplexjev-27b,DuplexJev v2.0 (27B),Adventists.ai,speaker_id,speakers,accuracy,400,400,0.405,0.405,0.445083,0.980631
+duplexjev-27b,DuplexJev v2.0 (27B),Adventists.ai,which_voice_said_it,speakers,accuracy,400,400,0.65,0.65,0.224431,0.547958
+duplexjev-27b,DuplexJev v2.0 (27B),Adventists.ai,who_said_what,speakers,accuracy,400,400,0.4,0.4,0.227038,0.748444
+duplexjev-27b,DuplexJev v2.0 (27B),Adventists.ai,real_or_synthetic_voice,speakers,accuracy,400,400,0.5525,0.5525,0.426797,0.849566
+duplexjev-27b,DuplexJev v2.0 (27B),Adventists.ai,compare_delivery,delivery,accuracy,400,400,0.7475,0.7475,0.089145,0.358673
+duplexjev-27b,DuplexJev v2.0 (27B),Adventists.ai,vocal_affect,delivery,accuracy,400,400,0.65,0.65,0.214091,0.570614
+duplexjev-27b,DuplexJev v2.0 (27B),Adventists.ai,prosody,delivery,accuracy,400,400,0.82,0.82,0.086984,0.262046
+duplexjev-27b,DuplexJev v2.0 (27B),Adventists.ai,event_order,sound,accuracy,400,400,0.5925,0.5925,0.097408,0.521141
+duplexjev-27b,DuplexJev v2.0 (27B),Adventists.ai,sound_timing,sound,accuracy,400,400,0.325,0.325,0.232051,0.778242
+duplexjev-27b,DuplexJev v2.0 (27B),Adventists.ai,compare_pitch_speed_loudness,sound,accuracy,400,400,0.47,0.47,0.200512,0.696456
+duplexjev-27b,DuplexJev v2.0 (27B),Adventists.ai,clotho_aqa,sound,accuracy,400,400,0.435,0.435,0.244559,0.729029
+duplexjev-27b,DuplexJev v2.0 (27B),Adventists.ai,sound_change,sound,accuracy,400,400,0.345,0.345,0.389569,0.919454
+duplexjev-27b,DuplexJev v2.0 (27B),Adventists.ai,counting,sound,accuracy,391,391,0.265985,0.265985,0.340122,0.934843
+duplexjev-27b,DuplexJev v2.0 (27B),Adventists.ai,music,sound,accuracy,400,400,0.41,0.41,0.225478,0.745569
+duplexjev-27b,DuplexJev v2.0 (27B),Adventists.ai,music_synthetic,sound,accuracy,400,400,0.32,0.32,0.230975,0.776265
+duplexjev-27b,DuplexJev v2.0 (27B),Adventists.ai,keyword_said,content,accuracy,400,400,0.9975,0.9975,0.011284,0.004592
+duplexjev-27b,DuplexJev v2.0 (27B),Adventists.ai,call_basics,content,accuracy,400,400,0.71,0.71,0.151796,0.409484
+duplexjev-27b,DuplexJev v2.0 (27B),Adventists.ai,spoken_reasoning,content,accuracy,218,218,0.958716,0.958716,0.02431,0.064332
+duplexjev-27b,DuplexJev v2.0 (27B),Adventists.ai,spelled_codes,content,accuracy,400,400,0.8525,0.8525,0.087967,0.250473
+duplexjev-27b,DuplexJev v2.0 (27B),Adventists.ai,audio_grounding,content,accuracy,400,400,0.8225,0.8225,0.077898,0.242413
+duplexjev-27b,DuplexJev v2.0 (27B),Adventists.ai,avatar_shape,content,accuracy,240,240,0.741667,0.741667,0.090483,0.392035
+duplexjev-27b,DuplexJev v2.0 (27B),Adventists.ai,dialogue_state,content,accuracy,400,400,0.7575,0.7575,0.106842,0.373075
+duplexjev-27b,DuplexJev v2.0 (27B),Adventists.ai,reply_judgement,content,accuracy,500,500,0.774,0.774,0.125007,0.341635
+duplexjev-27b,DuplexJev v2.0 (27B),Adventists.ai,language_id,content,accuracy,400,400,0.7325,0.7325,0.173251,0.404273
+duplexjev-27b,DuplexJev v2.0 (27B),Adventists.ai,multilingual_transcripts,content,accuracy,400,400,0.6975,0.6975,0.1954,0.452955
+duplexjev-27b,DuplexJev v2.0 (27B),Adventists.ai,tts_errors,content,accuracy,400,400,0.51,0.51,0.291262,0.753451
+clef-omni,Clef-Omni,Cloudflare,turn_taking_answers,conversation,accuracy,500,500,0.532,0.532,0.078043,0.605291
+clef-omni,Clef-Omni,Cloudflare,turn_taking_numbers,conversation,accuracy,499,499,0.517034,0.517034,0.064135,0.584873
+clef-omni,Clef-Omni,Cloudflare,turn_taking_asides,conversation,accuracy,470,470,0.46383,0.46383,0.153751,0.65761
+clef-omni,Clef-Omni,Cloudflare,gaps_and_overlaps,conversation,accuracy,400,400,0.4675,0.4675,0.168997,0.700004
+clef-omni,Clef-Omni,Cloudflare,addressee,conversation,accuracy,400,400,0.6675,0.6675,0.121262,0.479118
+clef-omni,Clef-Omni,Cloudflare,dialogue_turns,conversation,accuracy,400,400,0.5475,0.5475,0.142538,0.591153
+clef-omni,Clef-Omni,Cloudflare,telephony_tones,conversation,accuracy,400,400,0.4125,0.4125,0.109012,0.694108
+clef-omni,Clef-Omni,Cloudflare,ivr_navigation,conversation,accuracy,400,400,0.69,0.69,0.082102,0.439117
+clef-omni,Clef-Omni,Cloudflare,agent_echo,conversation,accuracy,400,400,0.4675,0.4675,0.204309,0.653839
+clef-omni,Clef-Omni,Cloudflare,early_intent,conversation,accuracy,400,400,0.91,0.91,0.037324,0.144244
+clef-omni,Clef-Omni,Cloudflare,diarization,speakers,accuracy,400,400,0.465,0.465,0.228353,0.676971
+clef-omni,Clef-Omni,Cloudflare,diarization_meetings,speakers,accuracy,400,400,0.475,0.475,0.216907,0.69575
+clef-omni,Clef-Omni,Cloudflare,speaker_id,speakers,accuracy,400,400,0.565,0.565,0.144489,0.567172
+clef-omni,Clef-Omni,Cloudflare,which_voice_said_it,speakers,accuracy,400,400,0.535,0.535,0.192891,0.638831
+clef-omni,Clef-Omni,Cloudflare,who_said_what,speakers,accuracy,400,400,0.4225,0.4225,0.204868,0.740511
+clef-omni,Clef-Omni,Cloudflare,real_or_synthetic_voice,speakers,accuracy,400,400,0.7125,0.7125,0.083832,0.377659
+clef-omni,Clef-Omni,Cloudflare,compare_delivery,delivery,accuracy,400,400,0.495,0.495,0.108933,0.616995
+clef-omni,Clef-Omni,Cloudflare,vocal_affect,delivery,accuracy,400,400,0.49,0.49,0.30946,0.745679
+clef-omni,Clef-Omni,Cloudflare,prosody,delivery,accuracy,400,400,0.66,0.66,0.138681,0.497238
+clef-omni,Clef-Omni,Cloudflare,event_order,sound,accuracy,400,400,0.8625,0.8625,0.026174,0.214773
+clef-omni,Clef-Omni,Cloudflare,sound_timing,sound,accuracy,400,400,0.505,0.505,0.103693,0.625453
+clef-omni,Clef-Omni,Cloudflare,compare_pitch_speed_loudness,sound,accuracy,400,400,0.3775,0.3775,0.241288,0.765692
+clef-omni,Clef-Omni,Cloudflare,clotho_aqa,sound,accuracy,400,400,0.835,0.835,0.051868,0.238474
+clef-omni,Clef-Omni,Cloudflare,sound_change,sound,accuracy,400,400,0.5175,0.5175,0.15546,0.625813
+clef-omni,Clef-Omni,Cloudflare,counting,sound,accuracy,391,391,0.31202,0.31202,0.124874,0.761131
+clef-omni,Clef-Omni,Cloudflare,music,sound,accuracy,400,400,0.5175,0.5175,0.105699,0.573613
+clef-omni,Clef-Omni,Cloudflare,music_synthetic,sound,accuracy,400,400,0.405,0.405,0.153679,0.703915
+clef-omni,Clef-Omni,Cloudflare,keyword_said,content,accuracy,400,400,0.9875,0.9875,0.025999,0.021088
+clef-omni,Clef-Omni,Cloudflare,call_basics,content,accuracy,400,400,0.6775,0.6775,0.12276,0.463764
+clef-omni,Clef-Omni,Cloudflare,spoken_reasoning,content,accuracy,218,218,0.990826,0.990826,0.065807,0.022042
+clef-omni,Clef-Omni,Cloudflare,spelled_codes,content,accuracy,400,400,0.9325,0.9325,0.047348,0.108571
+clef-omni,Clef-Omni,Cloudflare,audio_grounding,content,accuracy,400,400,0.835,0.835,0.034546,0.235313
+clef-omni,Clef-Omni,Cloudflare,avatar_shape,content,accuracy,240,240,0.3125,0.3125,0.236547,0.797398
+clef-omni,Clef-Omni,Cloudflare,dialogue_state,content,accuracy,400,400,0.64,0.64,0.125548,0.508097
+clef-omni,Clef-Omni,Cloudflare,reply_judgement,content,accuracy,500,500,0.696,0.696,0.124918,0.447619
+clef-omni,Clef-Omni,Cloudflare,language_id,content,accuracy,400,400,0.7725,0.7725,0.033981,0.322014
+clef-omni,Clef-Omni,Cloudflare,multilingual_transcripts,content,accuracy,400,400,0.725,0.725,0.139606,0.424999
+clef-omni,Clef-Omni,Cloudflare,tts_errors,content,accuracy,400,400,0.4825,0.4825,0.168597,0.666568
+gpt-4o-transcribe-gpt-6-sol,gpt-4o-transcribe and gpt-6-sol,OpenAI,turn_taking_answers,conversation,accuracy,500,500,0.654,0.654,0.346,0.692
+gpt-4o-transcribe-gpt-6-sol,gpt-4o-transcribe and gpt-6-sol,OpenAI,turn_taking_numbers,conversation,accuracy,499,499,0.697395,0.697395,0.302605,0.60521
+gpt-4o-transcribe-gpt-6-sol,gpt-4o-transcribe and gpt-6-sol,OpenAI,turn_taking_asides,conversation,accuracy,470,470,0.459574,0.459574,0.540426,1.080851
+gpt-4o-transcribe-gpt-6-sol,gpt-4o-transcribe and gpt-6-sol,OpenAI,gaps_and_overlaps,conversation,accuracy,400,400,0.39,0.39,0.61,1.22
+gpt-4o-transcribe-gpt-6-sol,gpt-4o-transcribe and gpt-6-sol,OpenAI,addressee,conversation,accuracy,400,400,0.7725,0.7725,0.2275,0.455
+gpt-4o-transcribe-gpt-6-sol,gpt-4o-transcribe and gpt-6-sol,OpenAI,dialogue_turns,conversation,accuracy,400,400,0.51,0.51,0.49,0.98
+gpt-4o-transcribe-gpt-6-sol,gpt-4o-transcribe and gpt-6-sol,OpenAI,telephony_tones,conversation,accuracy,400,400,0.305,0.305,0.695,1.39
+gpt-4o-transcribe-gpt-6-sol,gpt-4o-transcribe and gpt-6-sol,OpenAI,ivr_navigation,conversation,accuracy,400,400,0.845,0.845,0.155,0.31
+gpt-4o-transcribe-gpt-6-sol,gpt-4o-transcribe and gpt-6-sol,OpenAI,agent_echo,conversation,accuracy,400,400,0.5975,0.5975,0.4025,0.805
+gpt-4o-transcribe-gpt-6-sol,gpt-4o-transcribe and gpt-6-sol,OpenAI,early_intent,conversation,accuracy,400,400,0.9,0.9,0.1,0.2
+gpt-4o-transcribe-gpt-6-sol,gpt-4o-transcribe and gpt-6-sol,OpenAI,diarization,speakers,accuracy,400,400,0.525,0.525,0.475,0.95
+gpt-4o-transcribe-gpt-6-sol,gpt-4o-transcribe and gpt-6-sol,OpenAI,diarization_meetings,speakers,accuracy,400,400,0.4825,0.4825,0.5175,1.035
+gpt-4o-transcribe-gpt-6-sol,gpt-4o-transcribe and gpt-6-sol,OpenAI,speaker_id,speakers,accuracy,400,400,0.46,0.46,0.54,1.08
+gpt-4o-transcribe-gpt-6-sol,gpt-4o-transcribe and gpt-6-sol,OpenAI,which_voice_said_it,speakers,accuracy,400,400,0.4575,0.4575,0.5425,1.085
+gpt-4o-transcribe-gpt-6-sol,gpt-4o-transcribe and gpt-6-sol,OpenAI,who_said_what,speakers,accuracy,400,400,0.395,0.395,0.605,1.21
+gpt-4o-transcribe-gpt-6-sol,gpt-4o-transcribe and gpt-6-sol,OpenAI,real_or_synthetic_voice,speakers,accuracy,400,400,0.725,0.725,0.275,0.55
+gpt-4o-transcribe-gpt-6-sol,gpt-4o-transcribe and gpt-6-sol,OpenAI,compare_delivery,delivery,accuracy,400,400,0.3775,0.3775,0.6225,1.245
+gpt-4o-transcribe-gpt-6-sol,gpt-4o-transcribe and gpt-6-sol,OpenAI,vocal_affect,delivery,accuracy,400,400,0.4175,0.4175,0.5825,1.165
+gpt-4o-transcribe-gpt-6-sol,gpt-4o-transcribe and gpt-6-sol,OpenAI,prosody,delivery,accuracy,400,400,0.5325,0.5325,0.4675,0.935
+gpt-4o-transcribe-gpt-6-sol,gpt-4o-transcribe and gpt-6-sol,OpenAI,event_order,sound,accuracy,400,400,0.5225,0.5225,0.4775,0.955
+gpt-4o-transcribe-gpt-6-sol,gpt-4o-transcribe and gpt-6-sol,OpenAI,sound_timing,sound,accuracy,400,400,0.2875,0.2875,0.7125,1.425
+gpt-4o-transcribe-gpt-6-sol,gpt-4o-transcribe and gpt-6-sol,OpenAI,compare_pitch_speed_loudness,sound,accuracy,400,400,0.3375,0.3375,0.6625,1.325
+gpt-4o-transcribe-gpt-6-sol,gpt-4o-transcribe and gpt-6-sol,OpenAI,clotho_aqa,sound,accuracy,400,400,0.4825,0.4825,0.5175,1.035
+gpt-4o-transcribe-gpt-6-sol,gpt-4o-transcribe and gpt-6-sol,OpenAI,sound_change,sound,accuracy,400,400,0.35,0.35,0.65,1.3
+gpt-4o-transcribe-gpt-6-sol,gpt-4o-transcribe and gpt-6-sol,OpenAI,counting,sound,accuracy,391,391,0.335038,0.335038,0.664962,1.329923
+gpt-4o-transcribe-gpt-6-sol,gpt-4o-transcribe and gpt-6-sol,OpenAI,music,sound,accuracy,400,400,0.3625,0.3625,0.6375,1.275
+gpt-4o-transcribe-gpt-6-sol,gpt-4o-transcribe and gpt-6-sol,OpenAI,music_synthetic,sound,accuracy,400,400,0.355,0.355,0.645,1.29
+gpt-4o-transcribe-gpt-6-sol,gpt-4o-transcribe and gpt-6-sol,OpenAI,keyword_said,content,accuracy,400,400,0.975,0.975,0.025,0.05
+gpt-4o-transcribe-gpt-6-sol,gpt-4o-transcribe and gpt-6-sol,OpenAI,call_basics,content,accuracy,400,400,0.6175,0.6175,0.3825,0.765
+gpt-4o-transcribe-gpt-6-sol,gpt-4o-transcribe and gpt-6-sol,OpenAI,spoken_reasoning,content,accuracy,218,218,0.96789,0.96789,0.03211,0.06422
+gpt-4o-transcribe-gpt-6-sol,gpt-4o-transcribe and gpt-6-sol,OpenAI,spelled_codes,content,accuracy,400,400,0.9575,0.9575,0.0425,0.085
+gpt-4o-transcribe-gpt-6-sol,gpt-4o-transcribe and gpt-6-sol,OpenAI,audio_grounding,content,accuracy,400,400,0.7975,0.7975,0.2025,0.405
+gpt-4o-transcribe-gpt-6-sol,gpt-4o-transcribe and gpt-6-sol,OpenAI,avatar_shape,content,accuracy,240,240,0.7,0.7,0.3,0.6
+gpt-4o-transcribe-gpt-6-sol,gpt-4o-transcribe and gpt-6-sol,OpenAI,dialogue_state,content,accuracy,400,400,0.8875,0.8875,0.1125,0.225
+gpt-4o-transcribe-gpt-6-sol,gpt-4o-transcribe and gpt-6-sol,OpenAI,reply_judgement,content,accuracy,500,500,0.944,0.944,0.056,0.112
+gpt-4o-transcribe-gpt-6-sol,gpt-4o-transcribe and gpt-6-sol,OpenAI,language_id,content,accuracy,400,400,0.9225,0.9225,0.0775,0.155
+gpt-4o-transcribe-gpt-6-sol,gpt-4o-transcribe and gpt-6-sol,OpenAI,multilingual_transcripts,content,accuracy,400,400,0.895,0.895,0.105,0.21
+gpt-4o-transcribe-gpt-6-sol,gpt-4o-transcribe and gpt-6-sol,OpenAI,tts_errors,content,accuracy,400,400,0.6075,0.6075,0.3925,0.785
+gemini-decision-1,Gemini Decision 1,Google,turn_taking_answers,conversation,accuracy,500,500,0.62,0.62,0.133104,0.539486
+gemini-decision-1,Gemini Decision 1,Google,turn_taking_numbers,conversation,accuracy,499,499,0.472946,0.472946,0.304681,0.696636
+gemini-decision-1,Gemini Decision 1,Google,turn_taking_asides,conversation,accuracy,470,470,0.338298,0.338298,0.46632,1.022747
+gemini-decision-1,Gemini Decision 1,Google,gaps_and_overlaps,conversation,accuracy,400,400,0.4475,0.4475,0.139514,0.671969
+gemini-decision-1,Gemini Decision 1,Google,addressee,conversation,accuracy,400,400,0.6175,0.6175,0.150551,0.506316
+gemini-decision-1,Gemini Decision 1,Google,dialogue_turns,conversation,accuracy,400,400,0.475,0.475,0.11625,0.637185
+gemini-decision-1,Gemini Decision 1,Google,telephony_tones,conversation,accuracy,400,400,0.385,0.385,0.164909,0.77246
+gemini-decision-1,Gemini Decision 1,Google,ivr_navigation,conversation,accuracy,400,400,0.7625,0.7625,0.038789,0.295648
+gemini-decision-1,Gemini Decision 1,Google,agent_echo,conversation,accuracy,400,400,0.4775,0.4775,0.14514,0.604609
+gemini-decision-1,Gemini Decision 1,Google,early_intent,conversation,accuracy,400,400,0.8725,0.8725,0.043916,0.183241
+gemini-decision-1,Gemini Decision 1,Google,diarization,speakers,accuracy,400,400,0.5,0.5,0.08811,0.587616
+gemini-decision-1,Gemini Decision 1,Google,diarization_meetings,speakers,accuracy,400,400,0.425,0.425,0.178613,0.649684
+gemini-decision-1,Gemini Decision 1,Google,speaker_id,speakers,accuracy,400,400,0.4525,0.4525,0.11694,0.598806
+gemini-decision-1,Gemini Decision 1,Google,which_voice_said_it,speakers,accuracy,400,400,0.56,0.56,0.132476,0.577308
+gemini-decision-1,Gemini Decision 1,Google,who_said_what,speakers,accuracy,400,400,0.3775,0.3775,0.116981,0.721566
+gemini-decision-1,Gemini Decision 1,Google,real_or_synthetic_voice,speakers,accuracy,400,400,0.63,0.63,0.180011,0.497966
+gemini-decision-1,Gemini Decision 1,Google,compare_delivery,delivery,accuracy,400,400,0.5625,0.5625,0.048581,0.55327
+gemini-decision-1,Gemini Decision 1,Google,vocal_affect,delivery,accuracy,400,400,0.57,0.57,0.159991,0.522644
+gemini-decision-1,Gemini Decision 1,Google,prosody,delivery,accuracy,400,400,0.68,0.68,0.056867,0.439455
+gemini-decision-1,Gemini Decision 1,Google,event_order,sound,accuracy,400,400,0.7325,0.7325,0.055834,0.37839
+gemini-decision-1,Gemini Decision 1,Google,sound_timing,sound,accuracy,400,400,0.4,0.4,0.118886,0.696658
+gemini-decision-1,Gemini Decision 1,Google,compare_pitch_speed_loudness,sound,accuracy,400,400,0.31,0.31,0.128447,0.709493
+gemini-decision-1,Gemini Decision 1,Google,clotho_aqa,sound,accuracy,400,400,0.7025,0.7025,0.086944,0.411604
+gemini-decision-1,Gemini Decision 1,Google,sound_change,sound,accuracy,400,400,0.385,0.385,0.189814,0.73615
+gemini-decision-1,Gemini Decision 1,Google,counting,sound,accuracy,391,391,0.283887,0.283887,0.136717,0.796749
+gemini-decision-1,Gemini Decision 1,Google,music,sound,accuracy,400,400,0.4725,0.4725,0.064344,0.616053
+gemini-decision-1,Gemini Decision 1,Google,music_synthetic,sound,accuracy,400,400,0.3625,0.3625,0.102839,0.700234
+gemini-decision-1,Gemini Decision 1,Google,keyword_said,content,accuracy,400,400,0.98,0.98,0.05483,0.033749
+gemini-decision-1,Gemini Decision 1,Google,call_basics,content,accuracy,400,400,0.6875,0.6875,0.088182,0.424039
+gemini-decision-1,Gemini Decision 1,Google,spoken_reasoning,content,accuracy,218,218,0.949541,0.949541,0.066377,0.093478
+gemini-decision-1,Gemini Decision 1,Google,spelled_codes,content,accuracy,400,400,0.8525,0.8525,0.0437,0.233702
+gemini-decision-1,Gemini Decision 1,Google,audio_grounding,content,accuracy,400,400,0.82,0.82,0.026626,0.238844
+gemini-decision-1,Gemini Decision 1,Google,avatar_shape,content,accuracy,240,240,0.716667,0.716667,0.09614,0.406604
+gemini-decision-1,Gemini Decision 1,Google,dialogue_state,content,accuracy,400,400,0.7125,0.7125,0.099695,0.395447
+gemini-decision-1,Gemini Decision 1,Google,reply_judgement,content,accuracy,500,500,0.796,0.796,0.073016,0.304231
+gemini-decision-1,Gemini Decision 1,Google,language_id,content,accuracy,400,400,0.7525,0.7525,0.075375,0.328502
+gemini-decision-1,Gemini Decision 1,Google,multilingual_transcripts,content,accuracy,400,400,0.7675,0.7675,0.035536,0.316079
+gemini-decision-1,Gemini Decision 1,Google,tts_errors,content,accuracy,400,400,0.48,0.48,0.22318,0.71838
+smaug-decisions,Smaug-Decisions,Abacus.AI,turn_taking_answers,conversation,accuracy,500,500,0.726,0.726,0.088311,0.374195
+smaug-decisions,Smaug-Decisions,Abacus.AI,turn_taking_numbers,conversation,accuracy,499,499,0.843687,0.843687,0.049742,0.244972
+smaug-decisions,Smaug-Decisions,Abacus.AI,turn_taking_asides,conversation,accuracy,470,470,0.56383,0.56383,0.216035,0.627949
+smaug-decisions,Smaug-Decisions,Abacus.AI,gaps_and_overlaps,conversation,accuracy,400,400,0.495,0.495,0.125956,0.633756
+smaug-decisions,Smaug-Decisions,Abacus.AI,addressee,conversation,accuracy,400,400,0.6275,0.6275,0.106299,0.491502
+smaug-decisions,Smaug-Decisions,Abacus.AI,dialogue_turns,conversation,accuracy,400,400,0.4275,0.4275,0.268609,0.793853
+smaug-decisions,Smaug-Decisions,Abacus.AI,telephony_tones,conversation,accuracy,400,400,0.3625,0.3625,0.219585,0.829848
+smaug-decisions,Smaug-Decisions,Abacus.AI,ivr_navigation,conversation,accuracy,400,400,0.6575,0.6575,0.144697,0.514019
+smaug-decisions,Smaug-Decisions,Abacus.AI,agent_echo,conversation,accuracy,400,400,0.5525,0.5525,0.167083,0.620873
+smaug-decisions,Smaug-Decisions,Abacus.AI,early_intent,conversation,accuracy,400,400,0.89,0.89,0.038739,0.166282
+smaug-decisions,Smaug-Decisions,Abacus.AI,diarization,speakers,accuracy,400,400,0.4975,0.4975,0.176859,0.657764
+smaug-decisions,Smaug-Decisions,Abacus.AI,diarization_meetings,speakers,accuracy,400,400,0.4825,0.4825,0.189332,0.676291
+smaug-decisions,Smaug-Decisions,Abacus.AI,speaker_id,speakers,accuracy,400,400,0.435,0.435,0.215477,0.690817
+smaug-decisions,Smaug-Decisions,Abacus.AI,which_voice_said_it,speakers,accuracy,400,400,0.52,0.52,0.266872,0.711455
+smaug-decisions,Smaug-Decisions,Abacus.AI,who_said_what,speakers,accuracy,400,400,0.305,0.305,0.299318,0.883615
+smaug-decisions,Smaug-Decisions,Abacus.AI,real_or_synthetic_voice,speakers,accuracy,400,400,0.5,0.5,0.301631,0.679169
+smaug-decisions,Smaug-Decisions,Abacus.AI,compare_delivery,delivery,accuracy,400,400,0.495,0.495,0.144496,0.646984
+smaug-decisions,Smaug-Decisions,Abacus.AI,vocal_affect,delivery,accuracy,400,400,0.44,0.44,0.353616,0.826428
+smaug-decisions,Smaug-Decisions,Abacus.AI,prosody,delivery,accuracy,400,400,0.56,0.56,0.230741,0.613553
+smaug-decisions,Smaug-Decisions,Abacus.AI,event_order,sound,accuracy,400,400,0.8225,0.8225,0.070512,0.271195
+smaug-decisions,Smaug-Decisions,Abacus.AI,sound_timing,sound,accuracy,400,400,0.425,0.425,0.177625,0.715994
+smaug-decisions,Smaug-Decisions,Abacus.AI,compare_pitch_speed_loudness,sound,accuracy,400,400,0.3,0.3,0.213881,0.738394
+smaug-decisions,Smaug-Decisions,Abacus.AI,clotho_aqa,sound,accuracy,400,400,0.505,0.505,0.341009,0.79892
+smaug-decisions,Smaug-Decisions,Abacus.AI,sound_change,sound,accuracy,400,400,0.3625,0.3625,0.281869,0.772573
+smaug-decisions,Smaug-Decisions,Abacus.AI,counting,sound,accuracy,391,391,0.286445,0.286445,0.21657,0.842628
+smaug-decisions,Smaug-Decisions,Abacus.AI,music,sound,accuracy,400,400,0.485,0.485,0.223544,0.726389
+smaug-decisions,Smaug-Decisions,Abacus.AI,music_synthetic,sound,accuracy,400,400,0.3425,0.3425,0.287414,0.825632
+smaug-decisions,Smaug-Decisions,Abacus.AI,keyword_said,content,accuracy,400,400,0.9825,0.9825,0.0238,0.02441
+smaug-decisions,Smaug-Decisions,Abacus.AI,call_basics,content,accuracy,400,400,0.67,0.67,0.180737,0.493115
+smaug-decisions,Smaug-Decisions,Abacus.AI,spoken_reasoning,content,accuracy,218,218,0.678899,0.678899,0.067092,0.411009
+smaug-decisions,Smaug-Decisions,Abacus.AI,spelled_codes,content,accuracy,400,400,0.8375,0.8375,0.067226,0.238526
+smaug-decisions,Smaug-Decisions,Abacus.AI,audio_grounding,content,accuracy,400,400,0.7875,0.7875,0.093562,0.329514
+smaug-decisions,Smaug-Decisions,Abacus.AI,avatar_shape,content,accuracy,240,240,0.525,0.525,0.131664,0.659291
+smaug-decisions,Smaug-Decisions,Abacus.AI,dialogue_state,content,accuracy,400,400,0.74,0.74,0.098986,0.383439
+smaug-decisions,Smaug-Decisions,Abacus.AI,reply_judgement,content,accuracy,500,500,0.622,0.622,0.158524,0.514493
+smaug-decisions,Smaug-Decisions,Abacus.AI,language_id,content,accuracy,400,400,0.7625,0.7625,0.131194,0.373803
+smaug-decisions,Smaug-Decisions,Abacus.AI,multilingual_transcripts,content,accuracy,400,400,0.6975,0.6975,0.142427,0.446826
+smaug-decisions,Smaug-Decisions,Abacus.AI,tts_errors,content,accuracy,400,400,0.5225,0.5225,0.145383,0.63236
+shlv-audiojev,shlv/AudioJev,shlv,turn_taking_answers,conversation,accuracy,500,500,0.628,0.628,0.244693,0.588069
+shlv-audiojev,shlv/AudioJev,shlv,turn_taking_numbers,conversation,accuracy,499,499,0.681363,0.681363,0.174327,0.457746
+shlv-audiojev,shlv/AudioJev,shlv,turn_taking_asides,conversation,accuracy,470,470,0.355319,0.355319,0.492823,1.043711
+shlv-audiojev,shlv/AudioJev,shlv,gaps_and_overlaps,conversation,accuracy,400,400,0.4175,0.4175,0.238196,0.718377
+shlv-audiojev,shlv/AudioJev,shlv,addressee,conversation,accuracy,400,400,0.53,0.53,0.354354,0.772232
+shlv-audiojev,shlv/AudioJev,shlv,dialogue_turns,conversation,accuracy,400,400,0.435,0.435,0.327689,0.849553
+shlv-audiojev,shlv/AudioJev,shlv,telephony_tones,conversation,accuracy,400,400,0.315,0.315,0.302275,0.911877
+shlv-audiojev,shlv/AudioJev,shlv,ivr_navigation,conversation,accuracy,400,400,0.6725,0.6725,0.155987,0.506233
+shlv-audiojev,shlv/AudioJev,shlv,agent_echo,conversation,accuracy,400,400,0.42,0.42,0.449642,0.95391
+shlv-audiojev,shlv/AudioJev,shlv,early_intent,conversation,accuracy,400,400,0.7675,0.7675,0.169471,0.40341
+shlv-audiojev,shlv/AudioJev,shlv,diarization,speakers,accuracy,400,400,0.52,0.52,0.27534,0.726885
+shlv-audiojev,shlv/AudioJev,shlv,diarization_meetings,speakers,accuracy,400,400,0.45,0.45,0.348446,0.842838
+shlv-audiojev,shlv/AudioJev,shlv,speaker_id,speakers,accuracy,400,400,0.55,0.55,0.242027,0.66199
+shlv-audiojev,shlv/AudioJev,shlv,which_voice_said_it,speakers,accuracy,400,400,0.5,0.5,0.288591,0.775094
+shlv-audiojev,shlv/AudioJev,shlv,who_said_what,speakers,accuracy,400,400,0.3025,0.3025,0.447331,1.078527
+shlv-audiojev,shlv/AudioJev,shlv,real_or_synthetic_voice,speakers,accuracy,400,400,0.705,0.705,0.260795,0.541914
+shlv-audiojev,shlv/AudioJev,shlv,compare_delivery,delivery,accuracy,400,400,0.425,0.425,0.302463,0.797372
+shlv-audiojev,shlv/AudioJev,shlv,vocal_affect,delivery,accuracy,400,400,0.54,0.54,0.352345,0.7837
+shlv-audiojev,shlv/AudioJev,shlv,prosody,delivery,accuracy,400,400,0.5675,0.5675,0.302483,0.697595
+shlv-audiojev,shlv/AudioJev,shlv,event_order,sound,accuracy,400,400,0.7675,0.7675,0.200773,0.418799
+shlv-audiojev,shlv/AudioJev,shlv,sound_timing,sound,accuracy,400,400,0.4025,0.4025,0.246307,0.76344
+shlv-audiojev,shlv/AudioJev,shlv,compare_pitch_speed_loudness,sound,accuracy,400,400,0.34,0.34,0.405594,0.943823
+shlv-audiojev,shlv/AudioJev,shlv,clotho_aqa,sound,accuracy,400,400,0.815,0.815,0.087498,0.282529
+shlv-audiojev,shlv/AudioJev,shlv,sound_change,sound,accuracy,400,400,0.4575,0.4575,0.200726,0.694453
+shlv-audiojev,shlv/AudioJev,shlv,counting,sound,accuracy,391,391,0.258312,0.258312,0.152473,0.800012
+shlv-audiojev,shlv/AudioJev,shlv,music,sound,accuracy,400,400,0.5225,0.5225,0.158123,0.603925
+shlv-audiojev,shlv/AudioJev,shlv,music_synthetic,sound,accuracy,400,400,0.4175,0.4175,0.25387,0.779218
+shlv-audiojev,shlv/AudioJev,shlv,keyword_said,content,accuracy,400,400,0.97,0.97,0.022386,0.047876
+shlv-audiojev,shlv/AudioJev,shlv,call_basics,content,accuracy,400,400,0.6,0.6,0.272741,0.666849
+shlv-audiojev,shlv/AudioJev,shlv,spoken_reasoning,content,accuracy,218,218,0.926606,0.926606,0.048134,0.124844
+shlv-audiojev,shlv/AudioJev,shlv,spelled_codes,content,accuracy,400,400,0.7525,0.7525,0.204162,0.437607
+shlv-audiojev,shlv/AudioJev,shlv,audio_grounding,content,accuracy,400,400,0.7275,0.7275,0.172196,0.429794
+shlv-audiojev,shlv/AudioJev,shlv,avatar_shape,content,accuracy,240,240,0.670833,0.670833,0.110164,0.487344
+shlv-audiojev,shlv/AudioJev,shlv,dialogue_state,content,accuracy,400,400,0.545,0.545,0.259134,0.694538
+shlv-audiojev,shlv/AudioJev,shlv,reply_judgement,content,accuracy,500,500,0.494,0.494,0.402187,0.880279
+shlv-audiojev,shlv/AudioJev,shlv,language_id,content,accuracy,400,400,0.5475,0.5475,0.273787,0.701506
+shlv-audiojev,shlv/AudioJev,shlv,multilingual_transcripts,content,accuracy,400,400,0.59,0.59,0.279188,0.659539
+shlv-audiojev,shlv/AudioJev,shlv,tts_errors,content,accuracy,400,400,0.4325,0.4325,0.407015,0.952075
+qwen2-5-omni-7b,Qwen2.5-Omni-7B,Qwen,turn_taking_answers,conversation,accuracy,500,500,0.5,0.5,0.164066,0.648533
+qwen2-5-omni-7b,Qwen2.5-Omni-7B,Qwen,turn_taking_numbers,conversation,accuracy,499,499,0.480962,0.480962,0.186854,0.639294
+qwen2-5-omni-7b,Qwen2.5-Omni-7B,Qwen,turn_taking_asides,conversation,accuracy,470,470,0.253191,0.253191,0.45483,1.029352
+qwen2-5-omni-7b,Qwen2.5-Omni-7B,Qwen,gaps_and_overlaps,conversation,accuracy,400,400,0.3975,0.3975,0.208089,0.718747
+qwen2-5-omni-7b,Qwen2.5-Omni-7B,Qwen,addressee,conversation,accuracy,400,400,0.575,0.575,0.181332,0.60943
+qwen2-5-omni-7b,Qwen2.5-Omni-7B,Qwen,dialogue_turns,conversation,accuracy,400,400,0.43,0.43,0.230258,0.742371
+qwen2-5-omni-7b,Qwen2.5-Omni-7B,Qwen,telephony_tones,conversation,accuracy,400,400,0.36,0.36,0.19058,0.793001
+qwen2-5-omni-7b,Qwen2.5-Omni-7B,Qwen,ivr_navigation,conversation,accuracy,400,400,0.695,0.695,0.092857,0.440498
+qwen2-5-omni-7b,Qwen2.5-Omni-7B,Qwen,agent_echo,conversation,accuracy,400,400,0.4475,0.4475,0.202398,0.661566
+qwen2-5-omni-7b,Qwen2.5-Omni-7B,Qwen,early_intent,conversation,accuracy,400,400,0.8775,0.8775,0.024425,0.185177
+qwen2-5-omni-7b,Qwen2.5-Omni-7B,Qwen,diarization,speakers,accuracy,400,400,0.405,0.405,0.266616,0.737606
+qwen2-5-omni-7b,Qwen2.5-Omni-7B,Qwen,diarization_meetings,speakers,accuracy,400,400,0.47,0.47,0.217712,0.708095
+qwen2-5-omni-7b,Qwen2.5-Omni-7B,Qwen,speaker_id,speakers,accuracy,400,400,0.4575,0.4575,0.280199,0.731313
+qwen2-5-omni-7b,Qwen2.5-Omni-7B,Qwen,which_voice_said_it,speakers,accuracy,400,400,0.48,0.48,0.281945,0.790174
+qwen2-5-omni-7b,Qwen2.5-Omni-7B,Qwen,who_said_what,speakers,accuracy,400,400,0.295,0.295,0.339253,0.914625
+qwen2-5-omni-7b,Qwen2.5-Omni-7B,Qwen,real_or_synthetic_voice,speakers,accuracy,400,400,0.6575,0.6575,0.015934,0.432119
+qwen2-5-omni-7b,Qwen2.5-Omni-7B,Qwen,compare_delivery,delivery,accuracy,400,400,0.385,0.385,0.253009,0.752487
+qwen2-5-omni-7b,Qwen2.5-Omni-7B,Qwen,vocal_affect,delivery,accuracy,400,400,0.495,0.495,0.269011,0.688164
+qwen2-5-omni-7b,Qwen2.5-Omni-7B,Qwen,prosody,delivery,accuracy,400,400,0.515,0.515,0.198193,0.640541
+qwen2-5-omni-7b,Qwen2.5-Omni-7B,Qwen,event_order,sound,accuracy,400,400,0.905,0.905,0.026501,0.145613
+qwen2-5-omni-7b,Qwen2.5-Omni-7B,Qwen,sound_timing,sound,accuracy,400,400,0.395,0.395,0.175332,0.725247
+qwen2-5-omni-7b,Qwen2.5-Omni-7B,Qwen,compare_pitch_speed_loudness,sound,accuracy,400,400,0.315,0.315,0.294933,0.850681
+qwen2-5-omni-7b,Qwen2.5-Omni-7B,Qwen,clotho_aqa,sound,accuracy,400,400,0.8025,0.8025,0.050015,0.247962
+qwen2-5-omni-7b,Qwen2.5-Omni-7B,Qwen,sound_change,sound,accuracy,400,400,0.35,0.35,0.309367,0.83182
+qwen2-5-omni-7b,Qwen2.5-Omni-7B,Qwen,counting,sound,accuracy,391,391,0.329923,0.329923,0.104814,0.761678
+qwen2-5-omni-7b,Qwen2.5-Omni-7B,Qwen,music,sound,accuracy,400,400,0.525,0.525,0.156788,0.603397
+qwen2-5-omni-7b,Qwen2.5-Omni-7B,Qwen,music_synthetic,sound,accuracy,400,400,0.4175,0.4175,0.191694,0.714059
+qwen2-5-omni-7b,Qwen2.5-Omni-7B,Qwen,keyword_said,content,accuracy,400,400,0.9775,0.9775,0.065332,0.043952
+qwen2-5-omni-7b,Qwen2.5-Omni-7B,Qwen,call_basics,content,accuracy,400,400,0.5925,0.5925,0.143081,0.541111
+qwen2-5-omni-7b,Qwen2.5-Omni-7B,Qwen,spoken_reasoning,content,accuracy,218,218,0.954128,0.954128,0.036164,0.052501
+qwen2-5-omni-7b,Qwen2.5-Omni-7B,Qwen,spelled_codes,content,accuracy,400,400,0.785,0.785,0.089435,0.317829
+qwen2-5-omni-7b,Qwen2.5-Omni-7B,Qwen,audio_grounding,content,accuracy,400,400,0.74,0.74,0.091602,0.356476
+qwen2-5-omni-7b,Qwen2.5-Omni-7B,Qwen,avatar_shape,content,accuracy,240,240,0.608333,0.608333,0.098784,0.552963
+qwen2-5-omni-7b,Qwen2.5-Omni-7B,Qwen,dialogue_state,content,accuracy,400,400,0.6275,0.6275,0.105243,0.510983
+qwen2-5-omni-7b,Qwen2.5-Omni-7B,Qwen,reply_judgement,content,accuracy,500,500,0.57,0.57,0.125033,0.52622
+qwen2-5-omni-7b,Qwen2.5-Omni-7B,Qwen,language_id,content,accuracy,400,400,0.625,0.625,0.113872,0.515653
+qwen2-5-omni-7b,Qwen2.5-Omni-7B,Qwen,multilingual_transcripts,content,accuracy,400,400,0.6025,0.6025,0.152658,0.527954
+qwen2-5-omni-7b,Qwen2.5-Omni-7B,Qwen,tts_errors,content,accuracy,400,400,0.4675,0.4675,0.230538,0.748728
+sov-omni-1-mini,SOV-Omni-1-Mini,Salesforce,turn_taking_answers,conversation,accuracy,500,500,0.586,0.586,0.358763,0.749726
+sov-omni-1-mini,SOV-Omni-1-Mini,Salesforce,turn_taking_numbers,conversation,accuracy,499,499,0.488978,0.488978,0.445217,0.923164
+sov-omni-1-mini,SOV-Omni-1-Mini,Salesforce,turn_taking_asides,conversation,accuracy,470,470,0.37234,0.37234,0.584566,1.177157
+sov-omni-1-mini,SOV-Omni-1-Mini,Salesforce,gaps_and_overlaps,conversation,accuracy,400,400,0.3975,0.3975,0.492979,1.063622
+sov-omni-1-mini,SOV-Omni-1-Mini,Salesforce,addressee,conversation,accuracy,400,400,0.65,0.65,0.321717,0.656765
+sov-omni-1-mini,SOV-Omni-1-Mini,Salesforce,dialogue_turns,conversation,accuracy,400,400,0.4475,0.4475,0.481654,1.011118
+sov-omni-1-mini,SOV-Omni-1-Mini,Salesforce,telephony_tones,conversation,accuracy,400,400,0.275,0.275,0.616393,1.299064
+sov-omni-1-mini,SOV-Omni-1-Mini,Salesforce,ivr_navigation,conversation,accuracy,400,400,0.705,0.705,0.244797,0.504037
+sov-omni-1-mini,SOV-Omni-1-Mini,Salesforce,agent_echo,conversation,accuracy,400,400,0.4225,0.4225,0.542903,1.114106
+sov-omni-1-mini,SOV-Omni-1-Mini,Salesforce,early_intent,conversation,accuracy,400,400,0.935,0.935,0.061726,0.123648
+sov-omni-1-mini,SOV-Omni-1-Mini,Salesforce,diarization,speakers,accuracy,400,400,0.4625,0.4625,0.462083,0.951774
+sov-omni-1-mini,SOV-Omni-1-Mini,Salesforce,diarization_meetings,speakers,accuracy,400,400,0.4375,0.4375,0.483957,1.016265
+sov-omni-1-mini,SOV-Omni-1-Mini,Salesforce,speaker_id,speakers,accuracy,400,400,0.4325,0.4325,0.464876,0.979066
+sov-omni-1-mini,SOV-Omni-1-Mini,Salesforce,which_voice_said_it,speakers,accuracy,400,400,0.49,0.49,0.46954,0.953472
+sov-omni-1-mini,SOV-Omni-1-Mini,Salesforce,who_said_what,speakers,accuracy,400,400,0.33,0.33,0.524693,1.143628
+sov-omni-1-mini,SOV-Omni-1-Mini,Salesforce,real_or_synthetic_voice,speakers,accuracy,400,400,0.63,0.63,0.25097,0.576103
+sov-omni-1-mini,SOV-Omni-1-Mini,Salesforce,compare_delivery,delivery,accuracy,400,400,0.35,0.35,0.525188,1.104274
+sov-omni-1-mini,SOV-Omni-1-Mini,Salesforce,vocal_affect,delivery,accuracy,400,400,0.44,0.44,0.516835,1.053518
+sov-omni-1-mini,SOV-Omni-1-Mini,Salesforce,prosody,delivery,accuracy,400,400,0.41,0.41,0.534509,1.087412
+sov-omni-1-mini,SOV-Omni-1-Mini,Salesforce,event_order,sound,accuracy,400,400,0.46,0.46,0.421305,0.898273
+sov-omni-1-mini,SOV-Omni-1-Mini,Salesforce,sound_timing,sound,accuracy,400,400,0.33,0.33,0.487493,1.106895
+sov-omni-1-mini,SOV-Omni-1-Mini,Salesforce,compare_pitch_speed_loudness,sound,accuracy,400,400,0.3075,0.3075,0.525291,1.131968
+sov-omni-1-mini,SOV-Omni-1-Mini,Salesforce,clotho_aqa,sound,accuracy,400,400,0.475,0.475,0.422275,0.912121
+sov-omni-1-mini,SOV-Omni-1-Mini,Salesforce,sound_change,sound,accuracy,400,400,0.3225,0.3225,0.564931,1.19303
+sov-omni-1-mini,SOV-Omni-1-Mini,Salesforce,counting,sound,accuracy,391,391,0.255754,0.255754,0.476073,1.114593
+sov-omni-1-mini,SOV-Omni-1-Mini,Salesforce,music,sound,accuracy,400,400,0.3575,0.3575,0.465361,1.041266
+sov-omni-1-mini,SOV-Omni-1-Mini,Salesforce,music_synthetic,sound,accuracy,400,400,0.33,0.33,0.48738,1.075207
+sov-omni-1-mini,SOV-Omni-1-Mini,Salesforce,keyword_said,content,accuracy,400,400,0.9575,0.9575,0.038037,0.079252
+sov-omni-1-mini,SOV-Omni-1-Mini,Salesforce,call_basics,content,accuracy,400,400,0.62,0.62,0.349284,0.71251
+sov-omni-1-mini,SOV-Omni-1-Mini,Salesforce,spoken_reasoning,content,accuracy,218,218,0.96789,0.96789,0.02783,0.058227
+sov-omni-1-mini,SOV-Omni-1-Mini,Salesforce,spelled_codes,content,accuracy,400,400,0.86,0.86,0.105697,0.233565
+sov-omni-1-mini,SOV-Omni-1-Mini,Salesforce,audio_grounding,content,accuracy,400,400,0.775,0.775,0.191423,0.406403
+sov-omni-1-mini,SOV-Omni-1-Mini,Salesforce,avatar_shape,content,accuracy,240,240,0.65,0.65,0.311415,0.654511
+sov-omni-1-mini,SOV-Omni-1-Mini,Salesforce,dialogue_state,content,accuracy,400,400,0.7975,0.7975,0.181202,0.372091
+sov-omni-1-mini,SOV-Omni-1-Mini,Salesforce,reply_judgement,content,accuracy,500,500,0.776,0.776,0.193581,0.409678
+sov-omni-1-mini,SOV-Omni-1-Mini,Salesforce,language_id,content,accuracy,400,400,0.415,0.415,0.52198,1.067295
+sov-omni-1-mini,SOV-Omni-1-Mini,Salesforce,multilingual_transcripts,content,accuracy,400,400,0.6625,0.6625,0.281941,0.589303
+sov-omni-1-mini,SOV-Omni-1-Mini,Salesforce,tts_errors,content,accuracy,400,400,0.6425,0.6425,0.29024,0.629667
+grok-voice,Grok Voice,xAI,turn_taking_answers,conversation,accuracy,500,500,0.468,0.468,0.532,1.064
+grok-voice,Grok Voice,xAI,turn_taking_numbers,conversation,accuracy,499,499,0.442886,0.442886,0.557114,1.114228
+grok-voice,Grok Voice,xAI,turn_taking_asides,conversation,accuracy,470,470,0.410638,0.410638,0.589362,1.178723
+grok-voice,Grok Voice,xAI,gaps_and_overlaps,conversation,accuracy,400,400,0.38,0.38,0.62,1.24
+grok-voice,Grok Voice,xAI,addressee,conversation,accuracy,400,400,0.6725,0.6725,0.3275,0.655
+grok-voice,Grok Voice,xAI,dialogue_turns,conversation,accuracy,400,400,0.3975,0.3975,0.6025,1.205
+grok-voice,Grok Voice,xAI,telephony_tones,conversation,accuracy,400,400,0.29,0.29,0.71,1.42
+grok-voice,Grok Voice,xAI,ivr_navigation,conversation,accuracy,400,400,0.7225,0.7225,0.2775,0.555
+grok-voice,Grok Voice,xAI,agent_echo,conversation,accuracy,400,400,0.4325,0.4325,0.5675,1.135
+grok-voice,Grok Voice,xAI,early_intent,conversation,accuracy,400,400,0.8625,0.8625,0.1375,0.275
+grok-voice,Grok Voice,xAI,diarization,speakers,accuracy,400,400,0.41,0.41,0.59,1.18
+grok-voice,Grok Voice,xAI,diarization_meetings,speakers,accuracy,400,400,0.44,0.44,0.56,1.12
+grok-voice,Grok Voice,xAI,speaker_id,speakers,accuracy,400,400,0.4325,0.4325,0.5675,1.135
+grok-voice,Grok Voice,xAI,which_voice_said_it,speakers,accuracy,400,400,0.425,0.425,0.575,1.15
+grok-voice,Grok Voice,xAI,who_said_what,speakers,accuracy,400,400,0.285,0.285,0.715,1.43
+grok-voice,Grok Voice,xAI,real_or_synthetic_voice,speakers,accuracy,400,400,0.5975,0.5975,0.4025,0.805
+grok-voice,Grok Voice,xAI,compare_delivery,delivery,accuracy,400,400,0.3475,0.3475,0.6525,1.305
+grok-voice,Grok Voice,xAI,vocal_affect,delivery,accuracy,400,400,0.465,0.465,0.535,1.07
+grok-voice,Grok Voice,xAI,prosody,delivery,accuracy,400,399,0.455,0.45614,0.54386,1.087719
+grok-voice,Grok Voice,xAI,event_order,sound,accuracy,400,400,0.5625,0.5625,0.4375,0.875
+grok-voice,Grok Voice,xAI,sound_timing,sound,accuracy,400,400,0.33,0.33,0.67,1.34
+grok-voice,Grok Voice,xAI,compare_pitch_speed_loudness,sound,accuracy,400,399,0.355,0.35589,0.64411,1.288221
+grok-voice,Grok Voice,xAI,clotho_aqa,sound,accuracy,400,400,0.4625,0.4625,0.5375,1.075
+grok-voice,Grok Voice,xAI,sound_change,sound,accuracy,400,399,0.3125,0.313283,0.686717,1.373434
+grok-voice,Grok Voice,xAI,counting,sound,accuracy,391,389,0.263427,0.264781,0.735219,1.470437
+grok-voice,Grok Voice,xAI,music,sound,accuracy,400,400,0.3775,0.3775,0.6225,1.245
+grok-voice,Grok Voice,xAI,music_synthetic,sound,accuracy,400,400,0.3175,0.3175,0.6825,1.365
+grok-voice,Grok Voice,xAI,keyword_said,content,accuracy,400,400,0.9875,0.9875,0.0125,0.025
+grok-voice,Grok Voice,xAI,call_basics,content,accuracy,400,400,0.575,0.575,0.425,0.85
+grok-voice,Grok Voice,xAI,spoken_reasoning,content,accuracy,218,218,0.912844,0.912844,0.087156,0.174312
+grok-voice,Grok Voice,xAI,spelled_codes,content,accuracy,400,400,0.91,0.91,0.09,0.18
+grok-voice,Grok Voice,xAI,audio_grounding,content,accuracy,400,399,0.765,0.766917,0.233083,0.466165
+grok-voice,Grok Voice,xAI,avatar_shape,content,accuracy,240,240,0.575,0.575,0.425,0.85
+grok-voice,Grok Voice,xAI,dialogue_state,content,accuracy,400,400,0.7275,0.7275,0.2725,0.545
+grok-voice,Grok Voice,xAI,reply_judgement,content,accuracy,500,500,0.684,0.684,0.316,0.632
+grok-voice,Grok Voice,xAI,language_id,content,accuracy,400,396,0.5575,0.563131,0.436869,0.873737
+grok-voice,Grok Voice,xAI,multilingual_transcripts,content,accuracy,400,397,0.7625,0.768262,0.231738,0.463476
+grok-voice,Grok Voice,xAI,tts_errors,content,accuracy,400,400,0.53,0.53,0.47,0.94
+gemma-4-e4b-it,Gemma 4 E4B-it,Google,turn_taking_answers,conversation,accuracy,500,500,0.286,0.286,0.613598,1.229869
+gemma-4-e4b-it,Gemma 4 E4B-it,Google,turn_taking_numbers,conversation,accuracy,499,499,0.322645,0.322645,0.620161,1.263581
+gemma-4-e4b-it,Gemma 4 E4B-it,Google,turn_taking_asides,conversation,accuracy,470,470,0.251064,0.251064,0.692297,1.378085
+gemma-4-e4b-it,Gemma 4 E4B-it,Google,gaps_and_overlaps,conversation,accuracy,400,400,0.385,0.385,0.384076,0.912874
+gemma-4-e4b-it,Gemma 4 E4B-it,Google,addressee,conversation,accuracy,400,400,0.6375,0.6375,0.237891,0.581283
+gemma-4-e4b-it,Gemma 4 E4B-it,Google,dialogue_turns,conversation,accuracy,400,400,0.3775,0.3775,0.327594,0.836927
+gemma-4-e4b-it,Gemma 4 E4B-it,Google,telephony_tones,conversation,accuracy,400,400,0.2825,0.2825,0.447481,1.082774
+gemma-4-e4b-it,Gemma 4 E4B-it,Google,ivr_navigation,conversation,accuracy,400,400,0.64,0.64,0.305382,0.642127
+gemma-4-e4b-it,Gemma 4 E4B-it,Google,agent_echo,conversation,accuracy,400,400,0.4025,0.4025,0.453204,0.972424
+gemma-4-e4b-it,Gemma 4 E4B-it,Google,early_intent,conversation,accuracy,400,400,0.875,0.875,0.113983,0.229033
+gemma-4-e4b-it,Gemma 4 E4B-it,Google,diarization,speakers,accuracy,400,400,0.495,0.495,0.297916,0.777408
+gemma-4-e4b-it,Gemma 4 E4B-it,Google,diarization_meetings,speakers,accuracy,400,400,0.4475,0.4475,0.367711,0.882704
+gemma-4-e4b-it,Gemma 4 E4B-it,Google,speaker_id,speakers,accuracy,400,400,0.435,0.435,0.402938,0.886968
+gemma-4-e4b-it,Gemma 4 E4B-it,Google,which_voice_said_it,speakers,accuracy,400,400,0.47,0.47,0.447048,0.959901
+gemma-4-e4b-it,Gemma 4 E4B-it,Google,who_said_what,speakers,accuracy,400,400,0.315,0.315,0.372315,0.99282
+gemma-4-e4b-it,Gemma 4 E4B-it,Google,real_or_synthetic_voice,speakers,accuracy,400,400,0.4325,0.4325,0.397014,0.878879
+gemma-4-e4b-it,Gemma 4 E4B-it,Google,compare_delivery,delivery,accuracy,400,400,0.365,0.365,0.340738,0.895261
+gemma-4-e4b-it,Gemma 4 E4B-it,Google,vocal_affect,delivery,accuracy,400,400,0.5075,0.5075,0.391627,0.870384
+gemma-4-e4b-it,Gemma 4 E4B-it,Google,prosody,delivery,accuracy,400,400,0.4675,0.4675,0.411534,0.881057
+gemma-4-e4b-it,Gemma 4 E4B-it,Google,event_order,sound,accuracy,400,400,0.46,0.46,0.319919,0.731871
+gemma-4-e4b-it,Gemma 4 E4B-it,Google,sound_timing,sound,accuracy,400,400,0.365,0.365,0.32217,0.889307
+gemma-4-e4b-it,Gemma 4 E4B-it,Google,compare_pitch_speed_loudness,sound,accuracy,400,400,0.315,0.315,0.359835,0.912317
+gemma-4-e4b-it,Gemma 4 E4B-it,Google,clotho_aqa,sound,accuracy,400,400,0.5725,0.5725,0.25284,0.659366
+gemma-4-e4b-it,Gemma 4 E4B-it,Google,sound_change,sound,accuracy,400,400,0.325,0.325,0.451475,1.068338
+gemma-4-e4b-it,Gemma 4 E4B-it,Google,counting,sound,accuracy,391,391,0.289003,0.289003,0.256637,0.880003
+gemma-4-e4b-it,Gemma 4 E4B-it,Google,music,sound,accuracy,400,400,0.435,0.435,0.301741,0.845579
+gemma-4-e4b-it,Gemma 4 E4B-it,Google,music_synthetic,sound,accuracy,400,400,0.4075,0.4075,0.316183,0.873198
+gemma-4-e4b-it,Gemma 4 E4B-it,Google,keyword_said,content,accuracy,400,400,0.98,0.98,0.011192,0.038072
+gemma-4-e4b-it,Gemma 4 E4B-it,Google,call_basics,content,accuracy,400,400,0.57,0.57,0.34776,0.757969
+gemma-4-e4b-it,Gemma 4 E4B-it,Google,spoken_reasoning,content,accuracy,218,218,0.922018,0.922018,0.065334,0.135526
+gemma-4-e4b-it,Gemma 4 E4B-it,Google,spelled_codes,content,accuracy,400,400,0.795,0.795,0.119039,0.335923
+gemma-4-e4b-it,Gemma 4 E4B-it,Google,audio_grounding,content,accuracy,400,400,0.7125,0.7125,0.213968,0.475056
+gemma-4-e4b-it,Gemma 4 E4B-it,Google,avatar_shape,content,accuracy,240,240,0.620833,0.620833,0.299018,0.668562
+gemma-4-e4b-it,Gemma 4 E4B-it,Google,dialogue_state,content,accuracy,400,400,0.6675,0.6675,0.226383,0.527717
+gemma-4-e4b-it,Gemma 4 E4B-it,Google,reply_judgement,content,accuracy,500,500,0.708,0.708,0.230905,0.513256
+gemma-4-e4b-it,Gemma 4 E4B-it,Google,language_id,content,accuracy,400,400,0.6675,0.6675,0.262324,0.580835
+gemma-4-e4b-it,Gemma 4 E4B-it,Google,multilingual_transcripts,content,accuracy,400,400,0.7275,0.7275,0.181933,0.419432
+gemma-4-e4b-it,Gemma 4 E4B-it,Google,tts_errors,content,accuracy,400,400,0.4525,0.4525,0.455747,0.975257
+qwen-audio-jev-35b,Qwen-Audio-Jev 35B,FunAudioLLM,turn_taking_answers,conversation,accuracy,500,500,0.502,0.502,0.232966,0.688373
+qwen-audio-jev-35b,Qwen-Audio-Jev 35B,FunAudioLLM,turn_taking_numbers,conversation,accuracy,499,499,0.45491,0.45491,0.238147,0.727272
+qwen-audio-jev-35b,Qwen-Audio-Jev 35B,FunAudioLLM,turn_taking_asides,conversation,accuracy,470,470,0.325532,0.325532,0.393948,0.918048
+qwen-audio-jev-35b,Qwen-Audio-Jev 35B,FunAudioLLM,gaps_and_overlaps,conversation,accuracy,400,400,0.4275,0.4275,0.191904,0.671951
+qwen-audio-jev-35b,Qwen-Audio-Jev 35B,FunAudioLLM,addressee,conversation,accuracy,400,400,0.5775,0.5775,0.159463,0.55509
+qwen-audio-jev-35b,Qwen-Audio-Jev 35B,FunAudioLLM,dialogue_turns,conversation,accuracy,400,400,0.4575,0.4575,0.241838,0.708837
+qwen-audio-jev-35b,Qwen-Audio-Jev 35B,FunAudioLLM,telephony_tones,conversation,accuracy,400,400,0.26,0.26,0.333502,0.933731
+qwen-audio-jev-35b,Qwen-Audio-Jev 35B,FunAudioLLM,ivr_navigation,conversation,accuracy,400,400,0.4475,0.4475,0.233729,0.71396
+qwen-audio-jev-35b,Qwen-Audio-Jev 35B,FunAudioLLM,agent_echo,conversation,accuracy,400,400,0.4975,0.4975,0.169905,0.613167
+qwen-audio-jev-35b,Qwen-Audio-Jev 35B,FunAudioLLM,early_intent,conversation,accuracy,400,400,0.6025,0.6025,0.221457,0.594185
+qwen-audio-jev-35b,Qwen-Audio-Jev 35B,FunAudioLLM,diarization,speakers,accuracy,400,400,0.495,0.495,0.190396,0.656819
+qwen-audio-jev-35b,Qwen-Audio-Jev 35B,FunAudioLLM,diarization_meetings,speakers,accuracy,400,400,0.465,0.465,0.230876,0.711084
+qwen-audio-jev-35b,Qwen-Audio-Jev 35B,FunAudioLLM,speaker_id,speakers,accuracy,400,400,0.585,0.585,0.152033,0.565686
+qwen-audio-jev-35b,Qwen-Audio-Jev 35B,FunAudioLLM,which_voice_said_it,speakers,accuracy,400,400,0.4425,0.4425,0.293394,0.780616
+qwen-audio-jev-35b,Qwen-Audio-Jev 35B,FunAudioLLM,who_said_what,speakers,accuracy,400,400,0.305,0.305,0.345749,0.925854
+qwen-audio-jev-35b,Qwen-Audio-Jev 35B,FunAudioLLM,real_or_synthetic_voice,speakers,accuracy,400,400,0.515,0.515,0.238536,0.604264
+qwen-audio-jev-35b,Qwen-Audio-Jev 35B,FunAudioLLM,compare_delivery,delivery,accuracy,400,400,0.36,0.36,0.388084,0.902253
+qwen-audio-jev-35b,Qwen-Audio-Jev 35B,FunAudioLLM,vocal_affect,delivery,accuracy,400,400,0.5975,0.5975,0.19805,0.589652
+qwen-audio-jev-35b,Qwen-Audio-Jev 35B,FunAudioLLM,prosody,delivery,accuracy,400,400,0.6325,0.6325,0.17848,0.511175
+qwen-audio-jev-35b,Qwen-Audio-Jev 35B,FunAudioLLM,event_order,sound,accuracy,400,400,0.875,0.875,0.045241,0.200145
+qwen-audio-jev-35b,Qwen-Audio-Jev 35B,FunAudioLLM,sound_timing,sound,accuracy,400,400,0.435,0.435,0.193771,0.715928
+qwen-audio-jev-35b,Qwen-Audio-Jev 35B,FunAudioLLM,compare_pitch_speed_loudness,sound,accuracy,400,400,0.33,0.33,0.368069,0.901245
+qwen-audio-jev-35b,Qwen-Audio-Jev 35B,FunAudioLLM,clotho_aqa,sound,accuracy,400,400,0.6625,0.6625,0.173797,0.522863
+qwen-audio-jev-35b,Qwen-Audio-Jev 35B,FunAudioLLM,sound_change,sound,accuracy,400,400,0.43,0.43,0.250161,0.77397
+qwen-audio-jev-35b,Qwen-Audio-Jev 35B,FunAudioLLM,counting,sound,accuracy,391,391,0.237852,0.237852,0.508723,1.145522
+qwen-audio-jev-35b,Qwen-Audio-Jev 35B,FunAudioLLM,music,sound,accuracy,400,400,0.415,0.415,0.261171,0.758078
+qwen-audio-jev-35b,Qwen-Audio-Jev 35B,FunAudioLLM,music_synthetic,sound,accuracy,400,400,0.365,0.365,0.273378,0.798931
+qwen-audio-jev-35b,Qwen-Audio-Jev 35B,FunAudioLLM,keyword_said,content,accuracy,400,400,0.9425,0.9425,0.052624,0.100315
+qwen-audio-jev-35b,Qwen-Audio-Jev 35B,FunAudioLLM,call_basics,content,accuracy,400,400,0.6475,0.6475,0.138179,0.489635
+qwen-audio-jev-35b,Qwen-Audio-Jev 35B,FunAudioLLM,spoken_reasoning,content,accuracy,218,218,0.376147,0.376147,0.395356,0.929351
+qwen-audio-jev-35b,Qwen-Audio-Jev 35B,FunAudioLLM,spelled_codes,content,accuracy,400,400,0.7125,0.7125,0.178827,0.443699
+qwen-audio-jev-35b,Qwen-Audio-Jev 35B,FunAudioLLM,audio_grounding,content,accuracy,400,384,0.5875,0.611979,0.19744,0.594709
+qwen-audio-jev-35b,Qwen-Audio-Jev 35B,FunAudioLLM,avatar_shape,content,accuracy,240,240,0.170833,0.170833,0.492611,1.224227
+qwen-audio-jev-35b,Qwen-Audio-Jev 35B,FunAudioLLM,dialogue_state,content,accuracy,400,400,0.525,0.525,0.188126,0.644506
+qwen-audio-jev-35b,Qwen-Audio-Jev 35B,FunAudioLLM,reply_judgement,content,accuracy,500,500,0.47,0.47,0.272676,0.689368
+qwen-audio-jev-35b,Qwen-Audio-Jev 35B,FunAudioLLM,language_id,content,accuracy,400,400,0.7225,0.7225,0.136789,0.419551
+qwen-audio-jev-35b,Qwen-Audio-Jev 35B,FunAudioLLM,multilingual_transcripts,content,accuracy,400,400,0.44,0.44,0.304427,0.780349
+qwen-audio-jev-35b,Qwen-Audio-Jev 35B,FunAudioLLM,tts_errors,content,accuracy,400,400,0.3275,0.3275,0.276103,0.809403
+qwen-audio-jev-0-8b,Qwen-Audio-Jev 0.8B,FunAudioLLM,turn_taking_answers,conversation,accuracy,500,500,0.41,0.41,0.31339,0.839822
+qwen-audio-jev-0-8b,Qwen-Audio-Jev 0.8B,FunAudioLLM,turn_taking_numbers,conversation,accuracy,499,499,0.398798,0.398798,0.234781,0.757184
+qwen-audio-jev-0-8b,Qwen-Audio-Jev 0.8B,FunAudioLLM,turn_taking_asides,conversation,accuracy,470,470,0.421277,0.421277,0.2447,0.744625
+qwen-audio-jev-0-8b,Qwen-Audio-Jev 0.8B,FunAudioLLM,gaps_and_overlaps,conversation,accuracy,400,400,0.3875,0.3875,0.256288,0.761914
+qwen-audio-jev-0-8b,Qwen-Audio-Jev 0.8B,FunAudioLLM,addressee,conversation,accuracy,400,400,0.4525,0.4525,0.288973,0.767119
+qwen-audio-jev-0-8b,Qwen-Audio-Jev 0.8B,FunAudioLLM,dialogue_turns,conversation,accuracy,400,400,0.37,0.37,0.329742,0.848382
+qwen-audio-jev-0-8b,Qwen-Audio-Jev 0.8B,FunAudioLLM,telephony_tones,conversation,accuracy,400,400,0.2525,0.2525,0.350491,0.967613
+qwen-audio-jev-0-8b,Qwen-Audio-Jev 0.8B,FunAudioLLM,ivr_navigation,conversation,accuracy,400,400,0.395,0.395,0.270711,0.809177
+qwen-audio-jev-0-8b,Qwen-Audio-Jev 0.8B,FunAudioLLM,agent_echo,conversation,accuracy,400,400,0.4375,0.4375,0.239379,0.708195
+qwen-audio-jev-0-8b,Qwen-Audio-Jev 0.8B,FunAudioLLM,early_intent,conversation,accuracy,400,400,0.4325,0.4325,0.193366,0.720419
+qwen-audio-jev-0-8b,Qwen-Audio-Jev 0.8B,FunAudioLLM,diarization,speakers,accuracy,400,400,0.4125,0.4125,0.264507,0.72565
+qwen-audio-jev-0-8b,Qwen-Audio-Jev 0.8B,FunAudioLLM,diarization_meetings,speakers,accuracy,400,400,0.425,0.425,0.262168,0.747763
+qwen-audio-jev-0-8b,Qwen-Audio-Jev 0.8B,FunAudioLLM,speaker_id,speakers,accuracy,400,400,0.4875,0.4875,0.239687,0.679084
+qwen-audio-jev-0-8b,Qwen-Audio-Jev 0.8B,FunAudioLLM,which_voice_said_it,speakers,accuracy,400,400,0.4425,0.4425,0.315648,0.805256
+qwen-audio-jev-0-8b,Qwen-Audio-Jev 0.8B,FunAudioLLM,who_said_what,speakers,accuracy,400,400,0.2775,0.2775,0.340672,0.913765
+qwen-audio-jev-0-8b,Qwen-Audio-Jev 0.8B,FunAudioLLM,real_or_synthetic_voice,speakers,accuracy,400,400,0.505,0.505,0.435593,0.867861
+qwen-audio-jev-0-8b,Qwen-Audio-Jev 0.8B,FunAudioLLM,compare_delivery,delivery,accuracy,400,400,0.4125,0.4125,0.339285,0.869597
+qwen-audio-jev-0-8b,Qwen-Audio-Jev 0.8B,FunAudioLLM,vocal_affect,delivery,accuracy,400,400,0.565,0.565,0.218864,0.646253
+qwen-audio-jev-0-8b,Qwen-Audio-Jev 0.8B,FunAudioLLM,prosody,delivery,accuracy,400,400,0.535,0.535,0.242545,0.662946
+qwen-audio-jev-0-8b,Qwen-Audio-Jev 0.8B,FunAudioLLM,event_order,sound,accuracy,400,400,0.8425,0.8425,0.024847,0.215811
+qwen-audio-jev-0-8b,Qwen-Audio-Jev 0.8B,FunAudioLLM,sound_timing,sound,accuracy,400,400,0.3525,0.3525,0.265275,0.828394
+qwen-audio-jev-0-8b,Qwen-Audio-Jev 0.8B,FunAudioLLM,compare_pitch_speed_loudness,sound,accuracy,400,400,0.3475,0.3475,0.280765,0.829631
+qwen-audio-jev-0-8b,Qwen-Audio-Jev 0.8B,FunAudioLLM,clotho_aqa,sound,accuracy,400,400,0.62,0.62,0.202768,0.58036
+qwen-audio-jev-0-8b,Qwen-Audio-Jev 0.8B,FunAudioLLM,sound_change,sound,accuracy,400,400,0.3775,0.3775,0.242334,0.830093
+qwen-audio-jev-0-8b,Qwen-Audio-Jev 0.8B,FunAudioLLM,counting,sound,accuracy,391,391,0.245524,0.245524,0.494081,1.150277
+qwen-audio-jev-0-8b,Qwen-Audio-Jev 0.8B,FunAudioLLM,music,sound,accuracy,400,400,0.415,0.415,0.198895,0.727668
+qwen-audio-jev-0-8b,Qwen-Audio-Jev 0.8B,FunAudioLLM,music_synthetic,sound,accuracy,400,400,0.36,0.36,0.197281,0.758606
+qwen-audio-jev-0-8b,Qwen-Audio-Jev 0.8B,FunAudioLLM,keyword_said,content,accuracy,400,400,0.9075,0.9075,0.022106,0.150654
+qwen-audio-jev-0-8b,Qwen-Audio-Jev 0.8B,FunAudioLLM,call_basics,content,accuracy,400,400,0.4675,0.4675,0.301706,0.742039
+qwen-audio-jev-0-8b,Qwen-Audio-Jev 0.8B,FunAudioLLM,spoken_reasoning,content,accuracy,218,218,0.582569,0.582569,0.180862,0.591987
+qwen-audio-jev-0-8b,Qwen-Audio-Jev 0.8B,FunAudioLLM,spelled_codes,content,accuracy,400,400,0.5525,0.5525,0.265067,0.682062
+qwen-audio-jev-0-8b,Qwen-Audio-Jev 0.8B,FunAudioLLM,audio_grounding,content,accuracy,400,384,0.5725,0.596354,0.186795,0.566787
+qwen-audio-jev-0-8b,Qwen-Audio-Jev 0.8B,FunAudioLLM,avatar_shape,content,accuracy,240,240,0.225,0.225,0.337417,1.072572
+qwen-audio-jev-0-8b,Qwen-Audio-Jev 0.8B,FunAudioLLM,dialogue_state,content,accuracy,400,400,0.43,0.43,0.263595,0.787045
+qwen-audio-jev-0-8b,Qwen-Audio-Jev 0.8B,FunAudioLLM,reply_judgement,content,accuracy,500,500,0.464,0.464,0.310896,0.778353
+qwen-audio-jev-0-8b,Qwen-Audio-Jev 0.8B,FunAudioLLM,language_id,content,accuracy,400,400,0.4725,0.4725,0.272713,0.726408
+qwen-audio-jev-0-8b,Qwen-Audio-Jev 0.8B,FunAudioLLM,multilingual_transcripts,content,accuracy,400,400,0.415,0.415,0.397472,0.902249
+qwen-audio-jev-0-8b,Qwen-Audio-Jev 0.8B,FunAudioLLM,tts_errors,content,accuracy,400,400,0.325,0.325,0.352845,0.890909

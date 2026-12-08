@@ -1,0 +1,9 @@
+name: Dialog-DCN-1-E4B
+organisation: PolyAI
+type: Decision model
+url: https://huggingface.co/PolyAI/Dialog-DCN-1-E4B-W4A16
+open_weights: true
+parameters: "4B effective"
+audio_limit_s: 300
+multi_clip: true
+notes: Dialog-DCN-1 fine-tuned by PolyAI from Gemma 4 E4B. PolyAI ran its W4A16 weights (4-bit GPTQ) on every row, including rows with more than one clip.

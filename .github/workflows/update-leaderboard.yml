@@ -1,0 +1,75 @@
+name: Update leaderboard
+
+# Rebuilds results/, RESULTS.md and the README's leaderboard table on main after a merge, and commits them if they
+# changed. The commit is made with GITHUB_TOKEN, which does not start other workflows, so the Pages workflow listens
+# for this one finishing.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "submissions/**"
+      - "sets.yaml"
+      - "scripts/score.py"
+      - "scripts/build_leaderboard.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-leaderboard
+  cancel-in-progress: false
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    env:
+      # HF_TOKEN is optional. The dataset is public, so the rebuild reads the gold answers without a token.
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+      GOLD: hf:PolyAI/EARS-bench
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: scripts/requirements.txt
+
+      - name: Install requirements
+        run: pip install -r scripts/requirements.txt datasets
+
+      - name: Check the gold is reachable
+        id: gold
+        run: |
+          # If the dataset cannot be reached, skip the rebuild instead of failing on every push.
+          if python -c "import os, huggingface_hub as h; h.HfApi().dataset_info('PolyAI/EARS-bench', token=os.environ.get('HF_TOKEN') or None)"; then
+            echo "ok=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "::warning::PolyAI/EARS-bench is not reachable (dataset missing or HF_TOKEN not set). Leaderboard not rebuilt."
+            echo "ok=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Rebuild leaderboard
+        if: steps.gold.outputs.ok == 'true'
+        run: |
+          # Keep the committed timestamp when nothing else changes, so a no-op rebuild makes no commit.
+          old=$(python -c "import json; print(json.load(open('results/leaderboard.json'))['generated'])" \
+                2>/dev/null || echo "1970-01-01T00:00:00Z")
+          python scripts/build_leaderboard.py --gold "$GOLD" --generated "$old"
+          if [ -n "$(git status --porcelain -- results RESULTS.md README.md)" ]; then
+            python scripts/build_leaderboard.py --gold "$GOLD"
+          fi
+
+      - name: Commit results
+        run: |
+          if [ -z "$(git status --porcelain -- results RESULTS.md README.md)" ]; then
+            echo "Leaderboard unchanged."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add results RESULTS.md README.md
+          git commit -m "Rebuild leaderboard"
+          git push

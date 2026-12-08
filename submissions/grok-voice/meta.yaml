@@ -1,0 +1,9 @@
+name: "Grok Voice"
+organisation: "xAI"
+type: "Speech-to-speech"
+url: "https://docs.x.ai/developers/models/voice-agent-api"
+open_weights: false
+parameters: "unknown"
+audio_limit_s: null
+multi_clip: true
+notes: "Scored by PolyAI through the Voice Agent API (grok-voice-latest, which reports grok-voice-3.0), December 2026. It only uses the last of several audio items, so a row's clips go in as one recording with spoken \"Recording one\", \"Recording two\" separators and a spoken end cue; text turns after the first clip are an outline in the instructions. It answers by tool call, so the probabilities are one-hot. 13 rows timed out on every attempt and are left out."
