@@ -1,3 +1,5 @@
+![EARS-bench: every answer requires sound](docs/ears-bench-header.png)
+
 # EARS-bench
 
 EARS-bench (Every Answer Requires Sound) asks audio models 15,218 multiple-choice questions about phone calls,
