@@ -6,21 +6,6 @@ EARS-bench (Every Answer Requires Sound) asks audio models 15,218 multiple-choic
 meetings, music and other sounds. For each question the model hears one or more clips and gives a probability for
 every option. A row counts as correct when the correct option has a higher probability than every other option.
 
-We built it because audio decision models are proving useful in voice agents, where a model answers questions about a
-call while the call is still going on. The public audio benchmarks don't test that. They mostly play one short clip
-and ask one question about it once the clip has ended. None we could find asks a question partway through, which is
-how a voice agent uses a model, deciding before the caller has finished.
-
-Those benchmarks also don't necessarily test whether a model listens, or only follows the words. And they leave out
-many of the decisions an agent makes on a call, such as whether the caller has finished their turn, who they are
-talking to, which key a phone menu wants, or whether a spelled code was read back correctly.
-
-The questions are in 38 sets, grouped into five tracks: conversation (10 sets), content (11), sound (8), speakers (6)
-and delivery (3). Some sets test practical voice-agent tasks. Others are listening tests that a model can't pass from
-the words alone, such as comparing how two takes of the same sentence were said. For 911 of the questions, the clip
-stops partway through and the right answer is the one that holds at that moment. We report accuracy on those as a
-separate streaming score.
-
 The dataset is on Hugging Face at [`PolyAI/EARS-bench`](https://huggingface.co/datasets/PolyAI/EARS-bench). The
 [leaderboard page](https://polyai-ldn.github.io/EARS-bench/) has the full leaderboard and plays example questions.
 
@@ -64,6 +49,23 @@ clip and never hears the audio.
 
 [`RESULTS.md`](RESULTS.md) has every model's calibration scores and its score on each of the 38 sets.
 `scripts/build_leaderboard.py` writes the table above, so edits by hand are overwritten.
+
+## Why we built it
+
+We built it because audio decision models are proving useful in voice agents, where a model answers questions about a
+call while the call is still going on. The public audio benchmarks don't test that. They mostly play one short clip
+and ask one question about it once the clip has ended. None we could find asks a question partway through, which is
+how a voice agent uses a model, deciding before the caller has finished.
+
+Those benchmarks also don't necessarily test whether a model listens, or only follows the words. And they leave out
+many of the decisions an agent makes on a call, such as whether the caller has finished their turn, who they are
+talking to, which key a phone menu wants, or whether a spelled code was read back correctly.
+
+The questions are in 38 sets, grouped into five tracks: conversation (10 sets), content (11), sound (8), speakers (6)
+and delivery (3). Some sets test practical voice-agent tasks. Others are listening tests that a model can't pass from
+the words alone, such as comparing how two takes of the same sentence were said. For 911 of the questions, the clip
+stops partway through and the right answer is the one that holds at that moment. We report accuracy on those as a
+separate streaming score.
 
 ## Example questions
 
