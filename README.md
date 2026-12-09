@@ -27,10 +27,10 @@ clip and never hears the audio.
 | 1 | [Dialog-DCN-1-30B-A3B](https://huggingface.co/PolyAI/Dialog-DCN-1-30B-A3B-W4A16) | PolyAI | Decision model | **0.911** | 0.892 | **0.933** | **0.911** | **0.963** | **0.829** | **0.937** |
 | 2 | [Dialog-DCN-1-7B](https://huggingface.co/PolyAI/Dialog-DCN-1-7B-W4A16) | PolyAI | Decision model | 0.890 | **0.897** | 0.925 | 0.872 | 0.956 | 0.811 | 0.905 |
 | 3 | [Dialog-DCN-1-E4B](https://huggingface.co/PolyAI/Dialog-DCN-1-E4B-W4A16) | PolyAI | Decision model | 0.877 | 0.867 | 0.913 | 0.845 | 0.958 | 0.775 | 0.912 |
-| 4 | [gpt-realtime-2.1](https://developers.openai.com/api/docs/models/gpt-realtime-2.1) | OpenAI | Speech-to-speech | 0.629 | 0.494 | 0.587 | 0.534 | 0.521 | 0.501 | 0.856 |
-| 5 | [Decibel-30B-A3B](https://huggingface.co/decagon-ai/Decibel-30B-A3B-v0) | Decagon | Decision model | 0.624 | 0.465 | 0.548 | 0.555 | 0.641 | 0.579 | 0.771 |
-| 6 | [Qwen3-Omni-30B-A3B-Instruct](https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct) | Qwen | Chat model, reasoning off | 0.615 | 0.496 | 0.571 | 0.542 | 0.596 | 0.526 | 0.775 |
-| 7 | [Dialog-RSN-1](https://poly.ai/dialog-rsn-1) | PolyAI | Speech-to-speech | 0.607 | 0.632 | 0.657 | 0.567 | 0.617 | 0.521 | 0.643 |
+| 4 | [Dialog-RSN-1](https://poly.ai/dialog-rsn-1) | PolyAI | Speech-to-speech | 0.639 | 0.639 | 0.662 | 0.569 | 0.617 | 0.522 | 0.754 |
+| 5 | [gpt-realtime-2.1](https://developers.openai.com/api/docs/models/gpt-realtime-2.1) | OpenAI | Speech-to-speech | 0.629 | 0.494 | 0.587 | 0.534 | 0.521 | 0.501 | 0.856 |
+| 6 | [Decibel-30B-A3B](https://huggingface.co/decagon-ai/Decibel-30B-A3B-v0) | Decagon | Decision model | 0.624 | 0.465 | 0.548 | 0.555 | 0.641 | 0.579 | 0.771 |
+| 7 | [Qwen3-Omni-30B-A3B-Instruct](https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct) | Qwen | Chat model, reasoning off | 0.615 | 0.496 | 0.571 | 0.542 | 0.596 | 0.526 | 0.775 |
 | 8 | [DuplexJev v2.0 (27B)](https://huggingface.co/adventists-ai/DuplexJev-27B) | Adventists.ai | Decision model | 0.600 | 0.570 | 0.591 | 0.524 | 0.739 | 0.396 | 0.771 |
 | 9 | [Clef-Omni](https://huggingface.co/Cloudflare/clef-omni) | Cloudflare | Decision model | 0.600 | 0.438 | 0.564 | 0.529 | 0.548 | 0.542 | 0.736 |
 | 10 | [gpt-4o-transcribe and gpt-6-sol](https://developers.openai.com/api/docs/models) | OpenAI | Speech recognition then LLM | 0.598 | 0.519 | 0.613 | 0.507 | 0.443 | 0.379 | 0.845 |
