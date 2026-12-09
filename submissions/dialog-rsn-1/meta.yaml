@@ -6,4 +6,4 @@ open_weights: false
 parameters: "30B, 3B active"
 audio_limit_s: null
 multi_clip: true
-notes: PolyAI's speech-to-speech model, run by PolyAI with its own chat format on every row. On 677 rows it carried on the call instead of choosing an option, including 434 of the 500 reply_judgement rows and 174 dialogue_state rows. Those rows have no prediction and count as wrong.
+notes: "PolyAI's speech-to-speech model, run by PolyAI with its own chat format. On 677 rows, including 434 of the 500 reply_judgement rows and 174 dialogue_state rows, it carried on the call in that format instead of choosing an option. PolyAI re-ran those 677 rows through the prod Realtime API in December 2026, laid out like gpt-realtime-2.1: each text turn and each clip is its own conversation item, in order, and the agent's instructions, question and lettered options are in the session instructions. It answers with a record_answer tool call, so those rows' probabilities are one-hot. The API only allows tool_choice auto, so a closing turn asks for the tool call, and a row with no call gets one more fresh session. Every row is answered."
