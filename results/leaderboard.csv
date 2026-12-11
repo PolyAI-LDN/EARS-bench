@@ -113,6 +113,44 @@ dialog-dcn-1-e4b,Dialog-DCN-1-E4B,PolyAI,reply_judgement,content,accuracy,500,50
 dialog-dcn-1-e4b,Dialog-DCN-1-E4B,PolyAI,language_id,content,accuracy,400,400,0.98,0.98,0.036334,0.035016
 dialog-dcn-1-e4b,Dialog-DCN-1-E4B,PolyAI,multilingual_transcripts,content,accuracy,400,400,0.8575,0.8575,0.049234,0.211974
 dialog-dcn-1-e4b,Dialog-DCN-1-E4B,PolyAI,tts_errors,content,accuracy,400,400,0.9275,0.9275,0.014664,0.120459
+gpt-6-3-astra,GPT-6.3 Astra,OpenAI,turn_taking_answers,conversation,accuracy,500,500,0.758,0.758,0.242,0.484
+gpt-6-3-astra,GPT-6.3 Astra,OpenAI,turn_taking_numbers,conversation,accuracy,499,499,0.861723,0.861723,0.138277,0.276553
+gpt-6-3-astra,GPT-6.3 Astra,OpenAI,turn_taking_asides,conversation,accuracy,470,470,0.76383,0.76383,0.23617,0.47234
+gpt-6-3-astra,GPT-6.3 Astra,OpenAI,gaps_and_overlaps,conversation,accuracy,400,400,0.8675,0.8675,0.1325,0.265
+gpt-6-3-astra,GPT-6.3 Astra,OpenAI,addressee,conversation,accuracy,400,400,0.92,0.92,0.08,0.16
+gpt-6-3-astra,GPT-6.3 Astra,OpenAI,dialogue_turns,conversation,accuracy,400,400,0.8825,0.8825,0.1175,0.235
+gpt-6-3-astra,GPT-6.3 Astra,OpenAI,telephony_tones,conversation,accuracy,400,400,0.845,0.845,0.155,0.31
+gpt-6-3-astra,GPT-6.3 Astra,OpenAI,ivr_navigation,conversation,accuracy,400,400,0.895,0.895,0.105,0.21
+gpt-6-3-astra,GPT-6.3 Astra,OpenAI,agent_echo,conversation,accuracy,400,400,0.985,0.985,0.015,0.03
+gpt-6-3-astra,GPT-6.3 Astra,OpenAI,early_intent,conversation,accuracy,400,400,0.9575,0.9575,0.0425,0.085
+gpt-6-3-astra,GPT-6.3 Astra,OpenAI,diarization,speakers,accuracy,400,400,0.8525,0.8525,0.1475,0.295
+gpt-6-3-astra,GPT-6.3 Astra,OpenAI,diarization_meetings,speakers,accuracy,400,400,0.8125,0.8125,0.1875,0.375
+gpt-6-3-astra,GPT-6.3 Astra,OpenAI,speaker_id,speakers,accuracy,400,400,0.8425,0.8425,0.1575,0.315
+gpt-6-3-astra,GPT-6.3 Astra,OpenAI,which_voice_said_it,speakers,accuracy,400,400,0.975,0.975,0.025,0.05
+gpt-6-3-astra,GPT-6.3 Astra,OpenAI,who_said_what,speakers,accuracy,400,400,0.8875,0.8875,0.1125,0.225
+gpt-6-3-astra,GPT-6.3 Astra,OpenAI,real_or_synthetic_voice,speakers,accuracy,400,400,0.6725,0.6725,0.3275,0.655
+gpt-6-3-astra,GPT-6.3 Astra,OpenAI,compare_delivery,delivery,accuracy,400,400,0.7225,0.7225,0.2775,0.555
+gpt-6-3-astra,GPT-6.3 Astra,OpenAI,vocal_affect,delivery,accuracy,400,400,0.7425,0.7425,0.2575,0.515
+gpt-6-3-astra,GPT-6.3 Astra,OpenAI,prosody,delivery,accuracy,400,400,0.9125,0.9125,0.0875,0.175
+gpt-6-3-astra,GPT-6.3 Astra,OpenAI,event_order,sound,accuracy,400,400,0.9375,0.9375,0.0625,0.125
+gpt-6-3-astra,GPT-6.3 Astra,OpenAI,sound_timing,sound,accuracy,400,400,0.84,0.84,0.16,0.32
+gpt-6-3-astra,GPT-6.3 Astra,OpenAI,compare_pitch_speed_loudness,sound,accuracy,400,400,0.615,0.615,0.385,0.77
+gpt-6-3-astra,GPT-6.3 Astra,OpenAI,clotho_aqa,sound,accuracy,400,400,0.8825,0.8825,0.1175,0.235
+gpt-6-3-astra,GPT-6.3 Astra,OpenAI,sound_change,sound,accuracy,400,400,0.9075,0.9075,0.0925,0.185
+gpt-6-3-astra,GPT-6.3 Astra,OpenAI,counting,sound,accuracy,391,391,0.685422,0.685422,0.314578,0.629156
+gpt-6-3-astra,GPT-6.3 Astra,OpenAI,music,sound,accuracy,400,400,0.6175,0.6175,0.3825,0.765
+gpt-6-3-astra,GPT-6.3 Astra,OpenAI,music_synthetic,sound,accuracy,400,400,0.54,0.54,0.46,0.92
+gpt-6-3-astra,GPT-6.3 Astra,OpenAI,keyword_said,content,accuracy,400,400,0.995,0.995,0.005,0.01
+gpt-6-3-astra,GPT-6.3 Astra,OpenAI,call_basics,content,accuracy,400,400,0.905,0.905,0.095,0.19
+gpt-6-3-astra,GPT-6.3 Astra,OpenAI,spoken_reasoning,content,accuracy,218,218,1.0,1.0,0.0,0.0
+gpt-6-3-astra,GPT-6.3 Astra,OpenAI,spelled_codes,content,accuracy,400,400,1.0,1.0,0.0,0.0
+gpt-6-3-astra,GPT-6.3 Astra,OpenAI,audio_grounding,content,accuracy,400,400,0.925,0.925,0.075,0.15
+gpt-6-3-astra,GPT-6.3 Astra,OpenAI,avatar_shape,content,accuracy,240,240,0.75,0.75,0.25,0.5
+gpt-6-3-astra,GPT-6.3 Astra,OpenAI,dialogue_state,content,accuracy,400,400,0.9475,0.9475,0.0525,0.105
+gpt-6-3-astra,GPT-6.3 Astra,OpenAI,reply_judgement,content,accuracy,500,500,0.976,0.976,0.024,0.048
+gpt-6-3-astra,GPT-6.3 Astra,OpenAI,language_id,content,accuracy,400,400,0.9925,0.9925,0.0075,0.015
+gpt-6-3-astra,GPT-6.3 Astra,OpenAI,multilingual_transcripts,content,accuracy,400,400,0.9375,0.9375,0.0625,0.125
+gpt-6-3-astra,GPT-6.3 Astra,OpenAI,tts_errors,content,accuracy,400,400,0.9025,0.9025,0.0975,0.195
 dialog-rsn-1,Dialog-RSN-1,PolyAI,turn_taking_answers,conversation,accuracy,500,500,0.886,0.886,0.082359,0.19713
 dialog-rsn-1,Dialog-RSN-1,PolyAI,turn_taking_numbers,conversation,accuracy,499,499,0.925852,0.925852,0.04767,0.120131
 dialog-rsn-1,Dialog-RSN-1,PolyAI,turn_taking_asides,conversation,accuracy,470,470,0.706383,0.706383,0.238322,0.533377
