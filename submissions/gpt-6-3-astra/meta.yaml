@@ -1,0 +1,9 @@
+name: "GPT-6.3 Astra"
+organisation: "OpenAI"
+type: "Chat model, reasoning on"
+url: "https://openai.com/index/introducing-gpt-6-3-astra/"
+open_weights: false
+parameters: "unknown"
+audio_limit_s: null
+multi_clip: true
+notes: "Scored by PolyAI through the Responses API, December 2026, one request per row at default reasoning. The agent's instructions, question and lettered options are in the instructions. Each text turn and each clip is its own input item, in order, with clips sent as input_audio WAV. It answers with a required record_answer tool call, so the probabilities are one-hot."
