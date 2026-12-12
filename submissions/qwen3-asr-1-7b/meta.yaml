@@ -1,0 +1,9 @@
+name: "Qwen3-ASR-1.7B"
+organisation: "Qwen"
+type: "Chat model, reasoning off"
+url: "https://huggingface.co/Qwen/Qwen3-ASR-1.7B"
+open_weights: true
+parameters: "1.7B"
+audio_limit_s: null
+multi_clip: true
+notes: "Scored by PolyAI in bf16 with Hugging Face transformers (the Qwen/Qwen3-ASR-1.7B-hf port). Every clip of a row is in context, interleaved with the conversation's text turns in order, and the agent's instructions are the system message. The options are lettered, and the probabilities are a softmax over the option letters' next-token logits. The assistant turn is prefilled with \"Answer:\": without it the model only transcribes. The model's chat template drops user-turn text, so the prompt is built by hand in its chat format. Clips are given whole."
