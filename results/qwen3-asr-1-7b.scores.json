@@ -1,0 +1,501 @@
+{
+  "benchmark": "EARS-bench",
+  "version": "v1.0",
+  "ears_bench_accuracy": 0.408792,
+  "rows": 15218,
+  "answered": 15218,
+  "correct": 6221,
+  "accuracy_answered": 0.408792,
+  "ece": 0.239744,
+  "brier": 0.749273,
+  "streaming_accuracy": 0.343578,
+  "tracks": {
+    "conversation": {
+      "rows": 4269,
+      "answered": 4269,
+      "correct": 1514,
+      "score": 0.35465,
+      "accuracy_answered": 0.35465,
+      "ece": 0.268793,
+      "brier": 0.803777
+    },
+    "speakers": {
+      "rows": 2400,
+      "answered": 2400,
+      "correct": 987,
+      "score": 0.41125,
+      "accuracy_answered": 0.41125,
+      "ece": 0.245194,
+      "brier": 0.738765
+    },
+    "delivery": {
+      "rows": 1200,
+      "answered": 1200,
+      "correct": 492,
+      "score": 0.41,
+      "accuracy_answered": 0.41,
+      "ece": 0.270119,
+      "brier": 0.754634
+    },
+    "sound": {
+      "rows": 3191,
+      "answered": 3191,
+      "correct": 1244,
+      "score": 0.389846,
+      "accuracy_answered": 0.389846,
+      "ece": 0.238226,
+      "brier": 0.763999
+    },
+    "content": {
+      "rows": 4158,
+      "answered": 4158,
+      "correct": 1984,
+      "score": 0.477152,
+      "accuracy_answered": 0.477152,
+      "ece": 0.200459,
+      "brier": 0.686531
+    }
+  },
+  "sets": {
+    "turn_taking_answers": {
+      "rows": 500,
+      "answered": 500,
+      "correct": 159,
+      "score": 0.318,
+      "accuracy_answered": 0.318,
+      "ece": 0.325449,
+      "brier": 0.863794
+    },
+    "turn_taking_numbers": {
+      "rows": 499,
+      "answered": 499,
+      "correct": 199,
+      "score": 0.398798,
+      "accuracy_answered": 0.398798,
+      "ece": 0.272462,
+      "brier": 0.766092
+    },
+    "turn_taking_asides": {
+      "rows": 470,
+      "answered": 470,
+      "correct": 134,
+      "score": 0.285106,
+      "accuracy_answered": 0.285106,
+      "ece": 0.345641,
+      "brier": 0.937037
+    },
+    "gaps_and_overlaps": {
+      "rows": 400,
+      "answered": 400,
+      "correct": 137,
+      "score": 0.3425,
+      "accuracy_answered": 0.3425,
+      "ece": 0.253839,
+      "brier": 0.755968
+    },
+    "addressee": {
+      "rows": 400,
+      "answered": 400,
+      "correct": 176,
+      "score": 0.44,
+      "accuracy_answered": 0.44,
+      "ece": 0.244164,
+      "brier": 0.714634
+    },
+    "dialogue_turns": {
+      "rows": 400,
+      "answered": 400,
+      "correct": 168,
+      "score": 0.42,
+      "accuracy_answered": 0.42,
+      "ece": 0.238877,
+      "brier": 0.74252
+    },
+    "telephony_tones": {
+      "rows": 400,
+      "answered": 400,
+      "correct": 85,
+      "score": 0.2125,
+      "accuracy_answered": 0.2125,
+      "ece": 0.307945,
+      "brier": 0.931156
+    },
+    "ivr_navigation": {
+      "rows": 400,
+      "answered": 400,
+      "correct": 153,
+      "score": 0.3825,
+      "accuracy_answered": 0.3825,
+      "ece": 0.141127,
+      "brier": 0.736947
+    },
+    "agent_echo": {
+      "rows": 400,
+      "answered": 400,
+      "correct": 161,
+      "score": 0.4025,
+      "accuracy_answered": 0.4025,
+      "ece": 0.334275,
+      "brier": 0.796788
+    },
+    "early_intent": {
+      "rows": 400,
+      "answered": 400,
+      "correct": 142,
+      "score": 0.355,
+      "accuracy_answered": 0.355,
+      "ece": 0.211359,
+      "brier": 0.763839
+    },
+    "diarization": {
+      "rows": 400,
+      "answered": 400,
+      "correct": 164,
+      "score": 0.41,
+      "accuracy_answered": 0.41,
+      "ece": 0.228236,
+      "brier": 0.711686
+    },
+    "diarization_meetings": {
+      "rows": 400,
+      "answered": 400,
+      "correct": 157,
+      "score": 0.3925,
+      "accuracy_answered": 0.3925,
+      "ece": 0.2293,
+      "brier": 0.715931
+    },
+    "speaker_id": {
+      "rows": 400,
+      "answered": 400,
+      "correct": 180,
+      "score": 0.45,
+      "accuracy_answered": 0.45,
+      "ece": 0.194945,
+      "brier": 0.665666
+    },
+    "which_voice_said_it": {
+      "rows": 400,
+      "answered": 400,
+      "correct": 167,
+      "score": 0.4175,
+      "accuracy_answered": 0.4175,
+      "ece": 0.232648,
+      "brier": 0.742168
+    },
+    "who_said_what": {
+      "rows": 400,
+      "answered": 400,
+      "correct": 110,
+      "score": 0.275,
+      "accuracy_answered": 0.275,
+      "ece": 0.275589,
+      "brier": 0.875898
+    },
+    "real_or_synthetic_voice": {
+      "rows": 400,
+      "answered": 400,
+      "correct": 209,
+      "score": 0.5225,
+      "accuracy_answered": 0.5225,
+      "ece": 0.31285,
+      "brier": 0.721241
+    },
+    "compare_delivery": {
+      "rows": 400,
+      "answered": 400,
+      "correct": 134,
+      "score": 0.335,
+      "accuracy_answered": 0.335,
+      "ece": 0.353555,
+      "brier": 0.884161
+    },
+    "vocal_affect": {
+      "rows": 400,
+      "answered": 400,
+      "correct": 166,
+      "score": 0.415,
+      "accuracy_answered": 0.415,
+      "ece": 0.29563,
+      "brier": 0.765923
+    },
+    "prosody": {
+      "rows": 400,
+      "answered": 400,
+      "correct": 192,
+      "score": 0.48,
+      "accuracy_answered": 0.48,
+      "ece": 0.161173,
+      "brier": 0.613819
+    },
+    "event_order": {
+      "rows": 400,
+      "answered": 400,
+      "correct": 226,
+      "score": 0.565,
+      "accuracy_answered": 0.565,
+      "ece": 0.224654,
+      "brier": 0.60093
+    },
+    "sound_timing": {
+      "rows": 400,
+      "answered": 400,
+      "correct": 138,
+      "score": 0.345,
+      "accuracy_answered": 0.345,
+      "ece": 0.255952,
+      "brier": 0.811321
+    },
+    "compare_pitch_speed_loudness": {
+      "rows": 400,
+      "answered": 400,
+      "correct": 141,
+      "score": 0.3525,
+      "accuracy_answered": 0.3525,
+      "ece": 0.277698,
+      "brier": 0.828807
+    },
+    "clotho_aqa": {
+      "rows": 400,
+      "answered": 400,
+      "correct": 227,
+      "score": 0.5675,
+      "accuracy_answered": 0.5675,
+      "ece": 0.165546,
+      "brier": 0.578585
+    },
+    "sound_change": {
+      "rows": 400,
+      "answered": 400,
+      "correct": 134,
+      "score": 0.335,
+      "accuracy_answered": 0.335,
+      "ece": 0.294253,
+      "brier": 0.859912
+    },
+    "counting": {
+      "rows": 391,
+      "answered": 391,
+      "correct": 84,
+      "score": 0.214834,
+      "accuracy_answered": 0.214834,
+      "ece": 0.256077,
+      "brier": 0.879286
+    },
+    "music": {
+      "rows": 400,
+      "answered": 400,
+      "correct": 155,
+      "score": 0.3875,
+      "accuracy_answered": 0.3875,
+      "ece": 0.215845,
+      "brier": 0.755983
+    },
+    "music_synthetic": {
+      "rows": 400,
+      "answered": 400,
+      "correct": 139,
+      "score": 0.3475,
+      "accuracy_answered": 0.3475,
+      "ece": 0.228526,
+      "brier": 0.799761
+    },
+    "keyword_said": {
+      "rows": 400,
+      "answered": 400,
+      "correct": 216,
+      "score": 0.54,
+      "accuracy_answered": 0.54,
+      "ece": 0.15438,
+      "brier": 0.549028
+    },
+    "call_basics": {
+      "rows": 400,
+      "answered": 400,
+      "correct": 169,
+      "score": 0.4225,
+      "accuracy_answered": 0.4225,
+      "ece": 0.340414,
+      "brier": 0.877384
+    },
+    "spoken_reasoning": {
+      "rows": 218,
+      "answered": 218,
+      "correct": 123,
+      "score": 0.56422,
+      "accuracy_answered": 0.56422,
+      "ece": 0.02135,
+      "brier": 0.548983
+    },
+    "spelled_codes": {
+      "rows": 400,
+      "answered": 400,
+      "correct": 221,
+      "score": 0.5525,
+      "accuracy_answered": 0.5525,
+      "ece": 0.138528,
+      "brier": 0.57794
+    },
+    "audio_grounding": {
+      "rows": 400,
+      "answered": 400,
+      "correct": 221,
+      "score": 0.5525,
+      "accuracy_answered": 0.5525,
+      "ece": 0.12887,
+      "brier": 0.581962
+    },
+    "avatar_shape": {
+      "rows": 240,
+      "answered": 240,
+      "correct": 75,
+      "score": 0.3125,
+      "accuracy_answered": 0.3125,
+      "ece": 0.22496,
+      "brier": 0.877034
+    },
+    "dialogue_state": {
+      "rows": 400,
+      "answered": 400,
+      "correct": 175,
+      "score": 0.4375,
+      "accuracy_answered": 0.4375,
+      "ece": 0.172999,
+      "brier": 0.67335
+    },
+    "reply_judgement": {
+      "rows": 500,
+      "answered": 500,
+      "correct": 236,
+      "score": 0.472,
+      "accuracy_answered": 0.472,
+      "ece": 0.256289,
+      "brier": 0.687844
+    },
+    "language_id": {
+      "rows": 400,
+      "answered": 400,
+      "correct": 202,
+      "score": 0.505,
+      "accuracy_answered": 0.505,
+      "ece": 0.233276,
+      "brier": 0.673635
+    },
+    "multilingual_transcripts": {
+      "rows": 400,
+      "answered": 400,
+      "correct": 197,
+      "score": 0.4925,
+      "accuracy_answered": 0.4925,
+      "ece": 0.253816,
+      "brier": 0.693499
+    },
+    "tts_errors": {
+      "rows": 400,
+      "answered": 400,
+      "correct": 149,
+      "score": 0.3725,
+      "accuracy_answered": 0.3725,
+      "ece": 0.234713,
+      "brier": 0.824471
+    }
+  },
+  "streaming": {
+    "rows": 911,
+    "correct": 313,
+    "score": 0.343578,
+    "just_before": {
+      "rows": 216,
+      "correct": 34,
+      "score": 0.157407
+    },
+    "just_after": {
+      "rows": 695,
+      "correct": 279,
+      "score": 0.401439
+    },
+    "sets": {
+      "addressee": {
+        "rows": 12,
+        "correct": 6,
+        "score": 0.5
+      },
+      "avatar_shape": {
+        "rows": 32,
+        "correct": 10,
+        "score": 0.3125
+      },
+      "dialogue_state": {
+        "rows": 16,
+        "correct": 6,
+        "score": 0.375
+      },
+      "diarization": {
+        "rows": 35,
+        "correct": 16,
+        "score": 0.457143
+      },
+      "diarization_meetings": {
+        "rows": 33,
+        "correct": 12,
+        "score": 0.363636
+      },
+      "early_intent": {
+        "rows": 30,
+        "correct": 9,
+        "score": 0.3
+      },
+      "gaps_and_overlaps": {
+        "rows": 79,
+        "correct": 19,
+        "score": 0.240506
+      },
+      "ivr_navigation": {
+        "rows": 51,
+        "correct": 10,
+        "score": 0.196078
+      },
+      "music": {
+        "rows": 5,
+        "correct": 1,
+        "score": 0.2
+      },
+      "music_synthetic": {
+        "rows": 32,
+        "correct": 8,
+        "score": 0.25
+      },
+      "sound_timing": {
+        "rows": 18,
+        "correct": 4,
+        "score": 0.222222
+      },
+      "telephony_tones": {
+        "rows": 63,
+        "correct": 13,
+        "score": 0.206349
+      },
+      "tts_errors": {
+        "rows": 57,
+        "correct": 9,
+        "score": 0.157895
+      },
+      "turn_taking_answers": {
+        "rows": 219,
+        "correct": 68,
+        "score": 0.310502
+      },
+      "turn_taking_asides": {
+        "rows": 94,
+        "correct": 55,
+        "score": 0.585106
+      },
+      "turn_taking_numbers": {
+        "rows": 135,
+        "correct": 67,
+        "score": 0.496296
+      }
+    },
+    "mean_over_sets": 0.323327
+  }
+}
