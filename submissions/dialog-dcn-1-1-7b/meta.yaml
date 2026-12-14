@@ -1,0 +1,9 @@
+name: Dialog-DCN-1-1.7B
+organisation: PolyAI
+type: Decision model
+url: https://huggingface.co/PolyAI/Dialog-DCN-1-1.7B
+open_weights: true
+parameters: "1.7B"
+audio_limit_s: 300
+multi_clip: true
+notes: Dialog-DCN-1 fine-tuned by PolyAI from Qwen3-ASR-1.7B. PolyAI ran its bf16 weights on every row, including rows with more than one clip.
