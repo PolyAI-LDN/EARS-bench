@@ -29,23 +29,24 @@ clip and never hears the audio.
 | 3 | [Dialog-DCN-1-1.7B](https://huggingface.co/PolyAI/Dialog-DCN-1-1.7B) | PolyAI | Decision model | 0.881 | 0.887 | 0.916 | 0.880 | 0.958 | 0.793 | 0.889 |
 | 4 | [Dialog-DCN-1-E4B](https://huggingface.co/PolyAI/Dialog-DCN-1-E4B-W4A16) | PolyAI | Decision model | 0.877 | 0.867 | 0.913 | 0.845 | 0.958 | 0.775 | 0.912 |
 | 5 | [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/) | OpenAI | Chat model, reasoning on | 0.855 | 0.721 | 0.869 | 0.840 | 0.792 | 0.753 | **0.945** |
-| 6 | [Dialog-RSN-1](https://poly.ai/dialog-rsn-1) | PolyAI | Speech-to-speech | 0.639 | 0.639 | 0.662 | 0.569 | 0.617 | 0.522 | 0.754 |
-| 7 | [gpt-realtime-2.1](https://developers.openai.com/api/docs/models/gpt-realtime-2.1) | OpenAI | Speech-to-speech | 0.629 | 0.494 | 0.587 | 0.534 | 0.521 | 0.501 | 0.856 |
-| 8 | [Decibel-30B-A3B](https://huggingface.co/decagon-ai/Decibel-30B-A3B-v0) | Decagon | Decision model | 0.624 | 0.465 | 0.548 | 0.555 | 0.641 | 0.579 | 0.771 |
-| 9 | [Qwen3-Omni-30B-A3B-Instruct](https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct) | Qwen | Chat model, reasoning off | 0.615 | 0.496 | 0.571 | 0.542 | 0.596 | 0.526 | 0.775 |
-| 10 | [DuplexJev v2.0 (27B)](https://huggingface.co/adventists-ai/DuplexJev-27B) | Adventists.ai | Decision model | 0.600 | 0.570 | 0.591 | 0.524 | 0.739 | 0.396 | 0.771 |
-| 11 | [Clef-Omni](https://huggingface.co/Cloudflare/clef-omni) | Cloudflare | Decision model | 0.600 | 0.438 | 0.564 | 0.529 | 0.548 | 0.542 | 0.736 |
-| 12 | [gpt-4o-transcribe and gpt-6-sol](https://developers.openai.com/api/docs/models) | OpenAI | Speech recognition then LLM | 0.598 | 0.519 | 0.613 | 0.507 | 0.443 | 0.379 | 0.845 |
-| 13 | [Gemini Decision 1](https://ai.google.dev/) | Google | Decision API | 0.583 | 0.491 | 0.543 | 0.491 | 0.604 | 0.457 | 0.769 |
-| 14 | [Smaug-Decisions](https://huggingface.co/abacusai/Smaug-Decisions) | Abacus.AI | Decision model | 0.574 | 0.577 | 0.622 | 0.457 | 0.498 | 0.442 | 0.718 |
-| 15 | [shlv/AudioJev](https://huggingface.co/shlv/AudioJev) | shlv | Decision model | 0.548 | 0.516 | 0.526 | 0.505 | 0.511 | 0.498 | 0.644 |
-| 16 | [Qwen2.5-Omni-7B](https://huggingface.co/Qwen/Qwen2.5-Omni-7B) | Qwen | Chat model, reasoning off | 0.539 | 0.467 | 0.497 | 0.461 | 0.465 | 0.505 | 0.675 |
-| 17 | [SOV-Omni-1-Mini](https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini) | Salesforce | Chat model, reasoning off | 0.527 | 0.454 | 0.526 | 0.464 | 0.400 | 0.355 | 0.733 |
-| 18 | [Grok Voice](https://docs.x.ai/developers/models/voice-agent-api) | xAI | Speech-to-speech | 0.518 | 0.425 | 0.504 | 0.432 | 0.422 | 0.373 | 0.723 |
-| 19 | [Gemma 4 E4B-it](https://huggingface.co/google/gemma-4-E4B-it) | Google | Chat model, reasoning off | 0.502 | 0.412 | 0.436 | 0.432 | 0.447 | 0.396 | 0.705 |
-| 20 | [Qwen-Audio-Jev 35B](https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev) | FunAudioLLM | Decision model | 0.494 | 0.380 | 0.454 | 0.468 | 0.530 | 0.469 | 0.558 |
-| 21 | [Qwen-Audio-Jev 0.8B](https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny) | FunAudioLLM | Decision model | 0.447 | 0.353 | 0.397 | 0.425 | 0.504 | 0.446 | 0.498 |
-| 22 | [Qwen3-ASR-1.7B](https://huggingface.co/Qwen/Qwen3-ASR-1.7B) | Qwen | Chat model, reasoning off | 0.409 | 0.344 | 0.355 | 0.411 | 0.410 | 0.390 | 0.477 |
+| 6 | [Gemini Decision 2](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/) | Google | Decision API | 0.695 | 0.569 | 0.683 | 0.615 | 0.626 | 0.541 | 0.894 |
+| 7 | [Dialog-RSN-1](https://poly.ai/dialog-rsn-1) | PolyAI | Speech-to-speech | 0.639 | 0.639 | 0.662 | 0.569 | 0.617 | 0.522 | 0.754 |
+| 8 | [gpt-realtime-2.1](https://developers.openai.com/api/docs/models/gpt-realtime-2.1) | OpenAI | Speech-to-speech | 0.629 | 0.494 | 0.587 | 0.534 | 0.521 | 0.501 | 0.856 |
+| 9 | [Decibel-30B-A3B](https://huggingface.co/decagon-ai/Decibel-30B-A3B-v0) | Decagon | Decision model | 0.624 | 0.465 | 0.548 | 0.555 | 0.641 | 0.579 | 0.771 |
+| 10 | [Qwen3-Omni-30B-A3B-Instruct](https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct) | Qwen | Chat model, reasoning off | 0.615 | 0.496 | 0.571 | 0.542 | 0.596 | 0.526 | 0.775 |
+| 11 | [DuplexJev v2.0 (27B)](https://huggingface.co/adventists-ai/DuplexJev-27B) | Adventists.ai | Decision model | 0.600 | 0.570 | 0.591 | 0.524 | 0.739 | 0.396 | 0.771 |
+| 12 | [Clef-Omni](https://huggingface.co/Cloudflare/clef-omni) | Cloudflare | Decision model | 0.600 | 0.438 | 0.564 | 0.529 | 0.548 | 0.542 | 0.736 |
+| 13 | [gpt-4o-transcribe and gpt-6-sol](https://developers.openai.com/api/docs/models) | OpenAI | Speech recognition then LLM | 0.598 | 0.519 | 0.613 | 0.507 | 0.443 | 0.379 | 0.845 |
+| 14 | [Gemini Decision 1](https://ai.google.dev/) | Google | Decision API | 0.583 | 0.491 | 0.543 | 0.491 | 0.604 | 0.457 | 0.769 |
+| 15 | [Smaug-Decisions](https://huggingface.co/abacusai/Smaug-Decisions) | Abacus.AI | Decision model | 0.574 | 0.577 | 0.622 | 0.457 | 0.498 | 0.442 | 0.718 |
+| 16 | [shlv/AudioJev](https://huggingface.co/shlv/AudioJev) | shlv | Decision model | 0.548 | 0.516 | 0.526 | 0.505 | 0.511 | 0.498 | 0.644 |
+| 17 | [Qwen2.5-Omni-7B](https://huggingface.co/Qwen/Qwen2.5-Omni-7B) | Qwen | Chat model, reasoning off | 0.539 | 0.467 | 0.497 | 0.461 | 0.465 | 0.505 | 0.675 |
+| 18 | [SOV-Omni-1-Mini](https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini) | Salesforce | Chat model, reasoning off | 0.527 | 0.454 | 0.526 | 0.464 | 0.400 | 0.355 | 0.733 |
+| 19 | [Grok Voice](https://docs.x.ai/developers/models/voice-agent-api) | xAI | Speech-to-speech | 0.518 | 0.425 | 0.504 | 0.432 | 0.422 | 0.373 | 0.723 |
+| 20 | [Gemma 4 E4B-it](https://huggingface.co/google/gemma-4-E4B-it) | Google | Chat model, reasoning off | 0.502 | 0.412 | 0.436 | 0.432 | 0.447 | 0.396 | 0.705 |
+| 21 | [Qwen-Audio-Jev 35B](https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev) | FunAudioLLM | Decision model | 0.494 | 0.380 | 0.454 | 0.468 | 0.530 | 0.469 | 0.558 |
+| 22 | [Qwen-Audio-Jev 0.8B](https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny) | FunAudioLLM | Decision model | 0.447 | 0.353 | 0.397 | 0.425 | 0.504 | 0.446 | 0.498 |
+| 23 | [Qwen3-ASR-1.7B](https://huggingface.co/Qwen/Qwen3-ASR-1.7B) | Qwen | Chat model, reasoning off | 0.409 | 0.344 | 0.355 | 0.411 | 0.410 | 0.390 | 0.477 |
 <!-- leaderboard:end -->
 
 [`RESULTS.md`](RESULTS.md) has every model's calibration scores and its score on each of the 38 sets.

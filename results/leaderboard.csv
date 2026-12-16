@@ -189,6 +189,44 @@ gpt-6-3-astra,GPT-6.3 Astra,OpenAI,reply_judgement,content,accuracy,500,500,0.97
 gpt-6-3-astra,GPT-6.3 Astra,OpenAI,language_id,content,accuracy,400,400,0.9925,0.9925,0.0075,0.015
 gpt-6-3-astra,GPT-6.3 Astra,OpenAI,multilingual_transcripts,content,accuracy,400,400,0.9375,0.9375,0.0625,0.125
 gpt-6-3-astra,GPT-6.3 Astra,OpenAI,tts_errors,content,accuracy,400,400,0.9025,0.9025,0.0975,0.195
+gemini-decision-2,Gemini Decision 2,Google,turn_taking_answers,conversation,accuracy,500,500,0.72,0.72,0.091672,0.421073
+gemini-decision-2,Gemini Decision 2,Google,turn_taking_numbers,conversation,accuracy,499,499,0.821643,0.821643,0.027875,0.276958
+gemini-decision-2,Gemini Decision 2,Google,turn_taking_asides,conversation,accuracy,470,470,0.455319,0.455319,0.336142,0.798951
+gemini-decision-2,Gemini Decision 2,Google,gaps_and_overlaps,conversation,accuracy,400,400,0.5225,0.5225,0.12008,0.61215
+gemini-decision-2,Gemini Decision 2,Google,addressee,conversation,accuracy,400,400,0.7675,0.7675,0.048755,0.330576
+gemini-decision-2,Gemini Decision 2,Google,dialogue_turns,conversation,accuracy,400,400,0.6175,0.6175,0.080556,0.462628
+gemini-decision-2,Gemini Decision 2,Google,telephony_tones,conversation,accuracy,400,400,0.4475,0.4475,0.23822,0.788694
+gemini-decision-2,Gemini Decision 2,Google,ivr_navigation,conversation,accuracy,400,400,0.84,0.84,0.054794,0.243169
+gemini-decision-2,Gemini Decision 2,Google,agent_echo,conversation,accuracy,400,400,0.695,0.695,0.05916,0.397687
+gemini-decision-2,Gemini Decision 2,Google,early_intent,conversation,accuracy,400,400,0.94,0.94,0.051811,0.111494
+gemini-decision-2,Gemini Decision 2,Google,diarization,speakers,accuracy,400,400,0.575,0.575,0.12861,0.544564
+gemini-decision-2,Gemini Decision 2,Google,diarization_meetings,speakers,accuracy,400,400,0.545,0.545,0.145582,0.585947
+gemini-decision-2,Gemini Decision 2,Google,speaker_id,speakers,accuracy,400,400,0.68,0.68,0.070804,0.411681
+gemini-decision-2,Gemini Decision 2,Google,which_voice_said_it,speakers,accuracy,400,400,0.7125,0.7125,0.068262,0.411655
+gemini-decision-2,Gemini Decision 2,Google,who_said_what,speakers,accuracy,400,400,0.62,0.62,0.05889,0.508511
+gemini-decision-2,Gemini Decision 2,Google,real_or_synthetic_voice,speakers,accuracy,400,400,0.5575,0.5575,0.267113,0.599222
+gemini-decision-2,Gemini Decision 2,Google,compare_delivery,delivery,accuracy,400,400,0.6175,0.6175,0.041165,0.489937
+gemini-decision-2,Gemini Decision 2,Google,vocal_affect,delivery,accuracy,400,400,0.5575,0.5575,0.195065,0.574245
+gemini-decision-2,Gemini Decision 2,Google,prosody,delivery,accuracy,400,400,0.7025,0.7025,0.046761,0.398003
+gemini-decision-2,Gemini Decision 2,Google,event_order,sound,accuracy,400,400,0.86,0.86,0.044412,0.190302
+gemini-decision-2,Gemini Decision 2,Google,sound_timing,sound,accuracy,400,400,0.395,0.395,0.161206,0.682043
+gemini-decision-2,Gemini Decision 2,Google,compare_pitch_speed_loudness,sound,accuracy,400,400,0.4575,0.4575,0.050848,0.653195
+gemini-decision-2,Gemini Decision 2,Google,clotho_aqa,sound,accuracy,400,400,0.79,0.79,0.048042,0.309732
+gemini-decision-2,Gemini Decision 2,Google,sound_change,sound,accuracy,400,400,0.4775,0.4775,0.140338,0.626613
+gemini-decision-2,Gemini Decision 2,Google,counting,sound,accuracy,391,391,0.350384,0.350384,0.223384,0.808005
+gemini-decision-2,Gemini Decision 2,Google,music,sound,accuracy,400,400,0.5725,0.5725,0.056954,0.534866
+gemini-decision-2,Gemini Decision 2,Google,music_synthetic,sound,accuracy,400,400,0.4175,0.4175,0.114807,0.66757
+gemini-decision-2,Gemini Decision 2,Google,keyword_said,content,accuracy,400,400,0.985,0.985,0.005524,0.026224
+gemini-decision-2,Gemini Decision 2,Google,call_basics,content,accuracy,400,400,0.855,0.855,0.041561,0.21394
+gemini-decision-2,Gemini Decision 2,Google,spoken_reasoning,content,accuracy,218,218,0.977064,0.977064,0.04349,0.028534
+gemini-decision-2,Gemini Decision 2,Google,spelled_codes,content,accuracy,400,400,0.9725,0.9725,0.025785,0.043659
+gemini-decision-2,Gemini Decision 2,Google,audio_grounding,content,accuracy,400,400,0.885,0.885,0.049799,0.16744
+gemini-decision-2,Gemini Decision 2,Google,avatar_shape,content,accuracy,240,240,0.720833,0.720833,0.095938,0.40114
+gemini-decision-2,Gemini Decision 2,Google,dialogue_state,content,accuracy,400,400,0.925,0.925,0.023132,0.128003
+gemini-decision-2,Gemini Decision 2,Google,reply_judgement,content,accuracy,500,500,0.926,0.926,0.022811,0.10836
+gemini-decision-2,Gemini Decision 2,Google,language_id,content,accuracy,400,400,0.955,0.955,0.028952,0.06711
+gemini-decision-2,Gemini Decision 2,Google,multilingual_transcripts,content,accuracy,400,400,0.85,0.85,0.05793,0.200457
+gemini-decision-2,Gemini Decision 2,Google,tts_errors,content,accuracy,400,400,0.74,0.74,0.062008,0.363695
 dialog-rsn-1,Dialog-RSN-1,PolyAI,turn_taking_answers,conversation,accuracy,500,500,0.886,0.886,0.082359,0.19713
 dialog-rsn-1,Dialog-RSN-1,PolyAI,turn_taking_numbers,conversation,accuracy,499,499,0.925852,0.925852,0.04767,0.120131
 dialog-rsn-1,Dialog-RSN-1,PolyAI,turn_taking_asides,conversation,accuracy,470,470,0.706383,0.706383,0.238322,0.533377
