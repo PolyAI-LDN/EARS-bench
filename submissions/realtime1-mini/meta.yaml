@@ -1,0 +1,9 @@
+name: "Realtime1-Mini"
+organisation: "Fish Audio"
+type: "Speech-to-speech"
+url: "https://huggingface.co/fishaudio/realtime1-mini-thinker"
+open_weights: true
+parameters: "35B, 3B active"
+audio_limit_s: null
+multi_clip: true
+notes: "Scored by Fish Audio through the Fish Realtime API (realtime-1-mini), December 2026, one session per row at default thinking. Each row is laid out as for gpt-realtime-2.1: each text turn and each clip is its own conversation item, in order, and the agent's instructions, question and lettered options are in the session instructions. Clips go in whole through the input audio buffer with manual turns, one commit per clip; the few clips under 0.15 s are padded with silence, since a commit needs 0.1 s. With manual turns the turn detector isn't used, so the answers come from Realtime1-Mini-Thinker, whose weights are on Hugging Face. It answers with a record_answer tool call, so the probabilities are one-hot. The API only allows tool_choice auto, so a closing turn asks for the tool call, and a row with no call gets one more fresh session. 30 rows have no answer, 29 of them because the model used its whole output budget thinking."
