@@ -227,6 +227,44 @@ gemini-decision-2,Gemini Decision 2,Google,reply_judgement,content,accuracy,500,
 gemini-decision-2,Gemini Decision 2,Google,language_id,content,accuracy,400,400,0.955,0.955,0.028952,0.06711
 gemini-decision-2,Gemini Decision 2,Google,multilingual_transcripts,content,accuracy,400,400,0.85,0.85,0.05793,0.200457
 gemini-decision-2,Gemini Decision 2,Google,tts_errors,content,accuracy,400,400,0.74,0.74,0.062008,0.363695
+realtime1-mini,Realtime1-Mini,Fish Audio,turn_taking_answers,conversation,accuracy,500,500,0.638,0.638,0.362,0.724
+realtime1-mini,Realtime1-Mini,Fish Audio,turn_taking_numbers,conversation,accuracy,499,499,0.709419,0.709419,0.290581,0.581162
+realtime1-mini,Realtime1-Mini,Fish Audio,turn_taking_asides,conversation,accuracy,470,470,0.382979,0.382979,0.617021,1.234043
+realtime1-mini,Realtime1-Mini,Fish Audio,gaps_and_overlaps,conversation,accuracy,400,400,0.5475,0.5475,0.4525,0.905
+realtime1-mini,Realtime1-Mini,Fish Audio,addressee,conversation,accuracy,400,400,0.67,0.67,0.33,0.66
+realtime1-mini,Realtime1-Mini,Fish Audio,dialogue_turns,conversation,accuracy,400,400,0.595,0.595,0.405,0.81
+realtime1-mini,Realtime1-Mini,Fish Audio,telephony_tones,conversation,accuracy,400,393,0.4375,0.445293,0.554707,1.109415
+realtime1-mini,Realtime1-Mini,Fish Audio,ivr_navigation,conversation,accuracy,400,399,0.7925,0.794486,0.205514,0.411028
+realtime1-mini,Realtime1-Mini,Fish Audio,agent_echo,conversation,accuracy,400,400,0.54,0.54,0.46,0.92
+realtime1-mini,Realtime1-Mini,Fish Audio,early_intent,conversation,accuracy,400,400,0.915,0.915,0.085,0.17
+realtime1-mini,Realtime1-Mini,Fish Audio,diarization,speakers,accuracy,400,399,0.505,0.506266,0.493734,0.987469
+realtime1-mini,Realtime1-Mini,Fish Audio,diarization_meetings,speakers,accuracy,400,399,0.49,0.491228,0.508772,1.017544
+realtime1-mini,Realtime1-Mini,Fish Audio,speaker_id,speakers,accuracy,400,400,0.6825,0.6825,0.3175,0.635
+realtime1-mini,Realtime1-Mini,Fish Audio,which_voice_said_it,speakers,accuracy,400,400,0.595,0.595,0.405,0.81
+realtime1-mini,Realtime1-Mini,Fish Audio,who_said_what,speakers,accuracy,400,400,0.5,0.5,0.5,1.0
+realtime1-mini,Realtime1-Mini,Fish Audio,real_or_synthetic_voice,speakers,accuracy,400,400,0.7975,0.7975,0.2025,0.405
+realtime1-mini,Realtime1-Mini,Fish Audio,compare_delivery,delivery,accuracy,400,400,0.63,0.63,0.37,0.74
+realtime1-mini,Realtime1-Mini,Fish Audio,vocal_affect,delivery,accuracy,400,400,0.6025,0.6025,0.3975,0.795
+realtime1-mini,Realtime1-Mini,Fish Audio,prosody,delivery,accuracy,400,400,0.8125,0.8125,0.1875,0.375
+realtime1-mini,Realtime1-Mini,Fish Audio,event_order,sound,accuracy,400,400,0.8475,0.8475,0.1525,0.305
+realtime1-mini,Realtime1-Mini,Fish Audio,sound_timing,sound,accuracy,400,398,0.55,0.552764,0.447236,0.894472
+realtime1-mini,Realtime1-Mini,Fish Audio,compare_pitch_speed_loudness,sound,accuracy,400,400,0.5325,0.5325,0.4675,0.935
+realtime1-mini,Realtime1-Mini,Fish Audio,clotho_aqa,sound,accuracy,400,400,0.805,0.805,0.195,0.39
+realtime1-mini,Realtime1-Mini,Fish Audio,sound_change,sound,accuracy,400,400,0.61,0.61,0.39,0.78
+realtime1-mini,Realtime1-Mini,Fish Audio,counting,sound,accuracy,391,375,0.465473,0.485333,0.514667,1.029333
+realtime1-mini,Realtime1-Mini,Fish Audio,music,sound,accuracy,400,399,0.54,0.541353,0.458647,0.917293
+realtime1-mini,Realtime1-Mini,Fish Audio,music_synthetic,sound,accuracy,400,399,0.3575,0.358396,0.641604,1.283208
+realtime1-mini,Realtime1-Mini,Fish Audio,keyword_said,content,accuracy,400,400,0.995,0.995,0.005,0.01
+realtime1-mini,Realtime1-Mini,Fish Audio,call_basics,content,accuracy,400,400,0.835,0.835,0.165,0.33
+realtime1-mini,Realtime1-Mini,Fish Audio,spoken_reasoning,content,accuracy,218,218,0.958716,0.958716,0.041284,0.082569
+realtime1-mini,Realtime1-Mini,Fish Audio,spelled_codes,content,accuracy,400,400,0.975,0.975,0.025,0.05
+realtime1-mini,Realtime1-Mini,Fish Audio,audio_grounding,content,accuracy,400,400,0.845,0.845,0.155,0.31
+realtime1-mini,Realtime1-Mini,Fish Audio,avatar_shape,content,accuracy,240,240,0.704167,0.704167,0.295833,0.591667
+realtime1-mini,Realtime1-Mini,Fish Audio,dialogue_state,content,accuracy,400,400,0.8575,0.8575,0.1425,0.285
+realtime1-mini,Realtime1-Mini,Fish Audio,reply_judgement,content,accuracy,500,500,0.824,0.824,0.176,0.352
+realtime1-mini,Realtime1-Mini,Fish Audio,language_id,content,accuracy,400,400,0.78,0.78,0.22,0.44
+realtime1-mini,Realtime1-Mini,Fish Audio,multilingual_transcripts,content,accuracy,400,400,0.815,0.815,0.185,0.37
+realtime1-mini,Realtime1-Mini,Fish Audio,tts_errors,content,accuracy,400,400,0.6275,0.6275,0.3725,0.745
 dialog-rsn-1,Dialog-RSN-1,PolyAI,turn_taking_answers,conversation,accuracy,500,500,0.886,0.886,0.082359,0.19713
 dialog-rsn-1,Dialog-RSN-1,PolyAI,turn_taking_numbers,conversation,accuracy,499,499,0.925852,0.925852,0.04767,0.120131
 dialog-rsn-1,Dialog-RSN-1,PolyAI,turn_taking_asides,conversation,accuracy,470,470,0.706383,0.706383,0.238322,0.533377
