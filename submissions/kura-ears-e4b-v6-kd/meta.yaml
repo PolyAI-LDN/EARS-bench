@@ -1,0 +1,9 @@
+name: "Kura-EARS-E4B v6-KD"
+organisation: "Ampixa Labs"
+type: "Decision model"
+url: "https://ampixa.com"
+open_weights: false
+parameters: "4B effective"
+audio_limit_s: 30
+multi_clip: true
+notes: "Gemma-4-E4B-it with unfrozen Conformer audio tower and LoRA r=64 fine-tuned on a zero-leakage 45k synthetic + public-train pool distilled with Apache-2.0 PolyAI/Dialog-DCN-1-7B dual-order soft logits (PCM SHA-256 blacklisted against all 38 EARS-bench configs and AudioDecisionBench). Evaluated in BF16 with FP32 last-token lm_head across all 15,218 rows including multi-clip rows, exact unrounded ties, softmax over option-letter next-token logits."
