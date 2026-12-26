@@ -108,18 +108,18 @@ def count(n: int) -> str:
 def load_leaderboard(path: Path | None, sample: bool = False) -> tuple[dict, bool]:
     """Return the leaderboard and whether it is the sample fixture."""
     if sample:
-        return json.loads(FIXTURE.read_text()), True
+        return json.loads(FIXTURE.read_text(encoding="utf-8")), True
     if path is not None:
-        return json.loads(path.read_text()), False
+        return json.loads(path.read_text(encoding="utf-8")), False
     if RESULTS.exists():
-        lb = json.loads(RESULTS.read_text())
+        lb = json.loads(RESULTS.read_text(encoding="utf-8"))
         if all("ears_bench_accuracy" in m for m in lb.get("models", [])):
             return lb, False
         # results/ from before v1.0 (mean of set scores, no ears_bench_accuracy). CI rebuilds it after the next
         # leaderboard run; until then show the sample data rather than fail the Pages build.
         print(f"warning: {RESULTS} predates v1.0 (no ears_bench_accuracy); building from the sample fixture",
               file=sys.stderr)
-    return json.loads(FIXTURE.read_text()), True
+    return json.loads(FIXTURE.read_text(encoding="utf-8")), True
 
 
 def model_name(m: dict) -> str:
@@ -258,7 +258,7 @@ def render_per_set(lb: dict) -> str:
 
 def render_stats(lb: dict) -> str:
     """The headline counts under the hero, from the leaderboard's set list and streaming.jsonl."""
-    streaming = sum(1 for line in STREAMING.read_text().splitlines() if line.strip())
+    streaming = sum(1 for line in STREAMING.read_text(encoding="utf-8").splitlines() if line.strip())
     stats = [
         (count(sum(s["rows"] for s in lb["sets"])), "questions"),
         (count(len(lb["sets"])), "sets"),
@@ -381,7 +381,7 @@ def rewrite_links(body: str, md_rel: str) -> str:
 
 
 def render_doc(md_rel: str) -> str:
-    text = (ROOT / md_rel).read_text()
+    text = (ROOT / md_rel).read_text(encoding="utf-8")
     body = markdown.markdown(text, extensions=["tables", "fenced_code", "toc"])
     body = rewrite_links(body, md_rel)
     m = re.search(r"^#\s+(.+)$", text, re.M)
@@ -405,21 +405,21 @@ def main() -> None:
         shutil.rmtree(args.out)
     shutil.copytree(ROOT / "site", args.out, ignore=shutil.ignore_patterns("fixtures", "picks.yaml"))
 
-    index = (ROOT / "site" / "index.html").read_text()
+    index = (ROOT / "site" / "index.html").read_text(encoding="utf-8")
     index = fill(index, {
         "banner": SAMPLE_BANNER if sample else "",
         "stats": render_stats(lb),
         "leaderboard": render_leaderboard(lb),
         "per-set": render_per_set(lb),
-        "examples": render_examples(json.loads(EXAMPLES.read_text())),
+        "examples": render_examples(json.loads(EXAMPLES.read_text(encoding="utf-8"))),
         "tracks": render_tracks(lb),
     })
-    (args.out / "index.html").write_text(index)
+    (args.out / "index.html").write_text(index, encoding="utf-8")
 
     docs = args.out / "docs"
     docs.mkdir(exist_ok=True)
     for md_rel, page in DOC_PAGES.items():
-        (docs / page).write_text(render_doc(md_rel))
+        (docs / page).write_text(render_doc(md_rel), encoding="utf-8")
 
     source = "the sample fixture" if sample else args.leaderboard or "results/leaderboard.json"
     print(f"built {args.out} from {source}: {len(lb['models'])} models, {len(lb['sets'])} sets")

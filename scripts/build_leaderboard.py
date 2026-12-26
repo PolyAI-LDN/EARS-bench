@@ -139,12 +139,12 @@ def update_readme(path: Path, board: dict) -> bool:
     """Rewrite the table between the README's leaderboard comments. Returns False if the file has no such block."""
     if not path.is_file():
         return False
-    text = path.read_text()
+    text = path.read_text(encoding="utf-8")
     if README_START not in text or README_END not in text:
         return False
     head, rest = text.split(README_START, 1)
     tail = rest.split(README_END, 1)[1]
-    path.write_text(f"{head}{README_START}\n{render_readme_table(board)}\n{README_END}{tail}")
+    path.write_text(f"{head}{README_START}\n{render_readme_table(board)}\n{README_END}{tail}", encoding="utf-8")
     return True
 
 
@@ -198,7 +198,7 @@ def main(argv: list[str] | None = None) -> int:
             for e in errors:
                 print(f"  - {e}", file=sys.stderr)
             continue
-        meta = yaml.safe_load((d / "meta.yaml").read_text())
+        meta = yaml.safe_load((d / "meta.yaml").read_text(encoding="utf-8"))
         scores = S.rounded(S.score(gold, S.load_predictions(d / "predictions.jsonl", gold, bench), bench,
                                          streaming))
         model = build_model(d.name, meta, scores)
@@ -229,8 +229,8 @@ def main(argv: list[str] | None = None) -> int:
             stale.unlink()
     for m in models:
         S.write_json(m["_scores"], args.results / f"{m['slug']}.scores.json")
-    (args.results / "leaderboard.csv").write_text(render_csv(board))
-    args.markdown.write_text(render_markdown(board))
+    (args.results / "leaderboard.csv").write_text(render_csv(board), encoding="utf-8")
+    args.markdown.write_text(render_markdown(board), encoding="utf-8")
     readme = args.readme or (S.REPO_ROOT / "README.md" if args.markdown == S.REPO_ROOT / "RESULTS.md" else None)
     if readme is not None:
         update_readme(readme, board)

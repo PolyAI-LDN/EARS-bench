@@ -59,7 +59,7 @@ def main() -> int:
 
     rng = random.Random(args.seed)
     n_rows = 0
-    with open(args.out, "w") as preds, open(args.gold_out, "w") as gold:
+    with open(args.out, "w", encoding="utf-8") as preds, open(args.gold_out, "w", encoding="utf-8") as gold:
         for name in sorted(datasets.get_dataset_config_names(args.data)):
             ds = load_set(args.data, name)
             for row in ds:

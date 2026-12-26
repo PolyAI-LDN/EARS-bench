@@ -311,6 +311,29 @@ def test_check_submission_ok(env):
     assert C.check_dir(d, env["gold"], env["bench"]) == []
 
 
+def test_leaderboard_preserves_utf8_names_and_gold_text(env):
+    subs = env["tmp"] / "subs"
+    d = make_submission(subs, "test-model", {"qa/0": [1, 0]})
+    name = "Łódź 音声"
+    (d / "meta.yaml").write_text(META.replace("Test Model", name), encoding="utf-8")
+    rows = gold_rows()
+    rows[0]["options"][0] = "Łódź"
+    env["gold_path"].write_text(
+        "".join(json.dumps(row, ensure_ascii=False) + "\n" for row in rows), encoding="utf-8"
+    )
+    gold = S.load_gold(str(env["gold_path"]), env["bench"])
+    assert gold[0].options == ["Łódź", "b"]
+    assert C.check_dir(d, gold, env["bench"]) == []
+
+    results = env["tmp"] / "results"
+    markdown = env["tmp"] / "RESULTS.md"
+    assert B.main(["--gold", str(env["gold_path"]), "--sets", str(env["sets"]), "--submissions", str(subs),
+                   "--results", str(results), "--markdown", str(markdown)]) == 0
+    assert name in markdown.read_text(encoding="utf-8")
+    board = json.loads((results / "leaderboard.json").read_text(encoding="utf-8"))
+    assert board["models"][0]["name"] == name
+
+
 def test_check_submission_meta_errors(env):
     bad = META.replace("open_weights: true", "open_weights: maybe").replace("audio_limit_s: null",
                                                                             "audio_limit_s: long")

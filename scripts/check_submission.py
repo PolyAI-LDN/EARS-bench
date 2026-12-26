@@ -71,7 +71,7 @@ def check_dir(path: Path, gold: list[S.GoldRow], bench: S.Benchmark) -> list[str
         errors.append("meta.yaml is missing")
     else:
         try:
-            errors += check_meta(yaml.safe_load(meta_path.read_text()))
+            errors += check_meta(yaml.safe_load(meta_path.read_text(encoding="utf-8")))
         except yaml.YAMLError as e:
             errors.append(f"meta.yaml is not valid YAML: {e}")
     pred_path = path / "predictions.jsonl"

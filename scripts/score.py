@@ -59,7 +59,7 @@ class Benchmark:
 
 
 def load_sets(path: str | Path = DEFAULT_SETS) -> Benchmark:
-    with open(path) as f:
+    with open(path, encoding="utf-8") as f:
         raw = yaml.safe_load(f)
     tracks = [{"id": t["id"], "name": t["name"]} for t in raw["tracks"]]
     track_ids = {t["id"] for t in tracks}
@@ -145,7 +145,7 @@ def load_gold(spec: str, bench: Benchmark) -> list[GoldRow]:
         raws = [(r, f"{spec} row {r.get('id')}") for r in _load_gold_hf(spec[3:], bench)]
     else:
         raws = []
-        with open(spec) as f:
+        with open(spec, encoding="utf-8") as f:
             for i, line in enumerate(f, 1):
                 if line.strip():
                     try:
@@ -171,7 +171,7 @@ def load_gold(spec: str, bench: Benchmark) -> list[GoldRow]:
 def read_predictions(path: str | Path) -> list[tuple[int, object]]:
     """Return (line number, parsed JSON or None for bad JSON) for every non-empty line."""
     out = []
-    with open(path) as f:
+    with open(path, encoding="utf-8") as f:
         for i, line in enumerate(f, 1):
             if not line.strip():
                 continue
@@ -248,7 +248,7 @@ def load_streaming(path: str | Path, gold: list[GoldRow]) -> list[dict] | None:
         return None
     known = {g.id for g in gold}
     rows, seen = [], set()
-    with open(path) as f:
+    with open(path, encoding="utf-8") as f:
         for i, line in enumerate(f, 1):
             if not line.strip():
                 continue
@@ -395,7 +395,7 @@ def rounded(obj, ndigits: int = ROUND_DIGITS):
 
 def write_json(obj, path: str | Path) -> None:
     Path(path).parent.mkdir(parents=True, exist_ok=True)
-    with open(path, "w") as f:
+    with open(path, "w", encoding="utf-8") as f:
         json.dump(obj, f, indent=2)
         f.write("\n")
 
